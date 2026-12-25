@@ -1,0 +1,1117 @@
+{
+  "n": 7,
+  "title": "Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "short": "Gia đình",
+  "lessons": [
+    {
+      "title": "Gia đình hình thành từ những quan hệ nào?",
+      "slides": "339–343",
+      "goal": "Phân biệt hôn nhân, huyết thống và nuôi dưỡng trong khái niệm gia đình.",
+      "lead": "Bạn ở chung phòng với ba người bạn suốt bốn năm. Điều gì khiến nhóm ở trọ khác với một gia đình?",
+      "body": [
+        [
+          "p",
+          "Trong môn học này, **gia đình** là một cộng đồng xã hội đặc biệt. Các thành viên gắn với nhau chủ yếu qua hôn nhân, huyết thống và nuôi dưỡng. Pháp luật và đạo lý xác định quyền, nghĩa vụ và trách nhiệm giữa họ. Vì vậy, người thân ở cách nhau hàng trăm cây số vẫn có thể cùng thuộc một gia đình."
+        ],
+        [
+          "heading",
+          "Các thành viên gắn bó với nhau bằng cách nào?"
+        ],
+        [
+          "table",
+          [
+            "Quan hệ",
+            "Căn cứ",
+            "Ví dụ"
+          ],
+          [
+            [
+              "Hôn nhân",
+              "Sự gắn kết vợ chồng, nền tảng hình thành nhiều quan hệ khác",
+              "Hai người kết hôn"
+            ],
+            [
+              "Huyết thống",
+              "Cùng dòng máu, có nguồn gốc sinh học chung",
+              "Hai chị em ruột"
+            ],
+            [
+              "Nuôi dưỡng",
+              "Chăm sóc, bảo đảm điều kiện sống và trưởng thành",
+              "Cha mẹ nuôi chăm con nuôi"
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Anh em ruột lớn lên ở hai nơi vẫn có quan hệ huyết thống. Cha mẹ nuôi và con nuôi có thể không cùng dòng máu nhưng vẫn là gia đình nhờ quan hệ nuôi dưỡng. Một người mẹ sinh con và chăm con lớn lên thì có cả hai mối quan hệ ấy."
+        ],
+        [
+          "heading",
+          "Một cách phân loại trong lịch sử"
+        ],
+        [
+          "p",
+          "Khi tìm hiểu lịch sử gia đình, bạn sẽ gặp bốn hình thức dưới đây. Hãy đọc từ trái sang phải để thấy gia đình cặp đôi xuất hiện trước gia đình một vợ một chồng."
+        ],
+        [
+          "flow",
+          [
+            "Huyết tộc",
+            "Punaluan",
+            "Cặp đôi",
+            "Một vợ một chồng"
+          ]
+        ],
+        [
+          "!",
+          "Khi nói đến **hai quan hệ cơ bản**, giáo trình nêu hôn nhân và huyết thống. Còn để giải thích đầy đủ gia đình là gì, ta cần kể thêm quan hệ nuôi dưỡng cùng những ràng buộc về quyền và nghĩa vụ."
+        ]
+      ],
+      "recap": "Ở cùng nhà chưa đủ để trở thành một gia đình. Các thành viên trong gia đình gắn bó với nhau chủ yếu qua **hôn nhân, huyết thống hoặc nuôi dưỡng**, cùng những quyền và trách nhiệm đối với nhau.",
+      "qs": [
+        [
+          "Quan hệ nào xác lập tư cách vợ chồng và là nền tảng hình thành các quan hệ khác trong gia đình?",
+          [
+            "Hôn nhân",
+            "Huyết thống",
+            "Nuôi dưỡng",
+            "Cùng cư trú"
+          ],
+          "Hôn nhân tạo quan hệ vợ chồng, từ đó hình thành nhiều quan hệ gia đình khác."
+        ],
+        [
+          "Quan hệ giữa hai anh em ruột xét theo nguồn gốc sinh học thuộc loại nào?",
+          [
+            "Huyết thống",
+            "Hôn nhân",
+            "Nuôi dưỡng",
+            "Quan hệ kinh tế"
+          ],
+          "Chi tiết quyết định là cùng dòng máu, dù hai người có sống cùng nhà hay không."
+        ],
+        [
+          "Một cặp vợ chồng nhận con nuôi. Căn cứ nào giải thích trực tiếp sự gắn kết giữa cha mẹ nuôi và người con này?",
+          [
+            "Quan hệ nuôi dưỡng",
+            "Quan hệ huyết thống",
+            "Quan hệ vợ chồng",
+            "Quan hệ nghề nghiệp"
+          ],
+          "Trường hợp này làm rõ gia đình có thể gắn bó thông qua chăm sóc và trách nhiệm dù không cùng dòng máu."
+        ],
+        [
+          "Trong lịch sử phát triển của gia đình, hình thức nào xuất hiện ngay trước gia đình một vợ một chồng?",
+          [
+            "Gia đình cặp đôi",
+            "Gia đình huyết tộc",
+            "Gia đình Punaluan",
+            "Gia đình hạt nhân"
+          ],
+          "Theo trình tự trong giáo trình, sau gia đình huyết tộc và gia đình Punaluan là gia đình cặp đôi. Tiếp sau gia đình cặp đôi mới đến gia đình một vợ một chồng."
+        ],
+        [
+          "Ngoài các quan hệ hôn nhân, huyết thống và nuôi dưỡng, định nghĩa đầy đủ còn đề cập yếu tố nào?",
+          [
+            "Quy định về quyền và nghĩa vụ của mỗi thành viên",
+            "Số thế hệ và số người đang cùng cư trú",
+            "Quỹ chi tiêu và mức đóng góp bằng tiền",
+            "Nguồn gốc nghề nghiệp của người đứng đầu"
+          ],
+          "Gia đình có sự ràng buộc về quyền, nghĩa vụ và trách nhiệm được điều chỉnh bằng pháp luật và đạo lý."
+        ]
+      ]
+    },
+    {
+      "title": "Ba vị trí của gia đình trong xã hội",
+      "slides": "344–345",
+      "goal": "Nhận ra ba góc nhìn khi đề hỏi về vị trí của gia đình.",
+      "lead": "Vì sao gia đình vừa được gọi là “tế bào của xã hội”, vừa là “tổ ấm” và “cầu nối”?",
+      "body": [
+        [
+          "p",
+          "Hãy nghĩ đến một em bé đang lớn lên. Gia đình sinh thành và nuôi dạy em, là nơi em tìm đến khi cần được an ủi và cũng là nơi em học cách cư xử với người khác. Ba cách gọi trên nói về ba khía cạnh ấy."
+        ],
+        [
+          "heading",
+          "Gia đình đóng góp gì cho xã hội?"
+        ],
+        [
+          "p",
+          "Là **tế bào của xã hội**, gia đình là đơn vị cơ sở góp phần duy trì và phát triển xã hội. Qua từng thế hệ, gia đình sinh thành, nuôi dạy con người, tổ chức sản xuất và tiêu dùng. Ngược lại, điều kiện kinh tế, chính sách và văn hóa xã hội tác động tới từng nhà."
+        ],
+        [
+          "heading",
+          "Gia đình có ý nghĩa gì với một người?"
+        ],
+        [
+          "p",
+          "Là **tổ ấm**, gia đình có thể giúp mỗi thành viên cảm thấy được yêu thương, chia sẻ và an toàn. Khi gặp thất bại, có người lắng nghe là một giá trị tinh thần rất cụ thể."
+        ],
+        [
+          "heading",
+          "Cá nhân kết nối với xã hội ra sao?"
+        ],
+        [
+          "p",
+          "Là **cầu nối**, gia đình giúp cá nhân tiếp nhận ngôn ngữ, chuẩn mực, cách ứng xử và tham gia vào đời sống chung. Gia đình cũng là nơi thành viên đưa những điều mới học từ xã hội về chia sẻ."
+        ],
+        [
+          "flow",
+          [
+            "Nhà trường phổ biến quy tắc an toàn",
+            "Gia đình cùng thảo luận",
+            "Con áp dụng khi đi đường"
+          ]
+        ],
+        [
+          ">",
+          "Một sinh viên hướng dẫn ông bà dùng điện thoại để tham gia họp tổ dân phố. Gia đình đang giúp thành viên kết nối với cộng đồng."
+        ],
+        [
+          "!",
+          "Khi bạn buồn và được bố mẹ lắng nghe, có hai cách nói đều đúng. Xét **vị trí** của gia đình với bạn, đó là tổ ấm. Xét **việc gia đình đang làm**, đó là chức năng đáp ứng nhu cầu tình cảm."
+        ]
+      ],
+      "recap": "Gia đình là **tế bào** vì góp phần duy trì xã hội qua các thế hệ. Đó là **tổ ấm** khi mỗi người được yêu thương, chia sẻ. Gia đình còn là **cầu nối** vì từ gia đình, mỗi người học cách sống và tham gia vào cộng đồng.",
+      "qs": [
+        [
+          "Khi nói gia đình là đơn vị cơ sở giúp xã hội duy trì và phát triển, người ta thường dùng hình ảnh nào?",
+          [
+            "Tế bào của xã hội",
+            "Tổ ấm của cá nhân",
+            "Cầu nối với cộng đồng",
+            "Đơn vị hành chính"
+          ],
+          "Mỗi gia đình góp phần sinh thành, nuôi dưỡng và giáo dục thế hệ mới. Hình ảnh “tế bào” diễn tả vai trò của từng gia đình đối với toàn xã hội."
+        ],
+        [
+          "Lan trượt phỏng vấn, về nhà được bố mẹ lắng nghe và động viên. Vị trí nào hiện rõ nhất?",
+          [
+            "Tổ ấm của mỗi thành viên",
+            "Tế bào của xã hội",
+            "Cầu nối với cộng đồng",
+            "Chủ thể sản xuất"
+          ],
+          "Trọng tâm là sự an tâm và chỗ dựa tình cảm mà gia đình đem lại cho cá nhân."
+        ],
+        [
+          "Cha mẹ giải thích cho con các quy tắc nơi công cộng và cùng con tham gia hoạt động của khu phố. Gia đình đang giữ vai trò nào?",
+          [
+            "Cầu nối giữa cá nhân và xã hội",
+            "Tổ ấm về mặt tinh thần",
+            "Đơn vị tạo thu nhập",
+            "Đơn vị tái tạo dân số"
+          ],
+          "Gia đình giúp cá nhân tiếp nhận chuẩn mực chung và hòa nhập vào cộng đồng."
+        ],
+        [
+          "Việc nào dưới đây thuộc một trong bốn chức năng cơ bản của gia đình?",
+          [
+            "Tổ chức tiêu dùng",
+            "Tổ ấm của cá nhân",
+            "Cầu nối với xã hội",
+            "Tế bào của xã hội"
+          ],
+          "Tổ chức tiêu dùng là một việc cụ thể, chẳng hạn lập kế hoạch chi tiêu cho cả nhà. Ba hình ảnh tế bào, tổ ấm và cầu nối lại nói đến vị trí của gia đình."
+        ],
+        [
+          "Tình huống nào thể hiện rõ chiều tác động từ xã hội qua gia đình đến cá nhân?",
+          [
+            "Gia đình giải thích cho con quy tắc do trường mới phổ biến",
+            "Một người đi làm gửi tiền về nhà",
+            "Các anh chị em chia nhau việc nấu ăn",
+            "Cha mẹ an ủi con khi bị điểm thấp"
+          ],
+          "Thông tin xuất phát từ nhà trường, được gia đình diễn giải và chuyển tới người con. Đó là một chiều của vai trò cầu nối."
+        ]
+      ]
+    },
+    {
+      "title": "Bốn chức năng cơ bản của gia đình",
+      "slides": "345–353",
+      "goal": "Phân loại hoạt động trong một tình huống có nhiều chức năng cùng lúc.",
+      "lead": "Trong một bữa tối, cả nhà tính tiền đi chợ, dạy con nấu ăn rồi hỏi han nhau. Mỗi việc thể hiện chức năng nào của gia đình?",
+      "body": [
+        [
+          "p",
+          "Một bữa cơm có thể cho thấy nhiều chức năng của gia đình. Thay vì cố xếp cả bữa cơm vào một nhóm, bạn hãy xét từng việc và xem việc ấy đáp ứng nhu cầu gì."
+        ],
+        [
+          "table",
+          [
+            "Chức năng",
+            "Kết quả cần nhận ra"
+          ],
+          [
+            [
+              "**Tái sản xuất ra con người**",
+              "Duy trì các thế hệ, góp phần hình thành quy mô dân số và nguồn lao động tương lai."
+            ],
+            [
+              "**Nuôi dưỡng, giáo dục**",
+              "Chăm sóc, truyền tri thức, kỹ năng, nhân cách và thói quen sống."
+            ],
+            [
+              "**Kinh tế và tổ chức tiêu dùng**",
+              "Tạo thu nhập, tổ chức sản xuất, phân bổ chi tiêu và bảo đảm đời sống vật chất."
+            ],
+            [
+              "**Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm**",
+              "Thấu hiểu, chia sẻ niềm vui, nỗi buồn và tạo sự cân bằng tinh thần."
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Chọn thực phẩm vừa túi tiền là tổ chức tiêu dùng. Hướng dẫn em nhỏ sơ chế rau an toàn là giáo dục. Ngồi lại nghe em kể chuyện ở lớp là duy trì tình cảm."
+        ],
+        [
+          "heading",
+          "Chức năng nào là đặc thù, chức năng nào diễn ra thường xuyên?"
+        ],
+        [
+          "p",
+          "Sinh con để duy trì các thế hệ là chức năng **đặc thù**, được gọi là **tái sản xuất ra con người**. Việc nuôi dưỡng, giáo dục góp phần hình thành nhân cách. Còn nhu cầu được quan tâm, yêu thương thì diễn ra **thường xuyên**. Ngoài bốn chức năng cơ bản trong bảng, gia đình còn góp phần gìn giữ văn hóa và tham gia đời sống chính trị."
+        ],
+        [
+          "!",
+          "Cụm “tái sản xuất” có thể gây nhầm. Nếu nói tới sự tiếp nối thế hệ, hãy nghĩ tới con người. Nếu nói tới làm ra hàng hóa, công cụ hay tổ chức chi tiêu, hãy xét chức năng kinh tế."
+        ]
+      ],
+      "recap": "Tính tiền đi chợ thuộc chức năng **kinh tế và tổ chức tiêu dùng**. Dạy con nấu ăn là **nuôi dưỡng, giáo dục**. Hỏi han nhau giúp **đáp ứng nhu cầu tình cảm**. Chức năng thứ tư, không xuất hiện trong ví dụ này, là **tái sản xuất ra con người**.",
+      "qs": [
+        [
+          "Chức năng đặc thù nào của gia đình tác động trực tiếp đến sự tiếp nối thế hệ và nguồn lao động tương lai?",
+          [
+            "Tái sản xuất ra con người",
+            "Tổ chức tiêu dùng",
+            "Giáo dục và nuôi dưỡng",
+            "Duy trì tình cảm"
+          ],
+          "Sự ra đời của thế hệ mới là điểm phân biệt với việc nuôi dạy hay đáp ứng nhu cầu sau đó."
+        ],
+        [
+          "Gia đình cân đối tiền thuê nhà, học phí và khoản dự phòng. Hành động này thể hiện chức năng nào?",
+          [
+            "Kinh tế và tổ chức tiêu dùng",
+            "Nuôi dưỡng, giáo dục",
+            "Duy trì tình cảm",
+            "Tái sản xuất ra con người"
+          ],
+          "Gia đình phải quyết định dành bao nhiêu tiền cho từng nhu cầu và để dành bao nhiêu cho những lúc bất ngờ. Đó là cách gia đình tổ chức tiêu dùng."
+        ],
+        [
+          "Ông hướng dẫn cháu sửa xe và dạy cháu tính kiên trì. Theo mục đích trực tiếp, đây là chức năng nào?",
+          [
+            "Nuôi dưỡng, giáo dục",
+            "Kinh tế và tổ chức tiêu dùng",
+            "Tái sản xuất ra con người",
+            "Thỏa mãn nhu cầu tình cảm"
+          ],
+          "Việc truyền cả kỹ năng lẫn phẩm chất là nội dung giáo dục, kể cả khi hoạt động đó có thể giúp tiết kiệm tiền."
+        ],
+        [
+          "Mỗi tối cả nhà dành mười phút để nghe nhau chia sẻ những lo lắng. Chức năng nào nổi bật?",
+          [
+            "Duy trì tình cảm, đáp ứng nhu cầu tâm lý",
+            "Tham gia sản xuất, tổ chức tiêu dùng",
+            "Nuôi dưỡng và truyền dạy kỹ năng",
+            "Tái sản xuất ra con người"
+          ],
+          "Tình huống tập trung vào sự chia sẻ và cân bằng tinh thần của các thành viên."
+        ],
+        [
+          "Ngoài bốn chức năng cơ bản, gia đình còn thực hiện chức năng nào dưới đây?",
+          [
+            "Chức năng văn hóa",
+            "Chức năng giáo dục",
+            "Chức năng kinh tế",
+            "Chức năng tái sản xuất ra con người"
+          ],
+          "Khi ông bà dạy cháu hát dân ca hay giải thích ý nghĩa của một phong tục, gia đình đang lưu giữ và truyền lại văn hóa cho thế hệ sau."
+        ]
+      ]
+    },
+    {
+      "title": "Các cơ sở xây dựng gia đình trong thời kỳ quá độ",
+      "slides": "354–358",
+      "goal": "Phân biệt cơ sở kinh tế, chính trị, văn hóa và chế độ hôn nhân tiến bộ.",
+      "lead": "Tạo thêm việc làm cho phụ nữ và thay đổi suy nghĩ “việc nhà là của phụ nữ” đều góp phần tạo bình đẳng. Vì sao hai việc này thuộc hai nhóm khác nhau?",
+      "body": [
+        [
+          "p",
+          "Cùng hướng đến bình đẳng, mỗi biện pháp có thể bắt đầu từ một chỗ khác nhau. Có cách thay đổi thu nhập, có cách bảo vệ quyền lợi, lại có cách giúp người trong gia đình nhìn nhận vai trò của nhau khác đi."
+        ],
+        [
+          "heading",
+          "Ba nhóm điều kiện của đời sống xã hội"
+        ],
+        [
+          "table",
+          [
+            "Cơ sở",
+            "Nội dung trong môn học",
+            "Dấu hiệu trong tình huống"
+          ],
+          [
+            [
+              "Kinh tế – xã hội",
+              "Lực lượng sản xuất phát triển, quan hệ sản xuất mới từng bước hình thành. Điều kiện lao động thay đổi, tạo cơ hội giảm sự phụ thuộc về kinh tế.",
+              "Việc làm, thu nhập, tham gia sản xuất"
+            ],
+            [
+              "Chính trị – xã hội",
+              "Nhà nước xã hội chủ nghĩa thiết lập và bảo vệ các quyền, tạo cơ chế thực hiện bình đẳng trong gia đình.",
+              "Chính quyền, quy định pháp luật, bảo vệ quyền"
+            ],
+            [
+              "Văn hóa",
+              "Nâng cao dân trí, thay đổi định kiến, phát triển giáo dục, khoa học và nếp sống tiến bộ.",
+              "Nhận thức, tập quán, giá trị"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Bài giảng còn dành mục riêng cho **chế độ hôn nhân tiến bộ**. Những điều kiện chung ở trên cần thể hiện trong việc lựa chọn bạn đời, cách ứng xử giữa vợ chồng và trách nhiệm với gia đình."
+        ],
+        [
+          ">",
+          "Một khu công nghiệp tạo việc làm cho phụ nữ. Ở nhà, vợ chồng cùng bàn cách chia việc chăm con. Việc làm mở ra khả năng tự chủ kinh tế. Quan niệm rằng cả hai cùng chăm con phản ánh chuyển biến văn hóa."
+        ],
+        [
+          "!",
+          "Một quy định bảo vệ quyền bình đẳng thuộc cơ sở **chính trị – xã hội**. Thay đổi tập quán trọng nam khinh nữ thuộc cơ sở **văn hóa**. Cả hai cùng hướng tới bình đẳng, nhưng tác động bằng hai cách khác nhau."
+        ]
+      ],
+      "recap": "Có việc làm giúp người phụ nữ chủ động hơn về thu nhập, nên thuộc **cơ sở kinh tế – xã hội**. Thay đổi quan niệm về việc nhà tác động đến nếp nghĩ và cách ứng xử, nên thuộc **cơ sở văn hóa**.",
+      "qs": [
+        [
+          "Lực lượng sản xuất phát triển và quan hệ sản xuất mới hình thành tạo nên cơ sở nào để xây dựng gia đình?",
+          [
+            "Kinh tế – xã hội",
+            "Chính trị – xã hội",
+            "Văn hóa",
+            "Hôn nhân tiến bộ"
+          ],
+          "Cách con người sản xuất, tổ chức lao động và tạo thu nhập ảnh hưởng đến điều kiện sống của mỗi gia đình. Đây là cơ sở kinh tế – xã hội."
+        ],
+        [
+          "Việc thiết lập nhà nước xã hội chủ nghĩa là cơ sở nào để xây dựng gia đình mới?",
+          [
+            "Chính trị – xã hội",
+            "Kinh tế – xã hội",
+            "Văn hóa",
+            "Tâm lý cá nhân"
+          ],
+          "Nhà nước tạo cơ chế và sử dụng pháp luật để bảo vệ quyền, lợi ích của các thành viên."
+        ],
+        [
+          "Một lớp thảo luận giúp phụ huynh từ bỏ định kiến chỉ con trai mới cần học cao. Yếu tố nào thay đổi trực tiếp?",
+          [
+            "Quan niệm văn hóa",
+            "Tổ chức sản xuất",
+            "Kết cấu dân số",
+            "Hình thức sở hữu"
+          ],
+          "Quan niệm “chỉ con trai mới cần học cao” là một định kiến về giới. Khi phụ huynh thay đổi cách nghĩ này, điều thay đổi trực tiếp là quan niệm văn hóa."
+        ],
+        [
+          "Ngoài các cơ sở kinh tế – xã hội, chính trị – xã hội và văn hóa, còn có cơ sở nào để xây dựng gia đình trong thời kỳ quá độ?",
+          [
+            "Chế độ hôn nhân tiến bộ",
+            "Sự thu nhỏ quy mô hộ",
+            "Chức năng tổ chức tiêu dùng",
+            "Quan hệ giữa các thế hệ"
+          ],
+          "Chế độ hôn nhân tiến bộ đặt ra những yêu cầu cụ thể về tự nguyện, một vợ một chồng, bình đẳng giữa vợ chồng và sự bảo đảm về pháp lý."
+        ],
+        [
+          "Hai hành động “mở rộng cơ hội việc làm” và “xóa định kiến về việc nhà” lần lượt nhấn mạnh cơ sở nào?",
+          [
+            "Kinh tế – xã hội và văn hóa",
+            "Văn hóa và kinh tế – xã hội",
+            "Chính trị – xã hội và kinh tế – xã hội",
+            "Văn hóa và chính trị – xã hội"
+          ],
+          "Việc làm tác động đến điều kiện vật chất. Định kiến thuộc hệ giá trị và cách nghĩ."
+        ]
+      ]
+    },
+    {
+      "title": "Hôn nhân tiến bộ và bình đẳng vợ chồng",
+      "slides": "358",
+      "goal": "Giải thích ba yêu cầu của hôn nhân tiến bộ bằng tình huống cụ thể.",
+      "lead": "Hai người tự nguyện kết hôn, nhưng sau đó chỉ một người được quyết định mọi việc trong nhà. Cuộc hôn nhân này còn thiếu điều gì?",
+      "body": [
+        [
+          "p",
+          "Theo giáo trình, **tình yêu chân chính** là nền tảng tình cảm của hôn nhân tiến bộ. Ngoài tình cảm, có ba điều cần xem xét: hai người có tự nguyện kết hôn không, họ đối xử với nhau ra sao và quyền lợi của họ được bảo vệ thế nào."
+        ],
+        [
+          "heading",
+          "Ai quyết định việc kết hôn?"
+        ],
+        [
+          "p",
+          "**Hôn nhân tự nguyện** xuất phát từ tình yêu và quyết định tự do của hai người. Gia đình có thể góp ý, còn việc ép buộc hay sắp đặt thay làm mất tính tự nguyện. Giáo trình cũng đặt vấn đề tự do ly hôn trong quan hệ với trách nhiệm đối với nhau và con cái."
+        ],
+        [
+          "heading",
+          "Hai người sống với nhau như thế nào?"
+        ],
+        [
+          "p",
+          "**Một vợ một chồng, vợ chồng bình đẳng** gắn với sự chung thủy, tôn trọng và quyền tham gia quyết định. Bình đẳng có thể thể hiện qua cách hai người bàn bạc, chia sẻ thời gian chăm sóc và tạo điều kiện cho nhau học tập, làm việc."
+        ],
+        [
+          "heading",
+          "Vì sao còn cần sự bảo đảm về pháp lý?"
+        ],
+        [
+          "p",
+          "**Bảo đảm về pháp lý** giúp xã hội ghi nhận quan hệ hôn nhân và tạo cơ sở bảo vệ quyền, nghĩa vụ giữa các thành viên. Đây là khía cạnh xã hội của một quan hệ có nền tảng tình cảm."
+        ],
+        [
+          ">",
+          "Vợ làm ca tối, chồng đón con. Khi chồng thi nâng bậc, hai người cùng sắp xếp lại thời gian. Cả hai đều được tham gia quyết định và có cơ hội phát triển."
+        ],
+        [
+          "!",
+          "Chia việc theo đúng một nửa trong mọi hoàn cảnh dễ bỏ qua thời gian và khả năng của từng người. Hãy xét quyền lên tiếng và sự thỏa thuận thực tế."
+        ]
+      ],
+      "recap": "Điều còn thiếu là **bình đẳng giữa vợ và chồng**. Tự nguyện trả lời câu hỏi ai quyết định việc kết hôn. Bình đẳng còn đòi hỏi cả hai được lên tiếng và cùng quyết định trong cuộc sống sau đó.",
+      "qs": [
+        [
+          "Theo bài học, nền tảng tình cảm của hôn nhân tự nguyện là gì?",
+          [
+            "Tình yêu chân chính",
+            "Hoàn cảnh kinh tế tương đương",
+            "Sự đồng thuận giữa hai dòng họ",
+            "Cùng nghề nghiệp và trình độ"
+          ],
+          "Tình yêu từ hai phía đi cùng quyền tự do lựa chọn người kết hôn."
+        ],
+        [
+          "Một gia đình buộc con kết hôn với người do cha mẹ chọn. Yêu cầu nào bị tác động trực tiếp nhất?",
+          [
+            "Sự tự nguyện",
+            "Sự chung thủy sau hôn nhân",
+            "Cách tổ chức chi tiêu",
+            "Trách nhiệm nuôi dưỡng"
+          ],
+          "Ở đây quyền quyết định việc kết hôn của hai người bị thay thế bằng sự ép buộc."
+        ],
+        [
+          "Vợ chồng sắp xếp lại công việc để cả hai lần lượt được học nâng cao tay nghề. Khía cạnh nào nổi bật?",
+          [
+            "Bình đẳng về cơ hội phát triển",
+            "Bảo đảm pháp lý khi kết hôn",
+            "Chức năng tái sản xuất con người",
+            "Lựa chọn hình thức cư trú"
+          ],
+          "Hai người cùng bàn bạc và tạo điều kiện cho cả hai theo đuổi mục tiêu nghề nghiệp."
+        ],
+        [
+          "Xét ở khía cạnh xã hội, việc ghi nhận quan hệ hôn nhân bằng thủ tục pháp lý có ý nghĩa gì?",
+          [
+            "Tạo căn cứ bảo vệ quyền và nghĩa vụ giữa các bên",
+            "Bảo đảm hai người có thu nhập tương đương",
+            "Xác định người có quyền quyết định mọi chi tiêu",
+            "Quy định hai người có chung cách nuôi dạy con"
+          ],
+          "Bảo đảm về pháp lý thể hiện sự ghi nhận và trách nhiệm trong quan hệ hôn nhân."
+        ],
+        [
+          "Hai người tự chọn bạn đời và đã đăng ký kết hôn. Sau đó, người có thu nhập cao hơn tự quyết định mọi việc. Họ còn thiếu điều gì?",
+          [
+            "Bình đẳng giữa vợ và chồng",
+            "Sự tự nguyện khi kết hôn",
+            "Sự ghi nhận về mặt pháp lý",
+            "Sự độc lập về nơi ở"
+          ],
+          "Hai người đã tự nguyện kết hôn và hoàn tất thủ tục. Tuy nhiên, quyền quyết định chỉ thuộc về một người nên họ chưa bình đẳng trong đời sống chung."
+        ]
+      ]
+    },
+    {
+      "title": "Gia đình Việt Nam thay đổi về quy mô và quan hệ",
+      "slides": "359–362",
+      "goal": "Phân biệt sự thay đổi số người, số thế hệ và vai trò của từng thành viên.",
+      "lead": "Con cái ra ở riêng nhưng vẫn thay phiên chăm ông bà. Điều gì đã đổi và điều gì vẫn được giữ?",
+      "body": [
+        [
+          "p",
+          "Có ba góc nhìn khi phân tích biến đổi của gia đình Việt Nam. Đó là **quy mô, kết cấu**, **các chức năng** và **các mối quan hệ**. Hai gia đình có cùng số thành viên vẫn có thể khác về kết cấu và cách ra quyết định."
+        ],
+        [
+          "heading",
+          "Đếm người rồi xem các thế hệ"
+        ],
+        [
+          "table",
+          [
+            "Góc nhìn",
+            "Câu hỏi để nhận diện",
+            "Dấu hiệu"
+          ],
+          [
+            [
+              "Quy mô",
+              "Có bao nhiêu người?",
+              "Gia đình từ sáu người xuống bốn người"
+            ],
+            [
+              "Kết cấu",
+              "Những thế hệ nào cùng sống?",
+              "Từ ba thế hệ về hai thế hệ"
+            ],
+            [
+              "Quan hệ",
+              "Ai quyết định và chăm sóc ai?",
+              "Vợ chồng bàn bạc, con cái được lắng nghe"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Công nghiệp hóa, đô thị hóa và di chuyển vì học tập, việc làm góp phần làm quy mô hộ thu nhỏ. **Gia đình hạt nhân** với cha mẹ và con là mô hình thường gặp. Gia đình mở rộng có thể gồm ông bà hoặc họ hàng cùng sinh sống."
+        ],
+        [
+          ">",
+          "Hằng ngày ông bà từng đón cháu. Sau khi gia đình chuyển đến gần nơi làm việc, cha mẹ chủ động phân công đưa đón và gọi video cho ông bà. Không gian sống, cách chăm sóc và cách giữ liên lạc cùng thay đổi."
+        ],
+        [
+          "heading",
+          "Mặt thuận lợi và thách thức"
+        ],
+        [
+          "p",
+          "Khi ít người cùng sống dưới một mái nhà, các thành viên có thể có thêm không gian riêng và tự chủ hơn. Tuy nhiên, nếu ở xa nhau, việc chăm sóc người cao tuổi cũng khó sắp xếp hơn. Trong nhiều gia đình, các quyết định lớn dần được bàn bạc chung. Khi cha mẹ và con cái có quan điểm khác nhau về nghề nghiệp hay lối sống, việc lắng nghe nhau càng cần thiết."
+        ],
+        [
+          "!",
+          "Hãy phân biệt một xu hướng phổ biến với đặc điểm của từng nhà. Sống riêng vẫn có thể gắn với việc chăm sóc thường xuyên."
+        ]
+      ],
+      "recap": "Số người và số thế hệ sống chung đã thay đổi, tức là **quy mô và kết cấu hộ gia đình** đã khác trước. Việc thay phiên chăm ông bà cho thấy sự gắn bó và trách nhiệm giữa các thế hệ vẫn được duy trì.",
+      "qs": [
+        [
+          "Hai gia đình cùng có bốn người, một nhà gồm hai thế hệ, nhà kia ba thế hệ. Điểm khác trực tiếp là gì?",
+          [
+            "Kết cấu gia đình",
+            "Quy mô tính bằng số người",
+            "Mức độ gắn bó tình cảm",
+            "Thu nhập bình quân"
+          ],
+          "Cùng bốn người nên quy mô bằng nhau. Số thế hệ khác nhau thuộc về kết cấu."
+        ],
+        [
+          "Kiểu gia đình gồm cha mẹ và con cùng sinh sống thường được gọi là gì?",
+          [
+            "Gia đình hạt nhân",
+            "Gia đình mở rộng",
+            "Gia đình huyết tộc",
+            "Gia đình Punaluan"
+          ],
+          "Hạt nhân mô tả cấu trúc gồm cha mẹ và con. Mở rộng thường có thêm thế hệ hoặc họ hàng khác."
+        ],
+        [
+          "Điều gì thể hiện sự thay đổi quan hệ vợ chồng rõ nhất?",
+          [
+            "Từ một người tự quyết sang cả hai cùng bàn bạc",
+            "Từ sáu người sống chung còn bốn người",
+            "Từ ba thế hệ chung nhà còn hai thế hệ",
+            "Từ tự trồng rau sang mua ngoài chợ"
+          ],
+          "Quyền tham gia quyết định là khía cạnh của quan hệ vợ chồng. Các ý còn lại nói đến số người, kết cấu và tiêu dùng."
+        ],
+        [
+          "Gia đình hạt nhân sống xa họ hàng có thể gặp thách thức nào gắn trực tiếp với khoảng cách địa lý?",
+          [
+            "Khó thu xếp chăm sóc trực tiếp người cao tuổi",
+            "Khó xác định số thành viên trong nhà",
+            "Khó phân biệt họ hàng theo huyết thống",
+            "Khó thống kê số thế hệ cùng sống"
+          ],
+          "Ở xa làm tăng thời gian và công sức cần thiết để hỗ trợ trực tiếp người thân."
+        ],
+        [
+          "Chọn cách nhận xét phù hợp về xu hướng gia đình thu nhỏ.",
+          [
+            "Có thể tăng tính tự chủ đồng thời làm giảm hỗ trợ trực tiếp",
+            "Quy mô giảm chứng tỏ tình cảm giữa các thế hệ giảm",
+            "Sống riêng đồng nghĩa trách nhiệm của các con chấm dứt",
+            "Ít người hơn chứng tỏ quyền quyết định được chia đều"
+          ],
+          "Tác động có cả hai mặt. Mức độ gắn bó và bình đẳng cần được đánh giá qua cách ứng xử thực tế."
+        ]
+      ]
+    },
+    {
+      "title": "Khi chức năng gia đình thay đổi",
+      "slides": "361–362",
+      "goal": "Phân biệt chức năng vẫn còn với cách thực hiện chức năng đã thay đổi.",
+      "lead": "Con học cả ngày ở trường thì gia đình còn giữ vai trò giáo dục không?",
+      "body": [
+        [
+          "p",
+          "Chức năng là việc gia đình đảm nhận. Khi nói chức năng gia đình **thay đổi**, ta có thể đang nói đến mục tiêu mới, cách làm mới hoặc việc có thêm người cùng tham gia. Hãy xem từng ví dụ trong bảng."
+        ],
+        [
+          "table",
+          [
+            "Chức năng",
+            "Xu hướng được phân tích trong giáo trình"
+          ],
+          [
+            [
+              "Tái sản xuất con người",
+              "Sinh con có kế hoạch hơn, quan tâm điều kiện nuôi dạy và từng bước khắc phục tâm lý phải có con trai"
+            ],
+            [
+              "Kinh tế và tổ chức tiêu dùng",
+              "Từ làm ra để nhà mình dùng đến sản xuất để bán, rồi gắn với thị trường rộng hơn. Nhu cầu tiêu dùng cũng đa dạng hơn"
+            ],
+            [
+              "Nuôi dưỡng, giáo dục",
+              "Tăng đầu tư học tập, phối hợp với nhà trường và xã hội, chú ý cả kiến thức, kỹ năng và nhân cách"
+            ],
+            [
+              "Tình cảm, tâm sinh lý",
+              "Sự hòa hợp, tôn trọng và chia sẻ có vai trò ngày càng lớn đối với độ bền của gia đình"
+            ]
+          ]
+        ],
+        [
+          "heading",
+          "Từ trồng rau để ăn đến trồng rau để bán"
+        ],
+        [
+          "flow",
+          [
+            "Trồng rau để nhà ăn",
+            "Trồng rau bán tại chợ",
+            "Tham gia chuỗi cung ứng cho nhiều tỉnh và xuất khẩu"
+          ]
+        ],
+        [
+          "p",
+          "Bước đầu tiên đổi **mục đích** từ tự cấp sang bán hàng. Bước tiếp theo mở rộng **phạm vi thị trường**. Ở từng gia đình, các cách làm này vẫn có thể cùng tồn tại."
+        ],
+        [
+          ">",
+          "Bố mẹ nhờ cô giáo hướng dẫn con học đọc, nhưng buổi tối vẫn cùng con đọc truyện và tập nói lời cảm ơn. Hai môi trường giáo dục bổ sung cho nhau."
+        ],
+        [
+          "!",
+          "Bố mẹ và con tranh luận về quyền chọn ngành là thay đổi trong **quan hệ** giữa các thế hệ. Tăng đầu tư học phí và phối hợp với thầy cô lại là thay đổi trong **chức năng giáo dục**."
+        ]
+      ],
+      "recap": "Có. Thầy cô có thể dạy trẻ đọc chữ, còn cha mẹ đọc truyện cùng con và hướng dẫn con cách ứng xử. Điều thay đổi là **cách thực hiện** chức năng giáo dục: gia đình và nhà trường cùng tham gia.",
+      "qs": [
+        [
+          "Một gia đình trước đây dệt vải để dùng, nay dệt theo đơn đặt hàng. Mục đích sản xuất đã thay đổi thế nào?",
+          [
+            "Từ tự cấp sang sản xuất hàng hóa",
+            "Từ thị trường trong nước sang xuất khẩu",
+            "Từ gia đình mở rộng sang hạt nhân",
+            "Từ làm công ăn lương sang tự cấp"
+          ],
+          "Trước đây, vải được làm ra để gia đình sử dụng. Nay vải được làm ra để bán, nên đây là bước chuyển từ tự cấp sang sản xuất hàng hóa."
+        ],
+        [
+          "Một gia đình trước đây bán hàng trong nước, nay bán thêm ra nước ngoài. Điều gì thay đổi rõ nhất?",
+          [
+            "Phạm vi thị trường",
+            "Số thế hệ trong nhà",
+            "Mục đích từ tự dùng sang bán",
+            "Quan hệ huyết thống"
+          ],
+          "Cả trước và sau, gia đình đều làm ra hàng hóa để bán. Điều thay đổi là phạm vi thị trường, từ trong nước mở rộng ra nước ngoài."
+        ],
+        [
+          "Cha mẹ bàn với trường để hỗ trợ con rèn kỹ năng giao tiếp. Nhận định nào phù hợp?",
+          [
+            "Gia đình phối hợp với môi trường giáo dục khác",
+            "Trường thay thế hẳn chức năng gia đình",
+            "Gia đình chỉ còn nhiệm vụ trả học phí",
+            "Đây chỉ là thay đổi số người trong hộ"
+          ],
+          "Việc cùng lập kế hoạch cho thấy gia đình vẫn chủ động tham gia nuôi dạy con."
+        ],
+        [
+          "Một cặp vợ chồng cân nhắc điều kiện nuôi dạy trước khi sinh con, không đòi phải có con trai. Họ thể hiện xu hướng nào?",
+          [
+            "Chủ động trong việc sinh con, bớt định kiến giới",
+            "Tách hoạt động tiêu dùng khỏi gia đình",
+            "Chuyển vai trò chăm sóc sang họ hàng",
+            "Mở rộng kết cấu nhiều thế hệ"
+          ],
+          "Hai người cân nhắc khả năng chăm sóc, nuôi dạy trước khi quyết định sinh con. Họ cũng không đặt nặng chuyện phải có con trai. Điều đó cho thấy họ chủ động hơn trong việc sinh con và bớt định kiến giới."
+        ],
+        [
+          "Khi phân tích sự bền vững của hôn nhân, việc coi trọng mức độ đồng cảm hơn sức ép của họ hàng nhấn mạnh điều gì?",
+          [
+            "Nhu cầu tình cảm và sự hòa hợp",
+            "Tính tự cấp của kinh tế hộ",
+            "Hình thức tổ chức sản xuất",
+            "Sự tăng lên của quy mô hộ"
+          ],
+          "Đồng cảm là khả năng hiểu cảm xúc của nhau. Đó là yếu tố tinh thần trong sự gắn bó của các thành viên."
+        ]
+      ]
+    },
+    {
+      "title": "Xây dựng gia đình Việt Nam và trách nhiệm của sinh viên",
+      "slides": "363–366",
+      "goal": "Nhớ bốn phương hướng, biết áp dụng vào việc học, chi tiêu và chăm sóc người thân.",
+      "lead": "Sinh viên đi học xa, chưa kiếm ra tiền thì có thể chia sẻ trách nhiệm với gia đình bằng cách nào?",
+      "body": [
+        [
+          "p",
+          "Một gia đình cần nguồn thu nhập ổn định, sự quan tâm giữa các thành viên và điều kiện để mỗi người phát triển. Từ những nhu cầu rất gần gũi ấy, ta có thể hiểu bốn phương hướng xây dựng gia đình Việt Nam dưới đây."
+        ],
+        [
+          "table",
+          [
+            "Phương hướng",
+            "Cách nhận ra qua ví dụ"
+          ],
+          [
+            [
+              "Tăng cường sự lãnh đạo của Đảng, nâng cao nhận thức xã hội về gia đình",
+              "Có chủ trương và hoạt động giúp người dân hiểu trách nhiệm của từng thành viên"
+            ],
+            [
+              "Phát triển kinh tế – xã hội, nâng cao đời sống vật chất và kinh tế hộ",
+              "Hỗ trợ việc làm, dạy nghề, tạo điều kiện để hộ có sinh kế ổn định"
+            ],
+            [
+              "Kế thừa giá trị truyền thống và tiếp thu tiến bộ",
+              "Giữ lòng hiếu thảo, tình nghĩa, đồng thời tôn trọng bình đẳng và quyền lựa chọn"
+            ],
+            [
+              "Nâng chất lượng phong trào xây dựng gia đình văn hóa",
+              "Chú trọng nếp sống, cách cư xử thực tế, tránh chạy theo số danh hiệu"
+            ]
+          ]
+        ],
+        [
+          "heading",
+          "Khi còn đi học, bạn có thể làm gì cho gia đình?"
+        ],
+        [
+          "p",
+          "Trách nhiệm với gia đình có thể bắt đầu từ việc tự chăm lo cho bản thân. Khi chưa có thu nhập, bạn vẫn có thể giúp bố mẹ bớt lo bằng cách chủ động trong **học tập, rèn luyện và chăm sóc bản thân**."
+        ],
+        [
+          "table",
+          [
+            "Việc bạn có thể làm",
+            "Ví dụ khi đi học xa nhà"
+          ],
+          [
+            [
+              "Học tập",
+              "Chia đồ án thành từng phần, đặt lịch làm theo tuần. Nếu chưa hiểu bài, hỏi bạn hoặc giảng viên sớm để tránh dồn việc vào cuối kỳ."
+            ],
+            [
+              "Rèn luyện",
+              "Giữ lời hứa với nhóm, tự làm phần việc của mình, kiểm tra lại thông tin tìm được trên mạng và trung thực khi dùng công cụ hỗ trợ học tập."
+            ],
+            [
+              "Chăm sóc bản thân",
+              "Dành thời gian ăn, ngủ và vận động. Nếu đang quá tải, hãy nói với người thân hoặc tìm người hỗ trợ thay vì cố tự xoay xở một mình."
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Minh ở trọ xa nhà. Cuối tháng, Minh thấy tiền trọ sắp tăng, trong khi kỳ này còn phải mua linh kiện làm đồ án. Minh xem lại các khoản chi, hỏi nhóm xem có thể dùng chung thiết bị nào rồi báo sớm cho gia đình để cùng tính. Minh vừa chủ động giải quyết khó khăn, vừa giữ được sự tin cậy với người nhà."
+        ],
+        [
+          "!",
+          "**Văn hóa gia đình** là những giá trị và cách mọi người cư xử với nhau hằng ngày. **Gia đình văn hóa** là hình mẫu mà các gia đình hướng tới, cũng là tên một danh hiệu. Ngày Gia đình Việt Nam là **28/6**."
+        ]
+      ],
+      "recap": "Bạn có thể học đều, rèn kỹ năng để dần tự lập, giữ gìn sức khỏe, tính toán chi tiêu và hỏi thăm người nhà. Khi gặp khó khăn, báo sớm để cả nhà cùng bàn cũng là một cách có trách nhiệm.",
+      "qs": [
+        [
+          "Địa phương mở lớp dạy nghề và kết nối đầu ra cho sản phẩm của các hộ. Hoạt động này trực tiếp phục vụ hướng nào?",
+          [
+            "Nâng đời sống vật chất và kinh tế hộ",
+            "Cải tiến việc bình xét danh hiệu",
+            "Giáo dục truyền thống dòng họ",
+            "Thay đổi kết cấu các thế hệ"
+          ],
+          "Dạy nghề và đầu ra cho sản phẩm tác động trực tiếp đến việc làm và thu nhập của hộ."
+        ],
+        [
+          "Cách nào thể hiện sự kế thừa có chọn lọc?",
+          [
+            "Giữ lòng hiếu thảo và chia đều cơ hội học tập cho con",
+            "Giữ mọi tập quán vì đã có từ lâu",
+            "Bỏ nếp chăm sóc người già để đề cao tự lập",
+            "Chỉ giao cho con gái nghĩa vụ chăm sóc"
+          ],
+          "Hiếu thảo là giá trị đáng giữ. Cơ hội học tập bình đẳng giúp khắc phục tập quán trọng nam khinh nữ."
+        ],
+        [
+          "Cụm nào chỉ hệ giá trị và cách các thành viên cư xử với nhau trong đời sống hằng ngày?",
+          [
+            "Văn hóa gia đình",
+            "Quy mô gia đình",
+            "Kinh tế hộ gia đình",
+            "Gia đình hạt nhân"
+          ],
+          "Văn hóa gia đình nói về nếp nghĩ, thói quen và cách cư xử. Gia đình hạt nhân nói về kết cấu."
+        ],
+        [
+          "Ngày Gia đình Việt Nam được nhắc trong bài kiểm tra số 3 là ngày nào?",
+          [
+            "28 tháng 6",
+            "28 tháng 5",
+            "28 tháng 7",
+            "28 tháng 4"
+          ],
+          "Mốc được đánh dấu đúng trong bài kiểm tra là 28/6. Có thể liên hệ với chủ đề xây dựng gia đình Việt Nam."
+        ],
+        [
+          "Sinh viên năm nhất chưa đi làm. Hành động nào thể hiện cả trách nhiệm học tập và chăm sóc bản thân?",
+          [
+            "Lập lịch học vừa sức, ngủ đủ và tìm hỗ trợ khi gặp khó",
+            "Thường xuyên thức trắng để nhận thêm việc",
+            "Bỏ học để có thu nhập ngay dù chưa bàn với nhà",
+            "Giấu tình trạng kiệt sức vì sợ người thân lo"
+          ],
+          "Rèn kỷ luật học tập đi cùng giữ sức khỏe giúp duy trì khả năng học và dần tự lập. Thu nhập chỉ là một cách đóng góp."
+        ]
+      ]
+    }
+  ],
+  "review": [
+    [
+      1,
+      "Hai anh em ruột được nuôi ở hai gia đình khác nhau từ nhỏ. Mối quan hệ nào vẫn gắn kết họ?",
+      [
+        "Huyết thống",
+        "Hôn nhân",
+        "Cùng nơi cư trú",
+        "Cùng hoạt động kinh tế"
+      ],
+      "Anh em ruột cùng dòng máu. Cách tổ chức nuôi dưỡng không thay đổi căn cứ này."
+    ],
+    [
+      1,
+      "Vì sao không thể dùng tiêu chí “cùng sống dưới một mái nhà” để nhận diện mọi gia đình?",
+      [
+        "Người thân có thể sống xa nhau, còn người ở chung có thể chỉ là bạn trọ",
+        "Hôn nhân luôn đòi hỏi sống cùng ba thế hệ",
+        "Chỉ người có quan hệ sinh học mới thuộc gia đình",
+        "Người sống cùng nhau mặc nhiên có quan hệ nuôi dưỡng"
+      ],
+      "Cùng địa chỉ không phải điều kiện đủ hoặc bắt buộc để có quan hệ gia đình. Cần xét quan hệ và trách nhiệm giữa các thành viên."
+    ],
+    [
+      2,
+      "Học được thói quen xếp hàng ở nơi công cộng, An về nhà hướng dẫn em nhỏ. Sau đó, em cũng xếp hàng khi mua đồ ở trường. Gia đình giữ vai trò gì trong ví dụ này?",
+      [
+        "Cầu nối giữa cá nhân và xã hội",
+        "Đơn vị sản xuất tự cấp",
+        "Tổ ấm về mặt tình cảm",
+        "Thiết chế đứng ngoài xã hội"
+      ],
+      "Chuẩn mực đi từ xã hội vào nhà rồi qua thành viên trở lại xã hội. Hình ảnh cầu nối diễn tả đúng quá trình ấy."
+    ],
+    [
+      2,
+      "Khi nói mỗi gia đình ổn định góp phần tạo nên một xã hội ổn định, ta đang ví gia đình với hình ảnh nào?",
+      [
+        "Tế bào của xã hội",
+        "Tổ ấm của mỗi cá nhân",
+        "Tập thể nghề nghiệp",
+        "Mạng lưới tiêu thụ"
+      ],
+      "Cũng như tế bào là đơn vị cơ bản của cơ thể, gia đình là đơn vị cơ sở góp phần duy trì và phát triển xã hội."
+    ],
+    [
+      3,
+      "Trong buổi tối, mẹ kiểm tra hóa đơn rồi ngồi nghe con kể chuyện bị điểm kém. Hai chức năng lần lượt là gì?",
+      [
+        "Tổ chức tiêu dùng rồi duy trì tình cảm",
+        "Tái sản xuất con người rồi giáo dục",
+        "Duy trì tình cảm rồi tổ chức tiêu dùng",
+        "Giáo dục rồi tái sản xuất con người"
+      ],
+      "Xem hóa đơn là quản lý chi tiêu. Lắng nghe tâm sự giúp con được chia sẻ và an ủi."
+    ],
+    [
+      3,
+      "Chức năng đặc thù nào của gia đình giúp duy trì nòi giống và tạo ra thế hệ mới cho xã hội?",
+      [
+        "Tái sản xuất ra con người",
+        "Tổ chức tiêu dùng",
+        "Xã hội hóa trẻ em",
+        "Duy trì tình cảm"
+      ],
+      "Sinh con giúp các thế hệ nối tiếp nhau. Giáo trình gọi chức năng này là tái sản xuất ra con người. Còn nuôi dưỡng và giáo dục giúp đứa trẻ lớn lên và hình thành nhân cách."
+    ],
+    [
+      3,
+      "Ông đưa cháu đi chợ chủ yếu để dạy cháu giữ lời hứa và trả đủ tiền. Chức năng nào được nhấn mạnh?",
+      [
+        "Nuôi dưỡng và giáo dục",
+        "Tổ chức tiêu dùng",
+        "Tái sản xuất con người",
+        "Tổ chức sản xuất"
+      ],
+      "Bối cảnh có mua bán nhưng mục đích chính là dạy cháu chuẩn mực trung thực, một nội dung giáo dục."
+    ],
+    [
+      4,
+      "Tạo cơ hội để phụ nữ đi làm, có thu nhập và tự chủ về vật chất giúp củng cố cơ sở nào của gia đình?",
+      [
+        "Kinh tế – xã hội",
+        "Văn hóa",
+        "Chế độ hôn nhân",
+        "Tín ngưỡng"
+      ],
+      "Công việc và thu nhập tạo điều kiện để phụ nữ tự chủ về vật chất. Vì vậy, tác động đầu tiên là đến cơ sở kinh tế – xã hội."
+    ],
+    [
+      4,
+      "Nhà nước ban hành quy định bảo vệ quyền lợi của các thành viên trong gia đình. Đây là ví dụ về cơ sở nào?",
+      [
+        "Chính trị – xã hội",
+        "Kinh tế – xã hội",
+        "Địa lý tự nhiên",
+        "Kỹ thuật sản xuất"
+      ],
+      "Trong ví dụ này, Nhà nước dùng quy định pháp luật để bảo vệ quyền lợi của các thành viên. Đó là cơ sở chính trị – xã hội của việc xây dựng gia đình."
+    ],
+    [
+      4,
+      "Một chương trình xóa quan niệm “việc nhà chỉ dành cho phụ nữ” chủ yếu làm thay đổi yếu tố nào?",
+      [
+        "Giá trị và nhận thức văn hóa",
+        "Quan hệ huyết thống",
+        "Số thế hệ cùng sống",
+        "Trình độ công cụ lao động"
+      ],
+      "Định kiến là một nếp nghĩ đã hình thành trong xã hội. Thay đổi định kiến thuộc phương diện văn hóa."
+    ],
+    [
+      5,
+      "Một cặp đôi tự chọn nhau nhưng sau khi cưới, người chồng tự quyết mọi khoản chi vì kiếm được nhiều tiền hơn. Yêu cầu nào bị xem nhẹ?",
+      [
+        "Bình đẳng giữa vợ và chồng",
+        "Tự nguyện khi lựa chọn bạn đời",
+        "Duy trì một vợ một chồng",
+        "Quyền chọn nơi gặp mặt"
+      ],
+      "Tự nguyện lúc kết hôn chưa bảo đảm bình đẳng trong đời sống chung. Thu nhập không quyết định quyền được tham gia bàn bạc."
+    ],
+    [
+      5,
+      "Hai người bị gia đình ép phải cưới nhau để giữ quan hệ làm ăn. Dù có lễ cưới rất lớn, nguyên tắc nào đã bị vi phạm?",
+      [
+        "Tự nguyện trong hôn nhân",
+        "Tổ chức kinh tế hộ",
+        "Chia sẻ việc nhà",
+        "Nuôi dưỡng và giáo dục con"
+      ],
+      "Quyền lựa chọn người kết hôn thuộc về chính hai người. Lợi ích làm ăn hay quy mô lễ cưới không thể thay thế sự đồng thuận."
+    ],
+    [
+      5,
+      "Vì sao hôn nhân tiến bộ cần được bảo đảm về mặt pháp lý?",
+      [
+        "Để xác lập và bảo vệ quyền, nghĩa vụ của các bên",
+        "Để thay thế tình cảm và sự tự nguyện",
+        "Để họ hàng chọn người phối ngẫu",
+        "Để ấn định ai phải là người kiếm tiền"
+      ],
+      "Sự thừa nhận về pháp lý tạo căn cứ bảo vệ các bên, chứ không quyết định thay họ về tình cảm."
+    ],
+    [
+      6,
+      "Ông bà, cha mẹ và các con từng sống chung, nay tách thành hai hộ gần nhau và vẫn thường xuyên qua lại. Điều gì chắc chắn đã thay đổi?",
+      [
+        "Kết cấu của hộ sống chung đã thay đổi",
+        "Các thế hệ không còn quan hệ gia đình",
+        "Chức năng tình cảm đã mất hẳn",
+        "Quyền quyết định tập trung hơn trước"
+      ],
+      "Trước đây ba thế hệ cùng sống trong một hộ, nay đã tách thành hai hộ. Ta biết kết cấu hộ thay đổi, nhưng chưa có căn cứ để cho rằng tình cảm giữa các thế hệ đã giảm."
+    ],
+    [
+      6,
+      "Trước đây chỉ có bố đi làm và quyết định việc lớn. Nay cả bố và mẹ đều có thu nhập và cùng bàn bạc. Gia đình đã thay đổi chủ yếu ở mặt nào?",
+      [
+        "Vai trò và quan hệ vợ chồng",
+        "Số thành viên của hộ",
+        "Quan hệ huyết thống",
+        "Số thế hệ cùng cư trú"
+      ],
+      "Số thành viên không đổi. Điều khác trước là cả hai cùng tạo thu nhập và cùng quyết định việc lớn, nên đây là thay đổi trong vai trò và quan hệ vợ chồng."
+    ],
+    [
+      7,
+      "Trước đây gia đình tự dạy nghề tại nhà. Nay con học trường nghề, cha mẹ cùng hướng dẫn thực hành. Cách diễn giải nào chính xác?",
+      [
+        "Việc giáo dục ngày càng có sự phối hợp giữa các môi trường",
+        "Giáo dục gia đình đã chấm dứt do có trường nghề",
+        "Chức năng tái sản xuất con người đã thay đổi",
+        "Quy mô gia đình thu hẹp do con đi học"
+      ],
+      "Cha mẹ vẫn tham gia dạy con, còn trường nghề cung cấp môi trường học tập có tổ chức. Đây là phối hợp giáo dục."
+    ],
+    [
+      7,
+      "Một hộ chuyển từ làm nước mắm để ăn sang làm nước mắm đóng chai để bán. Chi tiết nào cho thấy chức năng kinh tế của gia đình đã thay đổi?",
+      [
+        "Sản phẩm chuyển sang phục vụ trao đổi trên thị trường",
+        "Chỗ ở được giữ nguyên",
+        "Các thành viên có chung huyết thống",
+        "Gia đình vẫn ăn cùng nhau"
+      ],
+      "Điểm mới là mục đích sản xuất. Sản xuất hàng hóa thuộc biến đổi chức năng kinh tế của gia đình."
+    ],
+    [
+      8,
+      "Phường muốn nâng chất lượng phong trào gia đình văn hóa. Cách nào bám sát mục tiêu nhất?",
+      [
+        "Chú trọng ứng xử tôn trọng, giúp đỡ nhau và đánh giá thực chất",
+        "Chỉ tăng chỉ tiêu số hộ đạt danh hiệu",
+        "Chỉ căn cứ vào diện tích nhà ở",
+        "Chỉ chọn hộ có nhiều thế hệ cùng sống"
+      ],
+      "Chất lượng phong trào thể hiện qua nếp sống và quan hệ thực tế. Một chỉ tiêu số lượng không chứng minh được điều đó."
+    ],
+    [
+      8,
+      "Một sinh viên dự tính hụt tiền trọ vào cuối tháng. Cách nào vừa có trách nhiệm với ngân sách vừa duy trì sự tin cậy trong nhà?",
+      [
+        "Rà lại chi tiêu, báo sớm và cùng gia đình bàn cách xử lý",
+        "Cắt mọi bữa ăn để khỏi phải nói chuyện",
+        "Giấu khó khăn rồi bỏ học để đi làm",
+        "Vay thêm mà không cân nhắc khả năng trả"
+      ],
+      "Rà chi tiêu thể hiện ý thức về kinh tế. Trao đổi sớm giúp các bên hiểu nhau và cùng chọn giải pháp khả thi."
+    ],
+    [
+      8,
+      "Một gia đình duy trì bữa cơm chung, con trai và con gái cùng chăm cha mẹ, mỗi người đều được chọn nghề phù hợp. Phương hướng nào nổi bật?",
+      [
+        "Giữ giá trị tốt đẹp và tiếp nhận quan niệm tiến bộ",
+        "Khôi phục nguyên vẹn phân công theo giới",
+        "Thu hẹp quan hệ giữa các thế hệ",
+        "Chỉ phát triển sản xuất hàng hóa"
+      ],
+      "Sự gắn bó và hiếu thảo được giữ lại, đồng thời cách chia trách nhiệm và cơ hội lựa chọn thể hiện bình đẳng."
+    ]
+  ]
+}

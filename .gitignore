@@ -1,0 +1,16 @@
+# Only the site and its editable sources belong in the public repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/.nojekyll
+!/README.md
+!/index.html
+!/src/
+/src/*
+!/src/*.js
+!/src/*.css
+!/src/shell.html
+!/src/build.py
+!/src/c[1-7].json
+!/src/set-*.json
+!/src/references.json

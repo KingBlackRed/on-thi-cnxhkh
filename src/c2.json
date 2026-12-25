@@ -1,0 +1,1245 @@
+{
+  "n": 2,
+  "title": "Sứ mệnh lịch sử của giai cấp công nhân",
+  "short": "Giai cấp công nhân",
+  "lessons": [
+    {
+      "title": "Nhận diện giai cấp công nhân",
+      "slides": "57–66",
+      "goal": "Phân biệt hai phương diện nghiên cứu với hai tiêu chí nhận diện công nhân trong chủ nghĩa tư bản.",
+      "lead": "Một người lắp ráp linh kiện, một người ngồi trước máy tính để điều khiển dây chuyền. Cả hai có thể là công nhân không?",
+      "body": [
+        [
+          "p",
+          "Ta thường hình dung công nhân là người mặc đồ bảo hộ, đứng bên máy móc. Nhưng khi nhà máy tự động hóa, người điều khiển dây chuyền từ một phòng khác cũng tham gia sản xuất. Theo Mác và Ăngghen, **giai cấp công nhân** là một nhóm xã hội ổn định, ra đời và lớn mạnh cùng nền công nghiệp hiện đại. Họ đại diện cho lực lượng sản xuất tiên tiến."
+        ],
+        [
+          "heading",
+          "Trong xã hội tư bản, hãy xét hai tiêu chí sau"
+        ],
+        [
+          "table",
+          [
+            "Tiêu chí",
+            "Dấu hiệu cần tìm"
+          ],
+          [
+            [
+              "Phương thức lao động",
+              "Trực tiếp hoặc gián tiếp vận hành công cụ sản xuất có tính công nghiệp ngày càng hiện đại. Nhiều người, nhiều khâu phối hợp với nhau."
+            ],
+            [
+              "Địa vị trong quan hệ sản xuất",
+              "Về cơ bản không sở hữu tư liệu sản xuất chủ yếu, phải bán sức lao động cho nhà tư bản và bị chiếm hữu giá trị thặng dư."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Nhà xưởng, máy móc và nguyên liệu là **tư liệu sản xuất**. Còn khả năng làm việc bằng trí óc và sức lực của một người là **sức lao động**. Theo Mác, khi đi làm thuê, thứ người công nhân bán cho nhà tư bản chính là sức lao động của mình."
+        ],
+        [
+          ">",
+          "Lan lắp ráp linh kiện, còn Minh điều khiển máy. Cả hai cùng nhận lương của chủ nhà máy và đều không sở hữu dây chuyền. Dù thao tác khác nhau, họ có cùng địa vị trong sản xuất. Trong các tác phẩm của Mác và Ăngghen, bạn còn gặp những tên gọi như **giai cấp vô sản**, vô sản hiện đại, công nhân hiện đại hay công nhân đại công nghiệp."
+        ],
+        [
+          "!",
+          "**Hai tiêu chí nhận diện** giúp ta biết một người làm việc bằng cách nào và có địa vị gì trong sản xuất. Còn **hai phương diện nghiên cứu** là hai góc nhìn rộng hơn về cả giai cấp công nhân: kinh tế – xã hội và chính trị – xã hội."
+        ]
+      ],
+      "recap": "Có. Cả hai đều có thể tham gia sản xuất công nghiệp. Để biết họ có thuộc giai cấp công nhân trong xã hội tư bản hay không, còn phải xem họ làm thuê cho ai và ai sở hữu nhà máy, máy móc.",
+      "qs": [
+        [
+          "Hai phương diện cơ bản để nghiên cứu giai cấp công nhân theo quan điểm Mác – Lênin là gì?",
+          [
+            "Kinh tế – xã hội và chính trị – xã hội",
+            "Kinh tế – xã hội và văn hóa – tư tưởng",
+            "Chính trị – xã hội và văn hóa – tư tưởng",
+            "Khoa học – kỹ thuật và kinh tế – xã hội"
+          ],
+          "Hai phương diện tổng quát là kinh tế – xã hội và chính trị – xã hội. Văn hóa – tư tưởng xuất hiện khi phân tích các nội dung sứ mệnh lịch sử."
+        ],
+        [
+          "Cụm “trực tiếp hoặc gián tiếp vận hành công cụ sản xuất có tính công nghiệp” mô tả tiêu chí nào?",
+          [
+            "Phương thức lao động",
+            "Địa vị trong quan hệ sở hữu",
+            "Quyền phân phối sản phẩm",
+            "Lập trường chính trị"
+          ],
+          "Cụm này giải thích người lao động làm việc bằng cách nào. Muốn xét địa vị sở hữu, cần biết ai nắm tư liệu sản xuất chủ yếu."
+        ],
+        [
+          "Trong quan hệ làm thuê tư bản chủ nghĩa, công nhân bán cho nhà tư bản loại hàng hóa đặc biệt nào?",
+          [
+            "Sức lao động",
+            "Thành phẩm của nhà máy",
+            "Tư liệu sản xuất",
+            "Giá trị thặng dư"
+          ],
+          "Sức lao động là khả năng lao động về thể lực và trí lực. Phần giá trị thặng dư xuất hiện trong quá trình sử dụng sức lao động vào sản xuất."
+        ],
+        [
+          "Một người có nhà riêng và xe đi làm. Muốn biết địa vị của họ trong sản xuất tư bản chủ nghĩa, ta còn cần biết gì?",
+          [
+            "Họ có sở hữu tư liệu sản xuất chủ yếu và phải làm thuê hay không",
+            "Họ đã mua nhà bằng khoản vay hay bằng tiền tiết kiệm",
+            "Họ làm ca sáng hay ca đêm, đi làm bằng phương tiện nào",
+            "Họ có bằng đại học hay chứng chỉ nghề nghiệp nào"
+          ],
+          "Nhà ở và xe đi làm phục vụ sinh hoạt. Điều cần biết là người ấy có nắm tư liệu sản xuất chủ yếu hay phải bán sức lao động để nhận lương."
+        ],
+        [
+          "Cụm nào thường được Mác và Ăngghen dùng để chỉ giai cấp công nhân trong xã hội tư bản?",
+          [
+            "Giai cấp vô sản hiện đại",
+            "Giai cấp tiểu tư sản thành thị",
+            "Toàn thể nhân dân lao động",
+            "Đội ngũ chuyên gia kỹ thuật"
+          ],
+          "Vô sản hiện đại và công nhân đại công nghiệp là các tên gọi trong tác phẩm kinh điển. Nhân dân lao động có phạm vi rộng hơn giai cấp công nhân."
+        ]
+      ]
+    },
+    {
+      "title": "Đặc điểm của lao động công nghiệp",
+      "slides": "66–67",
+      "goal": "Giải thích vì sao đại công nghiệp hình thành giai cấp công nhân và rèn luyện tính tổ chức, kỷ luật, hợp tác.",
+      "lead": "Vì sao chỉ cần tổ kiểm tra linh kiện ngừng làm việc một giờ, cả dây chuyền có thể phải dừng theo?",
+      "body": [
+        [
+          "p",
+          "Trong một dây chuyền, kết quả của khâu trước là điều kiện để khâu sau tiếp tục. Một người khó tự mình làm ra toàn bộ sản phẩm. Khi nhiều người và nhiều đơn vị ngày càng phụ thuộc vào nhau trong lao động, ta nói sản xuất có **tính xã hội hóa cao**."
+        ],
+        [
+          "heading",
+          "Ba đặc điểm gắn với nhau"
+        ],
+        [
+          "table",
+          [
+            "Đặc điểm",
+            "Giải thích qua dây chuyền sản xuất"
+          ],
+          [
+            [
+              "Lao động bằng phương thức công nghiệp",
+              "Máy móc và quy trình hiện đại giúp nhiều người phối hợp, tăng năng suất."
+            ],
+            [
+              "Là sản phẩm của đại công nghiệp",
+              "Nhà máy phát triển tạo ra đội ngũ công nhân ngày càng lớn. Chính họ lại là chủ thể vận hành và cải tiến sản xuất hiện đại."
+            ],
+            [
+              "Tổ chức, kỷ luật và hợp tác",
+              "Các khâu cần đúng chuẩn, đúng lúc. Người lao động phải phối hợp, có trách nhiệm với phần việc của mình và của tập thể."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Công nhân trực tiếp vận hành và cải tiến những công cụ sản xuất hiện đại. Vì vậy, theo quan điểm của Mác và Ăngghen, họ là **đại biểu cho lực lượng sản xuất tiên tiến**. Nước Anh đi đầu trong cách mạng công nghiệp, nên hai ông gọi công nhân Anh là “đứa con đầu lòng của nền công nghiệp hiện đại”."
+        ],
+        [
+          ">",
+          "Giả sử tổ kiểm tra phát hiện cả lô ốc vít sai kích thước. Nếu họ báo ngay, tổ lắp ráp có thể đổi lô khác. Nếu mỗi tổ cứ làm xong phần mình rồi thôi, hàng trăm sản phẩm có thể phải tháo ra làm lại."
+        ],
+        [
+          "!",
+          "“Sản phẩm của đại công nghiệp” nói về hoàn cảnh hình thành của một giai cấp. “Chủ thể của sản xuất hiện đại” nói về vai trò của chính những người lao động ấy khi vận hành nền sản xuất."
+        ]
+      ],
+      "recap": "Tổ lắp ráp cần linh kiện đã qua kiểm tra. Các khâu phụ thuộc vào nhau như vậy nên từng người phải làm đúng quy trình và đúng giờ. Đó là cách lao động công nghiệp rèn tính tổ chức và kỷ luật.",
+      "qs": [
+        [
+          "Trong Tuyên ngôn của Đảng Cộng sản, Mác và Ăngghen coi giai cấp nào là sản phẩm của nền đại công nghiệp?",
+          [
+            "Giai cấp vô sản",
+            "Giai cấp địa chủ",
+            "Giai cấp nông dân",
+            "Giai cấp tiểu tư sản"
+          ],
+          "Khi nhà máy phát triển, ngày càng nhiều người tập trung làm thuê trong các cơ sở công nghiệp. Đó là quá trình hình thành giai cấp vô sản hiện đại."
+        ],
+        [
+          "Cơ sở trực tiếp nhất rèn cho công nhân tính tổ chức và kỷ luật lao động là gì?",
+          [
+            "Sự phối hợp chặt chẽ trong sản xuất công nghiệp",
+            "Nguồn gốc gia đình của từng người lao động",
+            "Sự tương đồng về mức thu nhập trong từng ca",
+            "Việc cùng sinh sống trong một khu dân cư"
+          ],
+          "Các vị trí trong dây chuyền phụ thuộc nhau về thời gian và chất lượng. Yêu cầu khách quan ấy buộc người lao động phối hợp và tuân thủ quy trình."
+        ],
+        [
+          "Một tổ thiết kế máy, tổ khác chế tạo linh kiện, rồi hai tổ nữa lắp ráp và kiểm tra. Ví dụ này cho thấy đặc điểm nào của sản xuất?",
+          [
+            "Tính xã hội hóa của lao động",
+            "Chế độ công hữu của nhà máy",
+            "Sự bình đẳng về phân phối thu nhập",
+            "Quyền sở hữu cổ phần của công nhân"
+          ],
+          "Không tổ nào tự mình làm ra chiếc máy hoàn chỉnh. Sự phụ thuộc giữa các khâu cho thấy sản xuất có tính xã hội hóa cao."
+        ],
+        [
+          "Công nhân nước nào được Mác và Ăngghen gọi là “đứa con đầu lòng của nền công nghiệp hiện đại”?",
+          [
+            "Anh",
+            "Pháp",
+            "Đức",
+            "Mỹ"
+          ],
+          "Anh đi trước trong cách mạng công nghiệp. Vì vậy hình ảnh này gắn với sự ra đời sớm của đội ngũ công nhân công nghiệp Anh."
+        ]
+      ]
+    },
+    {
+      "title": "Sứ mệnh lịch sử và ba mặt nhiệm vụ",
+      "slides": "68–77",
+      "goal": "Trình bày sứ mệnh tổng quát, phân biệt ba nội dung và xác định đúng đối tượng của sự thay đổi về sở hữu.",
+      "lead": "Nếu công nhân đã giành được chính quyền thì vì sao họ vẫn chưa hoàn thành sứ mệnh lịch sử?",
+      "body": [
+        [
+          "p",
+          "Khi nói một giai cấp có **sứ mệnh lịch sử**, ta đang hỏi giai cấp ấy có vai trò gì trong việc chuyển từ xã hội cũ sang xã hội mới. Theo chủ nghĩa Mác – Lênin, giai cấp công nhân thông qua chính đảng của mình để tổ chức và lãnh đạo nhân dân lao động đấu tranh xóa bỏ chủ nghĩa tư bản. Mục tiêu là giải phóng con người khỏi áp bức, bóc lột và xây dựng xã hội cộng sản chủ nghĩa văn minh."
+        ],
+        [
+          "heading",
+          "Những gì cần thay đổi trong xã hội?"
+        ],
+        [
+          "table",
+          [
+            "Nội dung",
+            "Nhiệm vụ chính"
+          ],
+          [
+            [
+              "Kinh tế",
+              "Phát triển lực lượng sản xuất và năng suất lao động, xây dựng quan hệ sở hữu, quản lý, phân phối phù hợp. Hướng tới công hữu về tư liệu sản xuất chủ yếu."
+            ],
+            [
+              "Chính trị – xã hội",
+              "Giành chính quyền, thiết lập nhà nước kiểu mới, xây dựng nền dân chủ xã hội chủ nghĩa và tổ chức đời sống xã hội vì nhân dân lao động."
+            ],
+            [
+              "Văn hóa – tư tưởng",
+              "Cải tạo quan niệm lạc hậu, xây dựng con người mới và các giá trị lao động, công bằng, dân chủ, bình đẳng, tự do."
+            ]
+          ]
+        ],
+        [
+          "heading",
+          "Bốn nét đặc trưng của sứ mệnh"
+        ],
+        [
+          "p",
+          "Sứ mệnh xuất phát từ nền sản xuất xã hội hóa cao. Nó là sự nghiệp của công nhân cùng đông đảo quần chúng vì lợi ích của đa số. Mục tiêu kinh tế là xóa bỏ chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất. Việc giành quyền lực chính trị tạo **tiền đề** để cải tạo xã hội cũ, xây dựng xã hội mới, hướng tới giải phóng con người."
+        ],
+        [
+          ">",
+          "Một chủ nhà máy bán lại nhà máy cho một nhà đầu tư khác. Người đứng tên đã đổi, nhưng nhà máy vẫn thuộc sở hữu tư nhân và công nhân vẫn làm thuê. Như vậy, đổi chủ chưa làm thay đổi chế độ sở hữu."
+        ],
+        [
+          "!",
+          "Từ khóa ở đây là **tư liệu sản xuất**. Xóa bỏ chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất không có nghĩa là xóa bỏ quyền sở hữu quần áo, đồ dùng hay tài sản sinh hoạt cá nhân."
+        ]
+      ],
+      "recap": "Giành chính quyền mới tạo điều kiện để thay đổi xã hội. Sau đó còn phải tổ chức lại sản xuất, xây dựng nhà nước mới và thay đổi những quan niệm, lối sống đã lạc hậu.",
+      "qs": [
+        [
+          "Theo quan điểm Mác – Lênin, giai cấp công nhân thực hiện sứ mệnh lịch sử của mình bằng cách nào?",
+          [
+            "Thông qua chính đảng tiên phong, tổ chức và lãnh đạo nhân dân lao động",
+            "Thông qua từng chủ xưởng, điều chỉnh quan hệ thuê mướn trong từng doanh nghiệp",
+            "Thông qua các nhóm nghề nghiệp, chỉ tập trung tăng tiền lương cho thành viên",
+            "Thông qua sở hữu cổ phiếu, chuyển dần mọi quyết định cho các cổ đông"
+          ],
+          "Thông qua chính đảng của mình, giai cấp công nhân tập hợp và lãnh đạo đông đảo người lao động để thay đổi xã hội. Tăng lương hay cải thiện điều kiện làm việc chỉ giải quyết một phần nhu cầu trước mắt."
+        ],
+        [
+          "Nội dung nào thuộc mặt kinh tế của sứ mệnh lịch sử?",
+          [
+            "Xây dựng quan hệ sở hữu và phân phối phù hợp",
+            "Thiết lập nhà nước mang bản chất giai cấp công nhân",
+            "Xây dựng lối sống tôn trọng lao động sáng tạo",
+            "Thực hiện quyền lực chính trị của nhân dân"
+          ],
+          "Sở hữu, tổ chức quản lý sản xuất và phân phối là các mặt của quan hệ sản xuất. Nhà nước và quyền lực thuộc chính trị, còn lối sống thuộc văn hóa."
+        ],
+        [
+          "Theo Mác và Ăngghen, giai cấp công nhân có nhiệm vụ xóa bỏ chế độ sở hữu nào?",
+          [
+            "Tư hữu tư bản chủ nghĩa về tư liệu sản xuất",
+            "Sở hữu cá nhân đối với vật dụng sinh hoạt",
+            "Công hữu đối với tư liệu sản xuất chủ yếu",
+            "Mọi hình thức sở hữu tài sản của xã hội"
+          ],
+          "Đối tượng được nói đến là chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất, chẳng hạn nhà máy do nhà tư bản làm chủ và dùng để thuê lao động. Đồ dùng sinh hoạt cá nhân không thuộc phạm vi này."
+        ],
+        [
+          "Sau khi giành chính quyền, công nhân và nhân dân lao động dùng công cụ nào để tổ chức xây dựng xã hội mới trên phạm vi cả nước?",
+          [
+            "Nhà nước kiểu mới",
+            "Tổ chức công đoàn cơ sở",
+            "Hiệp hội nghề nghiệp",
+            "Tổ sản xuất tại nhà máy"
+          ],
+          "Nhà nước có quyền lực công và chức năng quản lý xã hội. Các tổ chức ở cơ sở có vai trò riêng, phạm vi của họ hẹp hơn."
+        ],
+        [
+          "Xây dựng thái độ tôn trọng lao động, đề cao bình đẳng và tự do thuộc mặt nào của sứ mệnh?",
+          [
+            "Văn hóa – tư tưởng",
+            "Kinh tế",
+            "Chính trị – xã hội",
+            "Quản lý và phân phối sản phẩm"
+          ],
+          "Câu hỏi nêu các giá trị và thái độ cần hình thành trong đời sống tinh thần. Đây là dấu hiệu của nội dung văn hóa – tư tưởng."
+        ]
+      ]
+    },
+    {
+      "title": "Hai điều kiện khách quan quy định sứ mệnh",
+      "slides": "78–94",
+      "goal": "Giải thích vai trò của địa vị kinh tế và địa vị chính trị – xã hội, phân biệt nguyên nhân với hệ quả của bóc lột.",
+      "lead": "Có phải vì công nhân nghèo hơn các nhóm khác nên họ có sứ mệnh lịch sử không?",
+      "body": [
+        [
+          "p",
+          "Thử hình dung một công nhân được tăng lương. Thu nhập thay đổi, nhưng người ấy vẫn vận hành máy móc của chủ nhà máy và vẫn sống bằng tiền lương. Để giải thích sứ mệnh lịch sử của cả giai cấp công nhân, lý luận Mác – Lênin xét hai **điều kiện khách quan** sau đây."
+        ],
+        [
+          "heading",
+          "Địa vị kinh tế"
+        ],
+        [
+          "p",
+          "Công nhân là những người trực tiếp hoặc gián tiếp vận hành nền sản xuất hiện đại. Khi nhiều nhà máy phải phối hợp để làm ra một sản phẩm, công nhân cũng học được cách tổ chức công việc trên quy mô lớn. Đó là lý do họ được xem là lực lượng đại diện cho **phương thức sản xuất tiên tiến**."
+        ],
+        [
+          "heading",
+          "Địa vị chính trị – xã hội"
+        ],
+        [
+          "p",
+          "Theo Mác, trong quá trình làm việc, công nhân tạo ra một lượng giá trị mới lớn hơn giá trị sức lao động của họ. Nhà tư bản chiếm phần chênh lệch ấy, gọi là **giá trị thặng dư**. Đây là nguồn gốc của sự đối lập về lợi ích giữa hai giai cấp. Đồng thời, mong muốn thoát khỏi áp bức lại là điểm chung giúp công nhân liên minh với những người lao động khác."
+        ],
+        [
+          "table",
+          [
+            "Phẩm chất",
+            "Cơ sở để hiểu"
+          ],
+          [
+            [
+              "Tiên phong, cách mạng triệt để",
+              "Gắn với phương thức sản xuất tiên tiến và có lợi ích trong việc thay đổi tận gốc quan hệ bóc lột."
+            ],
+            [
+              "Tổ chức, kỷ luật cao",
+              "Được rèn trong quá trình lao động công nghiệp có nhiều khâu phụ thuộc lẫn nhau."
+            ],
+            [
+              "Bản chất quốc tế",
+              "Công nhân ở nhiều nước có địa vị và lợi ích cơ bản tương đồng, tạo cơ sở đoàn kết vượt biên giới."
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Giả sử trong một ngày, giá trị sức lao động là 400.000 đồng, còn giá trị mới do người công nhân tạo ra là 600.000 đồng. Theo cách tính của Mác, 200.000 đồng chênh lệch là giá trị thặng dư. Ở đây, 600.000 đồng là **giá trị mới** do lao động tạo ra, chưa tính giá trị nguyên liệu và máy móc chuyển vào sản phẩm."
+        ],
+        [
+          "!",
+          "Nghèo khó có thể là hậu quả của bóc lột. Một người có lương cao vẫn có thể làm thuê, nên chỉ nhìn vào mức sống hoặc số lượng công nhân thì chưa giải thích được vai trò của họ."
+        ]
+      ],
+      "recap": "Không. Theo Mác và Ăngghen, điều quyết định là vị trí của công nhân trong nền sản xuất hiện đại và lợi ích chung của họ với những người lao động khác. Đó là hai điều kiện khách quan.",
+      "qs": [
+        [
+          "Theo Mác và Ăngghen, hai điều kiện khách quan nào quy định sứ mệnh lịch sử của giai cấp công nhân?",
+          [
+            "Địa vị kinh tế và địa vị chính trị – xã hội",
+            "Sự phát triển số lượng và chất lượng công nhân",
+            "Sự lãnh đạo của Đảng và liên minh công – nông",
+            "Trình độ giác ngộ và khả năng tổ chức phong trào"
+          ],
+          "Địa vị kinh tế cho biết công nhân giữ vai trò gì trong sản xuất. Địa vị chính trị – xã hội cho biết họ có lợi ích chung với ai và vì sao có thể liên minh với những người lao động khác."
+        ],
+        [
+          "Cơ sở kinh tế nào giải thích vai trò tiên phong của giai cấp công nhân theo chủ nghĩa Mác – Lênin?",
+          [
+            "Đại diện cho lực lượng sản xuất tiên tiến",
+            "Có thu nhập thấp nhất trong các giai cấp",
+            "Luôn chiếm đa số dân cư trong mọi xã hội",
+            "Có cùng mức tay nghề ở mọi quốc gia"
+          ],
+          "Công nhân gắn với nền đại công nghiệp, là chủ thể của sản xuất hiện đại. Mức thu nhập hay tỷ lệ trong dân cư không quyết định vai trò này."
+        ],
+        [
+          "Vì sao giai cấp công nhân có thể tập hợp đông đảo những người lao động khác?",
+          [
+            "Có lợi ích căn bản thống nhất trong việc xóa áp bức",
+            "Tất cả đều có cùng một nghề và mức thu nhập",
+            "Đều có quan hệ sở hữu hoàn toàn giống nhau",
+            "Mọi tầng lớp đều trực tiếp vận hành máy công nghiệp"
+          ],
+          "Dù làm những nghề khác nhau, họ cùng có lợi ích trong việc xóa bỏ áp bức, bóc lột. Chính lợi ích chung đó tạo cơ sở cho liên minh."
+        ],
+        [
+          "Công nhân ở nhiều nước đoàn kết vì có chung địa vị và lợi ích cơ bản. Điều này thể hiện đặc điểm nào của giai cấp công nhân?",
+          [
+            "Bản chất quốc tế",
+            "Kỷ luật lao động",
+            "Năng lực chuyên môn",
+            "Khả năng quản lý kỹ thuật"
+          ],
+          "Sự tương đồng về lợi ích vượt biên giới quốc gia là cơ sở của bản chất quốc tế. Kỷ luật lại gắn trực tiếp với tổ chức sản xuất."
+        ],
+        [
+          "Trong quan hệ làm thuê tư bản chủ nghĩa, theo Mác, nguồn gốc trực tiếp của giá trị thặng dư là gì?",
+          [
+            "Lao động sống của công nhân làm thuê",
+            "Giá trị máy móc được chuyển vào sản phẩm",
+            "Chi phí nguyên liệu của từng lô hàng",
+            "Phần hao mòn của nhà xưởng và thiết bị"
+          ],
+          "Lao động sống tạo ra giá trị mới. Phần vượt quá giá trị sức lao động bị nhà tư bản chiếm hữu là giá trị thặng dư, còn máy móc và nguyên liệu chuyển giá trị có sẵn vào sản phẩm."
+        ]
+      ]
+    },
+    {
+      "title": "Điều kiện chủ quan và vai trò của Đảng",
+      "slides": "95",
+      "goal": "Phân biệt ba điều kiện chủ quan, xác định nhân tố quan trọng nhất và giải thích quan hệ giữa giai cấp công nhân với Đảng Cộng sản.",
+      "lead": "Một nhà máy tuyển thêm hàng nghìn công nhân. Đông người hơn đã đủ để họ cùng hành động vì một mục tiêu chung chưa?",
+      "body": [
+        [
+          "p",
+          "Vị trí trong sản xuất giúp ta hiểu **vì sao công nhân có thể** đảm nhiệm sứ mệnh lịch sử. Nhưng để **thực hiện được** sứ mệnh đó, họ cần biết mục tiêu của mình, biết tổ chức và phối hợp với nhau. Những việc phụ thuộc vào nỗ lực của chính các lực lượng tham gia được gọi là **điều kiện chủ quan**."
+        ],
+        [
+          "table",
+          [
+            "Điều kiện",
+            "Biểu hiện cụ thể"
+          ],
+          [
+            [
+              "Sự phát triển của giai cấp công nhân",
+              "Số lượng tăng cùng chất lượng. Chất lượng gồm cả ý thức chính trị, trình độ chuyên môn, tay nghề và khả năng làm chủ công nghệ."
+            ],
+            [
+              "Đảng Cộng sản",
+              "Đội tiên phong chính trị, đề ra đường lối, tập hợp và lãnh đạo phong trào. Đây là nhân tố chủ quan quan trọng nhất."
+            ],
+            [
+              "Liên minh giai cấp, tầng lớp",
+              "Công nhân liên minh với nông dân và các tầng lớp lao động khác, tạo sức mạnh xã hội để đạt mục tiêu chung."
+            ]
+          ]
+        ],
+        [
+          "heading",
+          "Từ phong trào đến chính đảng"
+        ],
+        [
+          "p",
+          "Theo lý luận Mác – Lênin, Đảng Cộng sản ra đời khi **chủ nghĩa Mác – Lênin** kết hợp với **phong trào công nhân**. Giai cấp công nhân là cơ sở xã hội của Đảng. Đảng tập hợp những người tiên phong, có tổ chức và đại diện cho lợi ích của giai cấp công nhân cùng nhân dân lao động."
+        ],
+        [
+          ">",
+          "Khi bị chậm lương, một số thợ có thể tự rủ nhau đòi tiền công. Đó là phản ứng trước một vấn đề trước mắt. Nếu họ hiểu nguyên nhân sâu xa, có tổ chức, có lý luận và mục tiêu chính trị lâu dài, phong trào có điều kiện chuyển từ **tự phát** sang **tự giác**."
+        ],
+        [
+          "!",
+          "Trong ba điều kiện trên, Đảng Cộng sản được xem là **nhân tố chủ quan quan trọng nhất** vì Đảng đề ra đường lối và tổ chức phong trào. “Quan trọng nhất” không có nghĩa là chỉ cần một điều kiện này."
+        ]
+      ],
+      "recap": "Chưa. Ngoài số lượng, còn cần tay nghề, nhận thức và khả năng tổ chức. Theo lý luận Mác – Lênin, hai điều kiện chủ quan khác là sự lãnh đạo của Đảng Cộng sản và liên minh với các lực lượng lao động khác.",
+      "qs": [
+        [
+          "Trong các điều kiện chủ quan, nhân tố nào quan trọng nhất để giai cấp công nhân thực hiện sứ mệnh lịch sử?",
+          [
+            "Đảng Cộng sản",
+            "Sự lớn mạnh về số lượng",
+            "Liên minh công nhân và nông dân",
+            "Trình độ chuyên môn của công nhân"
+          ],
+          "Theo lý luận Mác – Lênin, Đảng Cộng sản giữ vai trò quan trọng nhất vì Đảng đề ra đường lối và tổ chức lực lượng. Một phong trào đông người vẫn có thể thiếu mục tiêu chung."
+        ],
+        [
+          "Theo quy luật chung, Đảng Cộng sản hình thành từ sự kết hợp của hai yếu tố nào?",
+          [
+            "Chủ nghĩa Mác – Lênin và phong trào công nhân",
+            "Phong trào công nhân và phong trào nông dân",
+            "Chủ nghĩa Mác – Lênin và phong trào yêu nước",
+            "Phong trào dân chủ và phong trào công đoàn"
+          ],
+          "Sơ đồ chung kết hợp lý luận khoa học với phong trào công nhân. Khi xét trường hợp Việt Nam, bài học bổ sung yếu tố phong trào yêu nước."
+        ],
+        [
+          "Muốn đánh giá đầy đủ chất lượng của đội ngũ công nhân, cần xem xét những yếu tố nào?",
+          [
+            "Ý thức chính trị và năng lực làm chủ công nghệ",
+            "Số lao động mới và số nhà máy được xây thêm",
+            "Số ngành nghề và số địa phương có khu công nghiệp",
+            "Mức lương danh nghĩa và thời gian làm việc bình quân"
+          ],
+          "Chất lượng gồm cả nhận thức về vai trò của giai cấp mình lẫn năng lực chuyên môn. Số người, số nhà máy hay lương bình quân chưa đo được đầy đủ hai mặt đó."
+        ],
+        [
+          "Quan hệ giữa giai cấp công nhân và Đảng Cộng sản được hiểu thế nào?",
+          [
+            "Giai cấp công nhân là cơ sở xã hội, Đảng là đội tiên phong chính trị",
+            "Đảng là cơ sở xã hội, giai cấp công nhân là bộ phận chuyên trách của Đảng",
+            "Đảng và toàn thể giai cấp công nhân có số lượng thành viên như nhau",
+            "Giai cấp công nhân chỉ là tổ chức nghề nghiệp trực thuộc chính đảng"
+          ],
+          "Đảng tập hợp bộ phận tiên phong và đảm nhận vai trò lãnh đạo chính trị. Khái niệm giai cấp công nhân có phạm vi rộng hơn số thành viên của Đảng."
+        ],
+        [
+          "Công nhân cùng nông dân và các tầng lớp lao động khác hành động vì mục tiêu chung dưới sự lãnh đạo của Đảng. Đây là điều kiện chủ quan nào?",
+          [
+            "Liên minh giai cấp, tầng lớp",
+            "Địa vị trong quan hệ sở hữu",
+            "Trình độ cơ giới hóa sản xuất",
+            "Sự gia tăng số lượng công nhân"
+          ],
+          "Khi nhiều giai cấp, tầng lớp phối hợp để đạt mục tiêu chung, đó là liên minh. Nếu chỉ xét trình độ tay nghề của công nhân thì ta đang nói đến chất lượng của riêng một lực lượng."
+        ]
+      ]
+    },
+    {
+      "title": "Công nhân hiện đại thay đổi như thế nào?",
+      "slides": "96–97",
+      "goal": "Phân biệt yếu tố kế thừa với trí tuệ hóa, trung lưu hóa và sự mở rộng sản xuất trên phạm vi quốc tế.",
+      "lead": "Một kỹ thuật viên lập trình rô-bốt, lương khá cao và có vài cổ phiếu của công ty. Người ấy còn có thể là công nhân không?",
+      "body": [
+        [
+          "p",
+          "Trước kia, người thợ có thể phải đứng bên máy để chỉnh từng thao tác. Ngày nay, họ có thể viết chương trình để rô-bốt làm việc đó. **Cách làm việc** đã khác, nhưng cả hai vẫn tham gia vào quá trình sản xuất công nghiệp. Theo quan điểm Mác – Lênin, công nhân vẫn là lực lượng sản xuất hàng đầu. Trong chủ nghĩa tư bản, mâu thuẫn về việc ai chiếm hữu giá trị thặng dư vẫn tồn tại."
+        ],
+        [
+          "heading",
+          "Những biểu hiện mới"
+        ],
+        [
+          "table",
+          [
+            "Xu hướng",
+            "Dấu hiệu nhận biết"
+          ],
+          [
+            [
+              "Trí tuệ hóa, còn gọi là trí thức hóa",
+              "Lao động cần nhiều tri thức, năng lực sáng tạo, kỹ năng số, khả năng điều khiển và cải tiến công nghệ."
+            ],
+            [
+              "Trung lưu hóa ở một bộ phận công nhân",
+              "Mức sống, thu nhập và tiêu dùng có thể gần với tầng lớp trung lưu. Có người tích lũy tài sản hoặc mua cổ phần nhỏ."
+            ],
+            [
+              "Xã hội hóa sản xuất trên phạm vi quốc tế",
+              "Các công đoạn được phân công qua nhiều nước, tạo nên chuỗi giá trị toàn cầu. Ngành nghề và cơ cấu lao động cũng đa dạng hơn."
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Kỹ thuật viên viết chương trình điều khiển rô-bốt thể hiện xu hướng trí tuệ hóa. Lương cao và mức sống khá có thể phản ánh trung lưu hóa. Nếu người này vẫn làm thuê và không nắm quyền chi phối nhà máy, hai thay đổi ấy chưa đủ để kết luận họ đã trở thành nhà tư bản."
+        ],
+        [
+          "p",
+          "Địa vị chính trị còn phụ thuộc vào chế độ xã hội. Theo lý luận môn học, ở các nước xã hội chủ nghĩa, giai cấp công nhân giữ vai trò lãnh đạo thông qua Đảng Cộng sản cầm quyền."
+        ],
+        [
+          "!",
+          "**Trí tuệ hóa** nói về kiến thức và kỹ năng mà công việc đòi hỏi. **Trung lưu hóa** nói về mức sống. Một người có thể học cách vận hành máy mới mà chưa được tăng lương, nên hai thay đổi này không nhất thiết xảy ra cùng lúc."
+        ]
+      ],
+      "recap": "Có. Lập trình rô-bốt cho thấy công việc cần nhiều kiến thức hơn. Lương khá và có cổ phiếu cho biết mức sống, tài sản đã thay đổi. Nếu vẫn sống chủ yếu bằng lương và không chi phối nhà máy, người ấy vẫn có thể là công nhân.",
+      "qs": [
+        [
+          "Công nhân chuyển từ thao tác bằng tay sang đọc dữ liệu cảm biến và chỉnh chương trình điều khiển. Đây là ví dụ về xu hướng nào?",
+          [
+            "Trí tuệ hóa",
+            "Trung lưu hóa",
+            "Chuyển quyền sở hữu nhà xưởng",
+            "Tập trung tư bản"
+          ],
+          "Người thợ cần thêm kiến thức để phân tích dữ liệu và điều khiển máy. Đó là trí tuệ hóa. Ta chưa biết thu nhập của họ có tăng hay không nên chưa thể kết luận về trung lưu hóa."
+        ],
+        [
+          "Dấu hiệu nào trực tiếp phản ánh xu hướng trung lưu hóa ở một bộ phận công nhân?",
+          [
+            "Mức sống và tiêu dùng gần với tầng lớp trung lưu",
+            "Khả năng viết chương trình kiểm soát chất lượng sản phẩm",
+            "Số quốc gia cùng tham gia một chuỗi sản xuất tăng",
+            "Mức độ chuyên môn hóa giữa các phân xưởng cao hơn"
+          ],
+          "Trung lưu hóa mô tả sự thay đổi về thu nhập, tài sản và lối sống. Phần mềm gắn với trí tuệ hóa, còn phân công giữa các nước gắn với xã hội hóa sản xuất."
+        ],
+        [
+          "Điểm tương đồng cơ bản giữa công nhân hiện đại và công nhân thế kỷ XIX là gì?",
+          [
+            "Giữ vai trò chủ thể trong sản xuất công nghiệp",
+            "Cùng phổ biến nghề lập trình dây chuyền tự động",
+            "Cùng có mức sống trung lưu ở phần lớn các ngành",
+            "Cùng tham gia các chuỗi cung ứng kỹ thuật số toàn cầu"
+          ],
+          "Máy móc và công việc thay đổi, nhưng cả hai đều gắn với quá trình sản xuất công nghiệp. Những biểu hiện kỹ thuật số là đặc điểm mới."
+        ],
+        [
+          "Một chiếc điện thoại được thiết kế ở nước này, sản xuất linh kiện ở nước khác và lắp ráp ở nước thứ ba. Điều đó cho thấy xu hướng nào?",
+          [
+            "Tính xã hội hóa của sản xuất vượt biên giới",
+            "Sự hợp tác quốc tế giữa các tổ chức công đoàn",
+            "Sự thay đổi địa vị sở hữu của người làm thuê",
+            "Xu hướng trung lưu hóa ở một bộ phận công nhân"
+          ],
+          "Sự liên kết các khâu ở nhiều nước tạo thành chuỗi giá trị toàn cầu. Điều này chưa cho biết mức sống, sở hữu hay quan hệ thuê mướn của từng người."
+        ],
+        [
+          "Cần biết thêm điều gì trước khi kết luận một lao động có cổ phần nhỏ đã trở thành nhà tư bản?",
+          [
+            "Quyền chi phối tư liệu sản xuất và nguồn sống chủ yếu",
+            "Số năm tham gia vào thị trường mua bán cổ phiếu",
+            "Trình độ học vấn và số chứng chỉ chuyên môn",
+            "Nơi cư trú và mức chi phí sinh hoạt hàng tháng"
+          ],
+          "Việc nắm một ít cổ phần có thể đi cùng địa vị làm thuê. Cần xét người đó có quyền chi phối tư liệu sản xuất và sống chủ yếu từ đâu."
+        ]
+      ]
+    },
+    {
+      "title": "Thực hiện sứ mệnh trên thế giới hiện nay",
+      "slides": "98–100",
+      "goal": "Gắn ba nội dung sứ mệnh với bối cảnh hiện đại và phân biệt mục tiêu trực tiếp với mục tiêu lâu dài.",
+      "lead": "Công nhân cải tiến máy, đề nghị được tham gia quyết định và khuyến khích đồng nghiệp tôn trọng nhau. Ba việc này khác nhau ở đâu?",
+      "body": [
+        [
+          "p",
+          "Cùng trong một nhà máy, có việc làm thay đổi **cách sản xuất**, có việc liên quan đến **quyền của người lao động**, lại có việc tác động đến **suy nghĩ và cách ứng xử**. Đó là ba mặt của sứ mệnh lịch sử mà bạn đã gặp ở mục 2.3."
+        ],
+        [
+          "table",
+          [
+            "Lĩnh vực",
+            "Biểu hiện trong điều kiện hiện đại"
+          ],
+          [
+            [
+              "Kinh tế",
+              "Làm chủ công nghệ để tăng năng suất, cải thiện chất lượng và tiết kiệm tài nguyên. Theo quan điểm Mác – Lênin, sản xuất càng phát triển thì càng tạo thêm điều kiện vật chất cho việc xây dựng chủ nghĩa xã hội."
+            ],
+            [
+              "Chính trị – xã hội",
+              "Đấu tranh vì quyền lợi và quyền làm chủ của người lao động. Nhiệm vụ cụ thể thay đổi theo bối cảnh từng nước."
+            ],
+            [
+              "Văn hóa – tư tưởng",
+              "Đấu tranh trên lĩnh vực ý thức hệ, bảo vệ nền tảng tư tưởng của Đảng Cộng sản, đề cao lao động, sáng tạo, công bằng, dân chủ, bình đẳng và tự do."
+            ]
+          ]
+        ],
+        [
+          "heading",
+          "Vì sao nhiệm vụ chính trị khác nhau giữa các nước?"
+        ],
+        [
+          "p",
+          "Ở **các nước tư bản chủ nghĩa**, mục tiêu trước mắt của công nhân là đấu tranh chống bất công và bất bình đẳng. Về lâu dài, cương lĩnh của các đảng cộng sản đặt mục tiêu giành chính quyền về tay công nhân và nhân dân lao động."
+        ],
+        [
+          ">",
+          "Ở **các nước xã hội chủ nghĩa**, Đảng Cộng sản đã cầm quyền. Vì vậy, nhiệm vụ là lãnh đạo công cuộc đổi mới, giải quyết những vấn đề của thời kỳ quá độ và xây dựng Đảng trong sạch, vững mạnh."
+        ],
+        [
+          "!",
+          "“Bình đẳng” có thể xuất hiện ở hai mặt khác nhau. Đòi quyền được đối xử bình đẳng tại nơi làm việc liên quan đến **quyền lợi**. Giáo dục thái độ tôn trọng sự bình đẳng lại hướng đến **nhận thức**."
+        ]
+      ],
+      "recap": "Cải tiến máy giúp sản xuất hiệu quả hơn, nên thuộc kinh tế. Quyền tham gia quyết định thuộc chính trị – xã hội. Cách mọi người nhìn nhận và đối xử với nhau thuộc văn hóa – tư tưởng.",
+      "qs": [
+        [
+          "Ở các nước tư bản chủ nghĩa, mục tiêu đấu tranh trước mắt của công nhân trên lĩnh vực chính trị – xã hội là gì?",
+          [
+            "Chống bất công và bất bình đẳng xã hội",
+            "Giành chính quyền để thiết lập nhà nước mới",
+            "Xây dựng Đảng Cộng sản đang cầm quyền",
+            "Tổ chức toàn bộ nền kinh tế thời kỳ quá độ"
+          ],
+          "Chống bất công và bất bình đẳng là mục tiêu trước mắt. Còn giành chính quyền là mục tiêu lâu dài trong cương lĩnh của các đảng cộng sản ở những nước này."
+        ],
+        [
+          "Công nhân làm chủ công nghệ sạch, tăng sản lượng và giảm phế phẩm. Họ đang thể hiện rõ nhất mặt nào của sứ mệnh?",
+          [
+            "Kinh tế",
+            "Chính trị – xã hội",
+            "Văn hóa – tư tưởng",
+            "Xây dựng chính đảng"
+          ],
+          "Kết quả được nhấn mạnh là năng suất, chất lượng và tính bền vững của quá trình sản xuất. Đó là nội dung kinh tế."
+        ],
+        [
+          "Ở những nước xã hội chủ nghĩa, nhiệm vụ chính trị – xã hội nào gắn trực tiếp với địa vị của Đảng Cộng sản cầm quyền?",
+          [
+            "Lãnh đạo đổi mới và xây dựng Đảng trong sạch, vững mạnh",
+            "Tổ chức phong trào để lần đầu giành chính quyền về tay công nhân",
+            "Chuyển sang quản lý riêng từng dây chuyền kỹ thuật ở nhà máy",
+            "Điều chỉnh chương trình đào tạo vận hành thiết bị cho từng nghề"
+          ],
+          "Khi đã nắm chính quyền, trọng tâm chuyển sang lãnh đạo quá trình đổi mới, xây dựng Đảng và giải quyết nhiệm vụ của thời kỳ quá độ."
+        ],
+        [
+          "Đâu là ví dụ rõ nhất về thực hiện sứ mệnh trên lĩnh vực văn hóa – tư tưởng trong bối cảnh hiện đại?",
+          [
+            "Bồi dưỡng thái độ coi trọng lao động và tinh thần sáng tạo",
+            "Nâng năng suất nhờ bố trí lại máy trong phân xưởng",
+            "Tổ chức cho người lao động bầu đại diện của mình",
+            "Xác lập phương án phân phối kết quả sản xuất"
+          ],
+          "Bồi dưỡng thái độ và hệ giá trị thuộc đời sống tinh thần. Bố trí sản xuất và phân phối thuộc kinh tế, bầu đại diện liên quan quyền tham gia."
+        ]
+      ]
+    },
+    {
+      "title": "Giai cấp công nhân Việt Nam hình thành và biến đổi",
+      "slides": "101–104",
+      "goal": "Nhận diện nguồn gốc, đặc điểm lịch sử và những biến đổi của công nhân Việt Nam trong công nghiệp hóa.",
+      "lead": "Nếu giai cấp tư sản Việt Nam chưa hình thành thì những công nhân Việt Nam đầu tiên làm thuê cho ai?",
+      "body": [
+        [
+          "p",
+          "Trong các cuộc **khai thác thuộc địa**, thực dân Pháp mở mỏ, lập đồn điền và xây nhà máy ở Việt Nam. Các cơ sở này cần nhiều người làm thuê. Đến đầu thế kỷ XX, giai cấp công nhân Việt Nam đã hình thành, trong khi giai cấp tư sản dân tộc ra đời muộn hơn."
+        ],
+        [
+          "p",
+          "Đại bộ phận công nhân có nguồn gốc từ **nông dân và các tầng lớp lao động khác**. Họ gắn bó tự nhiên với nông dân và cùng có nguyện vọng độc lập dân tộc. Trong hoàn cảnh thuộc địa, đấu tranh cho lợi ích giai cấp gắn liền với đấu tranh giải phóng dân tộc. Ý thức chính trị của giai cấp công nhân phát triển nhanh, nhất là từ khi Đảng Cộng sản Việt Nam ra đời."
+        ],
+        [
+          "heading",
+          "Phân biệt đặc điểm lịch sử với biến đổi hiện nay"
+        ],
+        [
+          "table",
+          [
+            "Khi hình thành",
+            "Trong quá trình đổi mới"
+          ],
+          [
+            [
+              "Số lượng ban đầu ít, xuất phát từ một nước nông nghiệp.",
+              "Số lượng và chất lượng tăng, cơ cấu ngành nghề đa dạng, có mặt ở nhiều thành phần kinh tế."
+            ],
+            [
+              "Gắn bó mật thiết với nông dân và các tầng lớp lao động.",
+              "Công nhân có tri thức, làm chủ công nghệ và lao động trẻ được đào tạo nghề ngày càng quan trọng."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "**Hội nghị Trung ương 6 khóa X** xác định phạm vi giai cấp công nhân Việt Nam gồm người lao động **chân tay và trí óc**, làm công hưởng lương trong sản xuất, kinh doanh, dịch vụ công nghiệp hoặc có tính chất công nghiệp."
+        ],
+        [
+          ">",
+          "Một kỹ thuật viên bảo trì hệ thống tự động làm công hưởng lương trong doanh nghiệp tư nhân có thể thuộc giai cấp công nhân. Cần nhìn vào tính chất công việc và quan hệ lao động."
+        ],
+        [
+          "!",
+          "Ở đây có hai lực lượng khác nhau. **Tư bản thực dân Pháp** đã có mặt và thuê công nhân. **Giai cấp tư sản Việt Nam** mới là lực lượng ra đời sau giai cấp công nhân Việt Nam."
+        ]
+      ],
+      "recap": "Họ làm thuê cho tư bản thực dân Pháp trong các hầm mỏ, đồn điền và nhà máy. Vì vậy, giai cấp công nhân Việt Nam ra đời trước giai cấp tư sản dân tộc mà vẫn có quan hệ đối kháng với tư bản thực dân.",
+      "qs": [
+        [
+          "Giai cấp công nhân Việt Nam hình thành gắn với bối cảnh lịch sử nào?",
+          [
+            "Thực dân Pháp khai thác thuộc địa ở Việt Nam",
+            "Công cuộc Đổi mới từ Đại hội VI",
+            "Công cuộc công nghiệp hóa sau khi đất nước thống nhất",
+            "Quá trình cơ giới hóa nông nghiệp ở miền Bắc sau năm 1954"
+          ],
+          "Việc mở các cơ sở sản xuất và thuê lao động dưới thời thuộc địa tạo điều kiện hình thành đội ngũ công nhân Việt Nam. Ba mốc còn lại thuộc giai đoạn phát triển sau này."
+        ],
+        [
+          "Ở Việt Nam, giai cấp công nhân ra đời trước giai cấp nào?",
+          [
+            "Giai cấp tư sản dân tộc",
+            "Giai cấp nông dân",
+            "Giai cấp địa chủ phong kiến",
+            "Tư bản thực dân Pháp tại Việt Nam"
+          ],
+          "Công nhân Việt Nam hình thành trước giai cấp tư sản dân tộc. Họ trực tiếp làm thuê cho tư bản thực dân đã có mặt tại Việt Nam."
+        ],
+        [
+          "Phần lớn công nhân Việt Nam thời kỳ đầu xuất thân từ đâu?",
+          [
+            "Nông dân và các tầng lớp lao động khác",
+            "Thương nhân và chủ xưởng công nghiệp",
+            "Giới viên chức và các nhà chuyên môn",
+            "Địa chủ và chủ đồn điền trong nước"
+          ],
+          "Nhiều người vốn là nông dân, sau đó vào làm ở mỏ, đồn điền và nhà máy. Nguồn gốc ấy giúp giải thích mối quan hệ gắn bó giữa công nhân với nông dân và các tầng lớp lao động khác."
+        ],
+        [
+          "Theo quan niệm được nêu tại Hội nghị Trung ương 6 khóa X, người lao động nào có thể thuộc giai cấp công nhân Việt Nam?",
+          [
+            "Lao động chân tay và trí óc hưởng lương trong hoạt động có tính công nghiệp",
+            "Mọi người nhận lương trong các cơ quan quản lý hành chính nhà nước",
+            "Cá nhân sở hữu và tự tổ chức hoạt động của mọi doanh nghiệp công nghiệp",
+            "Mọi người trực tiếp canh tác ruộng đất thuộc hộ gia đình ở nông thôn"
+          ],
+          "Cần kết hợp hai dấu hiệu là làm công hưởng lương và hoạt động công nghiệp hoặc có tính chất công nghiệp. Phạm vi gồm cả lao động chân tay và trí óc."
+        ],
+        [
+          "Đặc điểm nào phản ánh sự biến đổi của công nhân Việt Nam trong quá trình đổi mới?",
+          [
+            "Nghề nghiệp đa dạng, công nhân làm chủ công nghệ tăng lên",
+            "Hình thành trước giai cấp tư sản dân tộc đầu thế kỷ XX",
+            "Trực tiếp đối kháng với tư bản thực dân Pháp khi ra đời",
+            "Xuất thân phần lớn từ nông dân trong xã hội thuộc địa"
+          ],
+          "Đa dạng hóa nghề nghiệp và tăng trình độ công nghệ là xu hướng mới. Ba đặc điểm còn lại liên quan hoàn cảnh hình thành của giai cấp công nhân Việt Nam."
+        ]
+      ]
+    },
+    {
+      "title": "Sứ mệnh của giai cấp công nhân Việt Nam",
+      "slides": "103–108",
+      "goal": "Nêu các vai trò, phân loại nhiệm vụ theo ba mặt và nhận ra yếu tố riêng trong sự ra đời của Đảng Cộng sản Việt Nam.",
+      "lead": "Công nhân, nông dân và kỹ sư cùng cải tiến máy sấy lúa. Việc này cho thấy vai trò gì của công nhân Việt Nam?",
+      "body": [
+        [
+          "p",
+          "Trong thời kỳ đổi mới, giai cấp công nhân Việt Nam lãnh đạo cách mạng thông qua đội tiên phong là **Đảng Cộng sản Việt Nam**. Họ đại diện cho phương thức sản xuất tiên tiến, đi đầu trong công nghiệp hóa, hiện đại hóa và là lực lượng nòng cốt trong liên minh **công nhân – nông dân – trí thức**. Đây cũng là cơ sở xã hội quan trọng của Đảng và Nhà nước."
+        ],
+        [
+          "heading",
+          "Nhận diện theo việc đang làm"
+        ],
+        [
+          "table",
+          [
+            "Lĩnh vực",
+            "Nhiệm vụ tiêu biểu tại Việt Nam"
+          ],
+          [
+            [
+              "Kinh tế",
+              "Đi đầu trong công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức và bảo vệ tài nguyên, môi trường. Tăng năng suất gắn với tiến bộ, công bằng xã hội."
+            ],
+            [
+              "Chính trị – xã hội",
+              "Giữ vững bản chất giai cấp công nhân của Đảng, phát huy vai trò nêu gương của cán bộ, đảng viên, tham gia xây dựng và chỉnh đốn Đảng."
+            ],
+            [
+              "Văn hóa – tư tưởng",
+              "Xây dựng con người và nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc. Rèn tác phong công nghiệp, bảo vệ nền tảng tư tưởng của Đảng."
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Nông dân biết vào vụ thu hoạch cần sấy bao nhiêu lúa mỗi ngày. Kỹ sư thiết kế máy theo nhu cầu ấy. Công nhân chạy thử, phát hiện chỗ tốn điện và đề xuất điều chỉnh. Ba bên cùng góp sức nên lúa được sấy kịp thời mà chi phí lại giảm."
+        ],
+        [
+          "heading",
+          "Điểm riêng trong sự ra đời của Đảng ở Việt Nam"
+        ],
+        [
+          "p",
+          "Tại Việt Nam, chủ nghĩa Mác – Lênin kết hợp với **phong trào công nhân** và **phong trào yêu nước**. Yếu tố yêu nước phản ánh sự gắn bó giữa yêu cầu giải phóng giai cấp và giải phóng dân tộc trong hoàn cảnh thuộc địa."
+        ],
+        [
+          "!",
+          "Đẩy mạnh **công nghiệp hóa, hiện đại hóa** là nhiệm vụ kinh tế nổi bật. Còn **xây dựng, chỉnh đốn Đảng** nhằm củng cố vai trò lãnh đạo chính trị."
+        ]
+      ],
+      "recap": "Công nhân cùng kỹ sư đưa công nghệ vào sản xuất và phối hợp với nông dân để giải quyết một nhu cầu thực tế. Qua đó, ta thấy cả vai trò đi đầu trong công nghiệp hóa lẫn vai trò nòng cốt trong liên minh công nhân – nông dân – trí thức.",
+      "qs": [
+        [
+          "Vấn đề kinh tế nổi bật nhất khi thực hiện sứ mệnh của giai cấp công nhân Việt Nam trong thời kỳ đổi mới là gì?",
+          [
+            "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+            "Xây dựng và chỉnh đốn tổ chức đảng trong doanh nghiệp",
+            "Bồi dưỡng lối sống và tác phong công nghiệp cho thanh niên",
+            "Phát huy giá trị văn hóa truyền thống của cộng đồng"
+          ],
+          "Vai trò đi đầu trong công nghiệp hóa, hiện đại hóa là trọng tâm kinh tế. Đào tạo tác phong và xây dựng tổ chức đảng có ý nghĩa riêng ở các lĩnh vực khác."
+        ],
+        [
+          "So với quy luật chung về sự ra đời của Đảng Cộng sản, ở Việt Nam còn có thêm yếu tố nào?",
+          [
+            "Phong trào yêu nước",
+            "Phong trào công nhân",
+            "Chủ nghĩa Mác – Lênin",
+            "Cách mạng công nghiệp"
+          ],
+          "Phong trào công nhân và chủ nghĩa Mác – Lênin đã có trong sơ đồ chung. Ở Việt Nam còn có phong trào yêu nước vì nhiệm vụ giải phóng dân tộc gắn chặt với giải phóng giai cấp."
+        ],
+        [
+          "Tổ chức nào là đội tiên phong chính trị của giai cấp công nhân Việt Nam?",
+          [
+            "Đảng Cộng sản Việt Nam",
+            "Tổng Liên đoàn Lao động Việt Nam",
+            "Mặt trận Tổ quốc Việt Nam",
+            "Hội Liên hiệp Thanh niên Việt Nam"
+          ],
+          "Theo bài học, giai cấp công nhân lãnh đạo cách mạng thông qua Đảng Cộng sản Việt Nam. Công đoàn đóng vai trò trực tiếp trong chăm lo và bảo vệ người lao động."
+        ],
+        [
+          "Hoạt động nào thể hiện rõ nhất nội dung chính trị – xã hội của sứ mệnh tại Việt Nam?",
+          [
+            "Tham gia xây dựng, chỉnh đốn Đảng tại cơ sở",
+            "Đề xuất thiết bị tiết kiệm điện cho nhà máy",
+            "Giáo dục tác phong lao động và lối sống văn minh",
+            "Cải tiến quy trình bảo quản nông sản sau thu hoạch"
+          ],
+          "Xây dựng và chỉnh đốn Đảng gắn trực tiếp với vai trò lãnh đạo chính trị. Thiết bị và quy trình phục vụ sản xuất, còn lối sống thuộc văn hóa."
+        ],
+        [
+          "Ở Việt Nam, giai cấp công nhân giữ vai trò nòng cốt trong liên minh nào?",
+          [
+            "Công nhân, nông dân và đội ngũ trí thức",
+            "Công nhân, doanh nhân và đội ngũ trí thức",
+            "Nông dân, doanh nhân và cán bộ quản lý",
+            "Công nhân, nông dân và chủ doanh nghiệp"
+          ],
+          "Liên minh cơ bản là công nhân – nông dân – trí thức. Khi nói đến giải pháp phát triển lực lượng, bài học còn đề cập việc mở rộng hợp tác với doanh nhân."
+        ]
+      ]
+    },
+    {
+      "title": "Xây dựng đội ngũ công nhân Việt Nam",
+      "slides": "109–113",
+      "goal": "Nhớ năm nhóm giải pháp, phân biệt trách nhiệm của các tổ chức và vận dụng vào một tình huống đổi mới công nghệ.",
+      "lead": "Nhà máy sắp thay dây chuyền cũ bằng máy tự động. Ai sẽ giúp công nhân học cách vận hành máy mới và bảo vệ quyền lợi của họ?",
+      "body": [
+        [
+          "p",
+          "Muốn biết đội ngũ công nhân có phát triển hay không, ta cần nhìn xa hơn con số tuyển dụng. Công nhân có được học nghề, làm chủ thiết bị và rèn kỷ luật lao động không? Họ có việc làm ổn định, chỗ ở và phúc lợi phù hợp không? Đó là những việc cần quan tâm cùng với việc nâng cao học vấn, bản lĩnh chính trị, ý thức công dân và khả năng tổ chức."
+        ],
+        [
+          "heading",
+          "Năm nhóm giải pháp để xây dựng đội ngũ công nhân"
+        ],
+        [
+          "table",
+          [
+            "Nhóm giải pháp",
+            "Việc cần nhớ"
+          ],
+          [
+            [
+              "1. Nhận thức",
+              "Hiểu vai trò lãnh đạo của giai cấp công nhân thông qua Đảng Cộng sản Việt Nam."
+            ],
+            [
+              "2. Liên minh và đoàn kết",
+              "Phát huy liên minh công nhân – nông dân – trí thức, hợp tác với doanh nhân, gắn đoàn kết dân tộc với hợp tác quốc tế."
+            ],
+            [
+              "3. Gắn với chiến lược phát triển",
+              "Kết hợp phát triển đội ngũ với chiến lược kinh tế – xã hội, công nghiệp hóa và hội nhập. Hài hòa lợi ích giữa các bên."
+            ],
+            [
+              "4. Đào tạo và bồi dưỡng",
+              "Trí thức hóa công nhân, chú trọng lao động trẻ, kỹ năng nghề, khả năng làm chủ công nghệ và bản lĩnh chính trị."
+            ],
+            [
+              "5. Phối hợp trách nhiệm",
+              "Cả hệ thống chính trị và xã hội cùng tham gia, người sử dụng lao động đóng góp, mỗi công nhân chủ động học tập."
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Tự động hóa vừa mở ra cơ hội làm công việc có kỹ thuật cao hơn, vừa có thể khiến một số vị trí cũ biến mất. Doanh nghiệp có thể bố trí học nghề trước khi đổi máy. Công nhân tập vận hành, công đoàn tiếp nhận kiến nghị về ca học và quyền lợi trong thời gian chuyển đổi."
+        ],
+        [
+          "!",
+          "Khi một công nhân cần được hỗ trợ về tiền lương hay điều kiện làm việc, **công đoàn** là tổ chức trực tiếp chăm lo, bảo vệ quyền lợi của họ. Ở phạm vi cả nước, sự lãnh đạo của Đảng và quản lý của Nhà nước giữ vai trò quyết định trong việc xây dựng giai cấp công nhân."
+        ]
+      ],
+      "recap": "Doanh nghiệp có thể tổ chức đào tạo, công nhân chủ động học nghề, còn công đoàn tiếp nhận kiến nghị và bảo vệ quyền lợi của người lao động trong thời gian chuyển đổi.",
+      "qs": [
+        [
+          "Tổ chức nào trực tiếp chăm lo và bảo vệ quyền lợi của công nhân Việt Nam?",
+          [
+            "Công đoàn",
+            "Đảng Cộng sản Việt Nam",
+            "Nhà nước",
+            "Đoàn Thanh niên"
+          ],
+          "Công đoàn có thể tiếp nhận kiến nghị, đại diện công nhân trao đổi về lương, giờ làm và điều kiện lao động. Đó là vai trò trực tiếp của công đoàn tại nơi làm việc."
+        ],
+        [
+          "Doanh nghiệp cho công nhân trẻ học lập trình máy và thực hành xử lý sự cố. Việc này thuộc nhóm giải pháp nào?",
+          [
+            "Đào tạo, bồi dưỡng và trí thức hóa công nhân",
+            "Mở rộng liên minh với nông dân và doanh nhân",
+            "Đổi mới cơ cấu tổ chức chính trị của cơ sở",
+            "Tăng số lao động thông qua tuyển thêm nhân sự"
+          ],
+          "Khi học lập trình và tập sửa lỗi, công nhân nâng cao tay nghề và dần làm chủ công nghệ. Đây là nhóm giải pháp về đào tạo, bồi dưỡng."
+        ],
+        [
+          "Ai có trách nhiệm xây dựng giai cấp công nhân Việt Nam?",
+          [
+            "Cả hệ thống chính trị, toàn xã hội, người lao động và người sử dụng lao động",
+            "Các cơ quan quản lý nhà nước và tổ chức đại diện người lao động trong nhà máy",
+            "Các trường nghề và bộ phận nhân sự của doanh nghiệp trong khu công nghiệp",
+            "Công đoàn các cấp và các đoàn viên làm việc tại cơ sở sản xuất, kinh doanh"
+          ],
+          "Đây là trách nhiệm của cả hệ thống chính trị và toàn xã hội. Chẳng hạn, doanh nghiệp tổ chức đào tạo, công đoàn bảo vệ quyền lợi, còn công nhân chủ động học nghề."
+        ],
+        [
+          "Một địa phương dự báo nhu cầu nhân lực theo kế hoạch công nghiệp hóa rồi điều chỉnh chương trình đào tạo và nhà ở công nhân. Cách làm này tiêu biểu cho giải pháp nào?",
+          [
+            "Gắn xây dựng công nhân với chiến lược phát triển kinh tế – xã hội",
+            "Chỉ tăng số lượng công nhân trong từng đơn vị sản xuất",
+            "Đẩy mạnh hợp tác quốc tế giữa các tổ chức công nhân",
+            "Củng cố nhận thức về vai trò lãnh đạo chính trị của công nhân"
+          ],
+          "Dấu hiệu trọng tâm là căn cứ chiến lược công nghiệp hóa để bố trí đồng bộ nguồn nhân lực và điều kiện sống. Đào tạo chỉ là một việc trong kế hoạch đó."
+        ],
+        [
+          "Một nhà máy chuyển sang dây chuyền tự động. Nhận định nào đánh giá đủ cả thời cơ và thách thức đối với công nhân?",
+          [
+            "Có cơ hội nâng tay nghề, đồng thời có nguy cơ mất việc nếu kỹ năng không theo kịp",
+            "Có cơ hội tăng năng suất, nên nhu cầu bồi dưỡng kỹ thuật sẽ giảm ở mọi vị trí",
+            "Các vị trí cũ có thể giảm, nên vai trò của công nhân trong sản xuất sẽ chấm dứt",
+            "Công việc sẽ đổi khác, nên quan hệ sở hữu cũng tự động thay đổi theo"
+          ],
+          "Đổi công nghệ có thể tạo việc làm kỹ thuật cao và đồng thời làm một số vị trí cũ mất đi. Khả năng học lại và chuyển đổi kỹ năng quyết định việc tận dụng cơ hội."
+        ]
+      ]
+    }
+  ],
+  "review": [
+    [
+      1,
+      "Lan giám sát dây chuyền điện tử từ phòng điều khiển. Để xác định Lan có thuộc giai cấp công nhân trong xã hội tư bản hay không, ta cần biết thêm điều gì?",
+      [
+        "Quan hệ sở hữu tư liệu sản xuất và việc bán sức lao động của Lan",
+        "Mức độ tự động hóa và số cảm biến của dây chuyền mà Lan giám sát",
+        "Số kỹ sư đã tham gia viết phần mềm điều khiển dây chuyền này",
+        "Mức sản lượng và số ca máy nhà xưởng thực hiện trong một tuần"
+      ],
+      "Việc giám sát dây chuyền đã gợi ra phương thức lao động. Phần thiếu là địa vị trong quan hệ sản xuất, thể hiện ở sở hữu và làm thuê."
+    ],
+    [
+      1,
+      "Trong một buổi thảo luận, ai phân biệt đúng quyền sở hữu và phương thức lao động?",
+      [
+        "An xét máy móc được vận hành thế nào và ai làm chủ nhà xưởng",
+        "Bình dựa vào mức lương và học vị để kết luận về quyền sở hữu",
+        "Chi dựa vào số giờ làm việc và sản lượng để xác định địa vị giai cấp",
+        "Dũng dựa vào số năm làm nghề và cấp bậc thợ để phân loại chủ xưởng"
+      ],
+      "An đặt hai câu hỏi độc lập, một về cách lao động và một về địa vị sở hữu. Bằng cấp hoặc năng suất cá nhân không quyết định quyền làm chủ tư liệu sản xuất."
+    ],
+    [
+      2,
+      "Hai nhận định “sản phẩm của nền đại công nghiệp” và “chủ thể của sản xuất vật chất hiện đại” lần lượt nói lên điều gì về công nhân?",
+      [
+        "Nguồn gốc hình thành và vai trò trong sản xuất",
+        "Mức thu nhập và khả năng tích lũy tài sản",
+        "Thành phần gia đình và trình độ chính trị",
+        "Trình độ học vấn và quan hệ sở hữu cá nhân"
+      ],
+      "Đại công nghiệp tạo điều kiện hình thành đội ngũ công nhân. Chính đội ngũ ấy vận hành và phát triển nền sản xuất hiện đại."
+    ],
+    [
+      2,
+      "Một tổ giao linh kiện sai kích thước khiến hai tổ khác phải tạm dừng. Sự cố này cho thấy điều gì về lao động công nghiệp?",
+      [
+        "Sự phụ thuộc giữa các khâu đòi hỏi tổ chức và kỷ luật",
+        "Sự cố chứng tỏ quyền sở hữu nhà máy đã chuyển cho các tổ",
+        "Việc tạm ngừng sản xuất cho thấy mọi công nhân có cùng tay nghề",
+        "Sự phối hợp giữa các tổ chứng minh mọi lao động có thu nhập bằng nhau"
+      ],
+      "Tính liên kết của quy trình khiến sai sót ở một khâu ảnh hưởng các khâu khác. Đây là cơ sở thực tế rèn kỷ luật và tinh thần hợp tác."
+    ],
+    [
+      3,
+      "Phát triển lực lượng sản xuất, xây dựng nhà nước kiểu mới và xây dựng con người mới lần lượt thuộc những mặt nào của sứ mệnh lịch sử?",
+      [
+        "Kinh tế → chính trị – xã hội → văn hóa – tư tưởng",
+        "Chính trị – xã hội → kinh tế → văn hóa – tư tưởng",
+        "Văn hóa – tư tưởng → kinh tế → chính trị – xã hội",
+        "Kinh tế → văn hóa – tư tưởng → chính trị – xã hội"
+      ],
+      "Dấu hiệu của ba nhiệm vụ lần lượt là năng lực sản xuất, tổ chức quyền lực nhà nước và hình thành lối sống, nhận thức."
+    ],
+    [
+      3,
+      "Vì sao việc giành chính quyền chưa phải điểm kết thúc sứ mệnh lịch sử của giai cấp công nhân?",
+      [
+        "Đó là tiền đề để xây dựng xã hội mới và giải phóng con người",
+        "Đó là bước thay đổi thu nhập nên chưa có ý nghĩa chính trị",
+        "Sau đó phải chuyển toàn bộ quyền lực cho giới chủ tư nhân",
+        "Mục tiêu cuối cùng chỉ là thay một nhóm sở hữu bằng nhóm khác"
+      ],
+      "Sứ mệnh còn bao gồm thay đổi quan hệ sản xuất, tổ chức đời sống xã hội và xây dựng hệ giá trị mới. Quyền lực chính trị tạo điều kiện thực hiện các nhiệm vụ đó."
+    ],
+    [
+      4,
+      "Nhiều người cùng làm ra sản phẩm nhưng nhà tư bản lại nắm tư liệu sản xuất và chiếm hữu giá trị thặng dư. Mâu thuẫn kinh tế này biểu hiện thành mâu thuẫn giữa hai giai cấp nào?",
+      [
+        "Đối kháng lợi ích cơ bản giữa công nhân và tư sản",
+        "Cạnh tranh thị phần giữa các nhóm chủ doanh nghiệp",
+        "Khác biệt chuyên môn giữa thợ lành nghề và lao động mới",
+        "Tranh chấp giữa người bán nguyên liệu và người bán lẻ"
+      ],
+      "Một bên là công nhân phải bán sức lao động. Bên kia là giai cấp tư sản nắm tư liệu sản xuất và chiếm hữu giá trị thặng dư. Đây là biểu hiện về mặt xã hội của mâu thuẫn trên."
+    ],
+    [
+      4,
+      "Một bạn chọn “nghèo nhất xã hội” làm căn cứ quyết định sứ mệnh lịch sử của công nhân. Cần thay bằng cặp căn cứ nào?",
+      [
+        "Vị trí trong sản xuất tiên tiến và địa vị chính trị – xã hội",
+        "Số dân trong các đô thị và quy mô của từng công đoàn",
+        "Khả năng tích lũy tiền lương và tỷ lệ sở hữu nhà ở",
+        "Số năm học nghề và chứng chỉ kỹ thuật đã hoàn thành"
+      ],
+      "Tình trạng kinh tế khó khăn có thể là hệ quả của bóc lột. Hai điều kiện khách quan để lý giải vai trò lịch sử là địa vị kinh tế và chính trị – xã hội."
+    ],
+    [
+      5,
+      "Một khu công nghiệp có đông công nhân, nhưng nhiều người tay nghề còn yếu và chưa biết phối hợp với nhau. Hạn chế chính nằm ở đâu?",
+      [
+        "Chất lượng phát triển của bản thân giai cấp công nhân",
+        "Số lượng tuyệt đối của lao động làm việc trong nhà máy",
+        "Vị trí khách quan của công nhân trong sản xuất công nghiệp",
+        "Hình thức sở hữu pháp lý của các thiết bị trong phân xưởng"
+      ],
+      "Khu công nghiệp đã có đông lao động. Điều còn thiếu là chất lượng của đội ngũ công nhân, cụ thể ở đây là tay nghề và khả năng tổ chức công việc."
+    ],
+    [
+      5,
+      "Nhận định nào giải thích đúng mối quan hệ giữa điều kiện khách quan và điều kiện chủ quan?",
+      [
+        "Địa vị trong sản xuất quy định sứ mệnh, còn Đảng định hướng việc thực hiện",
+        "Sự ra đời của Đảng tạo ra nền đại công nghiệp, còn tay nghề quy định sứ mệnh",
+        "Số công nhân quyết định sứ mệnh, còn vị trí kinh tế là kết quả của liên minh",
+        "Liên minh giai cấp là điều kiện khách quan, còn đại công nghiệp là ý chí chủ quan"
+      ],
+      "Địa vị kinh tế và chính trị – xã hội là cơ sở khách quan. Đảng, sự trưởng thành của công nhân và liên minh là các điều kiện chủ quan giúp hiện thực hóa khả năng đó."
+    ],
+    [
+      6,
+      "Mai học phân tích dữ liệu để dự báo lỗi máy. Nam có thu nhập và mức sống gần với tầng lớp trung lưu. Hai trường hợp này lần lượt cho thấy xu hướng nào?",
+      [
+        "Trí tuệ hóa và trung lưu hóa",
+        "Trung lưu hóa và trí tuệ hóa",
+        "Quốc tế hóa và chuyển quyền sở hữu",
+        "Trung lưu hóa và xã hội hóa sản xuất"
+      ],
+      "Mai cần thêm kiến thức để làm việc, đó là trí tuệ hóa. Sự thay đổi của Nam lại liên quan đến thu nhập và mức sống, nên là trung lưu hóa."
+    ],
+    [
+      6,
+      "Một số công nhân được thưởng vài cổ phiếu của công ty nhưng vẫn sống chủ yếu bằng tiền lương. Từ đó có thể kết luận điều gì?",
+      [
+        "Cần xét quyền chi phối sản xuất trước khi kết luận địa vị thay đổi",
+        "Từ lần nhận cổ phiếu đầu tiên, họ đều đã trở thành chủ tư bản",
+        "Cổ phiếu chứng minh mọi xung đột lợi ích trong doanh nghiệp đã hết",
+        "Sở hữu một ít cổ phiếu khiến lao động của họ mất tính công nghiệp"
+      ],
+      "Có thêm tài sản chưa cho biết quyền chi phối tư liệu sản xuất. Cũng không thể từ đó suy ra công việc kỹ thuật hay quan hệ lợi ích đã hoàn toàn thay đổi."
+    ],
+    [
+      7,
+      "Chống bất bình đẳng ở nước tư bản và xây dựng Đảng cầm quyền ở nước xã hội chủ nghĩa cùng thuộc mặt nào của sứ mệnh lịch sử?",
+      [
+        "Chính trị – xã hội",
+        "Văn hóa – tư tưởng",
+        "Kinh tế và kỹ thuật",
+        "Quản lý dây chuyền sản xuất"
+      ],
+      "Bối cảnh quốc gia khác nhau làm nhiệm vụ cụ thể khác nhau. Cả hai đều liên quan quyền lợi xã hội, tổ chức và vai trò lãnh đạo chính trị."
+    ],
+    [
+      7,
+      "Ở các nước tư bản chủ nghĩa, cương lĩnh của các đảng cộng sản đặt ra mục tiêu chính trị lâu dài nào?",
+      [
+        "Giành chính quyền về tay công nhân và nhân dân lao động",
+        "Cải thiện một điều khoản về tiền công trong kỳ thương lượng tới",
+        "Giảm chênh lệch trong từng đợt tuyển dụng tại một doanh nghiệp",
+        "Thay đổi ca làm để công nhân có thời gian đào tạo bổ sung"
+      ],
+      "Cải thiện điều kiện làm việc và chống bất công là những mục tiêu trước mắt. Về lâu dài, mục tiêu là giành chính quyền về tay công nhân và nhân dân lao động."
+    ],
+    [
+      8,
+      "Trong lịch sử Việt Nam, vì sao công nhân có thể ra đời trước giai cấp tư sản dân tộc?",
+      [
+        "Tư bản thực dân Pháp mở cơ sở sản xuất và thuê lao động",
+        "Giai cấp tư sản Việt Nam đã phát triển đầy đủ từ trước khi Pháp đến",
+        "Những nhà máy đầu tiên chỉ xuất hiện sau khi đất nước thống nhất",
+        "Đội ngũ công nhân đã có sẵn trước quá trình khai thác thuộc địa"
+      ],
+      "Đối tượng thuê lao động ban đầu có thể là tư bản thực dân. Cần phân biệt lực lượng này với giai cấp tư sản dân tộc Việt Nam."
+    ],
+    [
+      8,
+      "Ngoài ý thức giai cấp và lập trường chính trị, đặc tính cách mạng của công nhân Việt Nam trong đấu tranh chống thực dân còn thể hiện rõ ở đâu?",
+      [
+        "Tinh thần dân tộc và lòng yêu nước",
+        "Sự đồng nhất về chuyên môn giữa các ngành",
+        "Quy mô đội ngũ rất đông ngay từ khi ra đời",
+        "Việc tách lợi ích giai cấp khỏi độc lập dân tộc"
+      ],
+      "Hoàn cảnh thuộc địa gắn chặt đấu tranh giai cấp với giải phóng dân tộc. Công nhân Việt Nam kế thừa truyền thống yêu nước và gắn bó với các tầng lớp nhân dân."
+    ],
+    [
+      9,
+      "Công nhân chế biến, nông dân trồng cây và kỹ sư cùng cải tiến chuỗi bảo quản. Hai nội dung nào được minh họa rõ nhất?",
+      [
+        "Liên minh công – nông – trí thức và hiện đại hóa sản xuất",
+        "Xây dựng chính đảng và giành quyền quản lý nhà nước",
+        "Trung lưu hóa và thay đổi cơ cấu quyền sở hữu nhà máy",
+        "Đổi mới sinh hoạt đảng và phát triển nền văn hóa dân tộc"
+      ],
+      "Ba lực lượng cùng phối hợp trong một quy trình kỹ thuật cụ thể, vừa thể hiện liên minh vừa nâng năng lực sản xuất nông nghiệp và công nghiệp."
+    ],
+    [
+      9,
+      "Gắn ba việc “bảo vệ môi trường khi hiện đại hóa sản xuất – chỉnh đốn Đảng – bảo vệ nền tảng tư tưởng” với ba mặt sứ mệnh ở Việt Nam theo thứ tự nào?",
+      [
+        "Kinh tế → chính trị – xã hội → văn hóa – tư tưởng",
+        "Kinh tế → văn hóa – tư tưởng → chính trị – xã hội",
+        "Chính trị – xã hội → kinh tế → văn hóa – tư tưởng",
+        "Văn hóa – tư tưởng → chính trị – xã hội → kinh tế"
+      ],
+      "Hiện đại hóa sản xuất bền vững thuộc kinh tế. Chỉnh đốn tổ chức Đảng thuộc chính trị, còn bảo vệ nền tảng tư tưởng thuộc văn hóa – tư tưởng."
+    ],
+    [
+      10,
+      "Khi xây dựng đội ngũ công nhân Việt Nam, các tổ chức có vai trò khác nhau ra sao?",
+      [
+        "Nhà nước quản lý, công đoàn trực tiếp chăm lo người lao động",
+        "Công đoàn quản lý nhà nước, doanh nghiệp giữ vai trò lãnh đạo chính trị",
+        "Trường nghề lãnh đạo chính trị, Nhà nước thay thế mọi tổ chức đại diện",
+        "Doanh nghiệp quản lý nhà nước, công đoàn chỉ cấp chứng chỉ kỹ thuật"
+      ],
+      "Đảng lãnh đạo, Nhà nước quản lý, còn công đoàn trực tiếp chăm lo và bảo vệ quyền lợi của công nhân."
+    ],
+    [
+      10,
+      "Một doanh nghiệp chỉ báo cáo số công nhân mới tuyển. Cần bổ sung thông tin nào để đánh giá đầy đủ hơn sự phát triển của đội ngũ công nhân?",
+      [
+        "Bổ sung tay nghề, bản lĩnh chính trị, điều kiện sống và mức độ tổ chức",
+        "Bổ sung diện tích nhà xưởng, giá trị nguyên liệu và số máy móc nhập mới",
+        "Đổi sang đếm số ca sản xuất, số đơn hàng và tỷ lệ giao hàng đúng hẹn",
+        "Chỉ thống kê quy mô vốn đầu tư và tổng mức doanh thu qua các năm"
+      ],
+      "Tuyển thêm người chỉ cho biết số lượng tăng. Muốn đánh giá đầy đủ, còn cần xem tay nghề, khả năng tổ chức, việc làm và đời sống của công nhân thay đổi ra sao."
+    ]
+  ]
+}

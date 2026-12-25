@@ -1,0 +1,1341 @@
+{
+  "n": 6,
+  "title": "Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "short": "Dân tộc và tôn giáo",
+  "lessons": [
+    {
+      "title": "Hai nghĩa của “dân tộc” và cách nhận diện",
+      "slides": "281–290",
+      "goal": "Phân biệt quốc gia – dân tộc với tộc người, nhớ đúng đặc trưng quan trọng nhất ở mỗi nghĩa.",
+      "lead": "Nghe câu “Dân tộc Việt Nam gồm 54 dân tộc”, bạn có thấy lạ không? Hai chữ “dân tộc” ở đây khác nhau thế nào?",
+      "body": [
+        [
+          "p",
+          "Từ “dân tộc” có thể chỉ cả một quốc gia hoặc một tộc người trong quốc gia đó. Để hiểu vì sao có hai cách dùng, trước hết hãy xem cộng đồng người đã thay đổi như thế nào trong lịch sử. Theo quan điểm Mác – Lênin, sự thay đổi **phương thức sản xuất**, tức cách con người làm ra của cải vật chất, giữ vai trò quyết định trong quá trình này."
+        ],
+        [
+          "flow",
+          [
+            "Thị tộc",
+            "Bộ lạc",
+            "Bộ tộc",
+            "Dân tộc"
+          ]
+        ],
+        [
+          "p",
+          "Theo cách khái quát của giáo trình, ở phương Tây, dân tộc hình thành cùng quá trình chủ nghĩa tư bản thay thế chế độ phong kiến. Ở phương Đông, nhiều cộng đồng đã có nền văn hóa và ý thức gắn bó với nhau từ khi hoạt động kinh tế giữa các vùng còn phân tán."
+        ],
+        [
+          "heading",
+          "Cùng một từ, hai phạm vi"
+        ],
+        [
+          "table",
+          [
+            "Cách hiểu",
+            "Cộng đồng được nói đến",
+            "Đặc trưng"
+          ],
+          [
+            [
+              "Nghĩa rộng, quốc gia – dân tộc",
+              "Toàn thể nhân dân một nước",
+              "Lãnh thổ ổn định, sinh hoạt kinh tế chung, ngôn ngữ chung, văn hóa và tâm lý chung, một nhà nước chung."
+            ],
+            [
+              "Nghĩa hẹp, dân tộc – tộc người",
+              "Một cộng đồng hình thành lâu dài trong lịch sử",
+              "Cộng đồng về ngôn ngữ, văn hóa và ý thức tự giác tộc người."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Với **quốc gia – dân tộc**, hoạt động kinh tế chung giúp gắn kết các vùng và các nhóm dân cư. Một nhà nước chung cũng là dấu hiệu để phân biệt quốc gia với tộc người. Với **tộc người**, yếu tố quan trọng nhất là **ý thức tự giác tộc người**, nghĩa là mỗi người tự nhận mình thuộc cộng đồng nào, có chung nguồn gốc và tên gọi nào."
+        ],
+        [
+          ">",
+          "Khi nói “đoàn kết toàn dân tộc”, ta đang nói về tất cả người dân Việt Nam. Khi nói “giữ gìn tiếng nói của dân tộc Tày”, ta đang nói đến một tộc người cụ thể."
+        ],
+        [
+          "!",
+          "Một tộc người có thể thay đổi ngôn ngữ giao tiếp qua thời gian. Chỉ căn cứ vào tiếng nói hiện dùng sẽ dễ bỏ qua văn hóa và ý thức về nguồn gốc."
+        ]
+      ],
+      "recap": "“Dân tộc Việt Nam” chỉ cả **quốc gia – dân tộc**. Còn “54 dân tộc” là **54 tộc người** cùng sinh sống trong quốc gia ấy, như người Kinh, người Tày, người Ê Đê. Viết lại cho dễ hiểu: Việt Nam là một quốc gia có 54 tộc người.",
+      "qs": [
+        [
+          "Trong quá trình hình thành các cộng đồng người, hình thức nào xuất hiện sớm nhất?",
+          [
+            "Thị tộc",
+            "Bộ tộc",
+            "Dân tộc",
+            "Bộ lạc"
+          ],
+          "Trình tự được học là thị tộc, bộ lạc, bộ tộc rồi dân tộc. Cần chú ý vị trí của bộ lạc và bộ tộc."
+        ],
+        [
+          "Trong cụm “dân tộc Tày”, từ dân tộc được dùng theo nghĩa nào?",
+          [
+            "Tộc người",
+            "Quốc gia độc lập",
+            "Cộng đồng cư trú",
+            "Cộng đồng tôn giáo"
+          ],
+          "Tày là tên một tộc người. Còn nghĩa quốc gia – dân tộc bao quát toàn thể nhân dân một nước."
+        ],
+        [
+          "Điều gì gắn kết các vùng và các nhóm dân cư của một quốc gia về mặt kinh tế?",
+          [
+            "Chung phương thức sinh hoạt kinh tế",
+            "Chung nguồn gốc của mọi dòng họ",
+            "Chung hệ thống chữ viết của các tộc người",
+            "Chung một truyền thống thờ cúng"
+          ],
+          "Sinh hoạt kinh tế chung tạo mối liên hệ thường xuyên, bền vững giữa các bộ phận của một quốc gia – dân tộc."
+        ],
+        [
+          "Ba tiêu chí dùng để phân định cộng đồng tộc người là gì?",
+          [
+            "Ngôn ngữ, văn hóa, ý thức tự giác tộc người",
+            "Lãnh thổ, nhà nước, phương thức sinh hoạt kinh tế",
+            "Văn hóa, tôn giáo, hình thức tổ chức nhà nước",
+            "Ngôn ngữ, địa giới hành chính, trình độ kinh tế"
+          ],
+          "Tộc người được xác định qua cộng đồng ngôn ngữ, văn hóa và ý thức tự nhận về nguồn gốc, tên gọi của mình. Lãnh thổ và nhà nước chung thuộc cách xét quốc gia."
+        ],
+        [
+          "Một cộng đồng chuyển nơi ở và học thêm tiếng khác, nhưng các thành viên vẫn nhận mình có chung nguồn gốc và tên gọi. Điều này thể hiện đặc trưng nào?",
+          [
+            "Ý thức tự giác tộc người",
+            "Quyền quản lý lãnh thổ",
+            "Chung phương thức sản xuất",
+            "Sự thống nhất về chữ viết"
+          ],
+          "Tự nhận biết nguồn gốc và tộc danh là biểu hiện của ý thức tự giác tộc người, tiêu chí quan trọng nhất khi phân định tộc người."
+        ]
+      ]
+    },
+    {
+      "title": "Hai xu hướng khách quan của quan hệ dân tộc",
+      "slides": "291–293",
+      "goal": "Giải thích nguyên nhân của xu hướng tách ra và xu hướng liên hiệp, phân biệt xu hướng với quyền dân tộc.",
+      "lead": "Vì sao một nước vừa đấu tranh giành độc lập lại muốn tham gia một tổ chức hợp tác khu vực?",
+      "body": [
+        [
+          "p",
+          "Theo Lênin, có hai xu hướng **khách quan** trong quan hệ dân tộc. Nói “khách quan” vì cả hai đều bắt nguồn từ những nhu cầu có thật trong đời sống. Một cộng đồng muốn tự làm chủ vận mệnh của mình, đồng thời cũng cần giao lưu và hợp tác với bên ngoài."
+        ],
+        [
+          "table",
+          [
+            "Xu hướng",
+            "Nguyên nhân",
+            "Biểu hiện tiêu biểu"
+          ],
+          [
+            [
+              "Tách ra, hình thành cộng đồng dân tộc độc lập",
+              "Ý thức dân tộc trưởng thành, cộng đồng nhận rõ quyền sống và nhu cầu tự chủ.",
+              "Phong trào giành độc lập ở các nước thuộc địa, phụ thuộc."
+            ],
+            [
+              "Liên hiệp, xích lại gần nhau",
+              "Lực lượng sản xuất, khoa học, công nghệ và giao lưu kinh tế, văn hóa phát triển.",
+              "Liên kết giữa các dân tộc trong một nước hoặc hợp tác khu vực giữa nhiều nước."
+            ]
+          ]
+        ],
+        [
+          "heading",
+          "Vì sao hai xu hướng có thể đi cùng nhau?"
+        ],
+        [
+          "p",
+          "Tự chủ cho phép một cộng đồng lựa chọn đối tác và hình thức hợp tác. Ngược lại, hợp tác tự nguyện giúp các bên tận dụng nguồn lực bên ngoài để phát triển. Do đó, hai xu hướng có thể cùng xuất hiện và tác động qua lại."
+        ],
+        [
+          ">",
+          "Một nước giành độc lập sau thời kỳ thuộc địa, rồi tự nguyện tham gia một hiệp hội khu vực để thuận lợi trao đổi hàng hóa. Hành động đầu thể hiện xu hướng tách ra. Hành động sau thể hiện xu hướng liên hiệp, như hình thức hợp tác trong ASEAN."
+        ],
+        [
+          "!",
+          "**Tách ra và liên hiệp** mô tả hai xu hướng trong thực tế. Còn **bình đẳng và tự quyết** là hai quyền được nêu trong Cương lĩnh dân tộc của Lênin. Phân biệt “điều đang diễn ra” với “quyền cần được bảo đảm” sẽ giúp bạn nhớ đúng hai nhóm."
+        ]
+      ],
+      "recap": "Giành độc lập giúp một nước tự quyết định tương lai của mình. Khi đã tự chủ, nước đó có thể tự chọn đối tác để cùng phát triển. **Tách ra** để giành độc lập và **liên hiệp** để hợp tác vì thế có thể bổ sung cho nhau.",
+      "qs": [
+        [
+          "Theo Lênin, quan hệ dân tộc phát triển theo hai xu hướng khách quan nào?",
+          [
+            "Tách ra và liên hiệp lại",
+            "Bình đẳng và tự quyết",
+            "Tự quyết và đoàn kết công nhân",
+            "Bình đẳng và tương trợ"
+          ],
+          "Một xu hướng là tách ra để hình thành cộng đồng độc lập. Xu hướng kia là liên hiệp để cùng phát triển. Bình đẳng và tự quyết là hai quyền trong Cương lĩnh dân tộc."
+        ],
+        [
+          "Theo Lênin, điều gì trực tiếp thúc đẩy một cộng đồng muốn tách ra để giành độc lập?",
+          [
+            "Sự trưởng thành của ý thức dân tộc",
+            "Sự mở rộng trao đổi hàng hóa quốc tế",
+            "Sự phát triển của kỹ thuật thông tin",
+            "Sự tăng cường hợp tác giữa các vùng"
+          ],
+          "Khi tự ý thức về quyền sống và vận mệnh của mình, cộng đồng có nhu cầu tự chủ, hình thành cộng đồng dân tộc độc lập."
+        ],
+        [
+          "Dấu hiệu nào là biểu hiện rõ nhất của xu hướng tách ra trong lịch sử cận, hiện đại?",
+          [
+            "Phong trào giành độc lập ở các thuộc địa",
+            "Sự phát triển của các hiệp hội khu vực",
+            "Chương trình trao đổi sinh viên đa quốc gia",
+            "Hợp tác khắc phục ô nhiễm xuyên biên giới"
+          ],
+          "Phong trào giải phóng dân tộc nhằm thoát khỏi ách đô hộ để cộng đồng tự quyết định vận mệnh của mình."
+        ],
+        [
+          "Các nước cùng xây dựng mạng lưới cảnh báo lũ vì chung lưu vực sông. Đây là ví dụ gần nhất với xu hướng nào?",
+          [
+            "Liên hiệp, xích lại gần nhau",
+            "Phân lập thành quốc gia độc lập",
+            "Hình thành một tộc người mới",
+            "Thay đổi tên gọi của tộc người"
+          ],
+          "Giải quyết vấn đề chung thúc đẩy các nước trao đổi dữ liệu và phối hợp. Đây là liên kết vì lợi ích chung."
+        ],
+        [
+          "Một nước vừa bảo vệ quyền tự chủ vừa tự nguyện tham gia hợp tác khu vực. Điều đó cho thấy gì?",
+          [
+            "Hai xu hướng có thể hỗ trợ lẫn nhau",
+            "Xu hướng liên hiệp luôn xóa bỏ quyền tự chủ",
+            "Hai xu hướng chỉ diễn ra ở hai thời đại tách biệt",
+            "Xu hướng tự chủ chỉ xuất hiện khi ngừng giao lưu"
+          ],
+          "Quyền tự chủ bao gồm khả năng chọn cách hợp tác. Giao lưu trên cơ sở tự nguyện cũng có thể tạo điều kiện để phát triển độc lập."
+        ]
+      ]
+    },
+    {
+      "title": "Ba nội dung trong Cương lĩnh dân tộc của Lênin",
+      "slides": "294",
+      "goal": "Nhận ra nội dung đặt cơ sở cho quyền tự quyết và nội dung liên kết cả Cương lĩnh thành một chỉnh thể.",
+      "lead": "Trong Cương lĩnh dân tộc của Lênin, vì sao quyền bình đẳng và việc liên hiệp công nhân các dân tộc có vai trò khác nhau?",
+      "body": [
+        [
+          "p",
+          "Lênin xây dựng **Cương lĩnh dân tộc** từ quan điểm của chủ nghĩa Mác về dân tộc và giai cấp, hai xu hướng vừa học và kinh nghiệm của các phong trào cách mạng trên thế giới, đặc biệt ở Nga đầu thế kỷ XX. Có thể hiểu ba nội dung của Cương lĩnh qua ba câu hỏi dưới đây."
+        ],
+        [
+          "heading",
+          "Ba nội dung trả lời ba câu hỏi khác nhau"
+        ],
+        [
+          "table",
+          [
+            "Câu hỏi",
+            "Nội dung",
+            "Ý nghĩa"
+          ],
+          [
+            [
+              "Các dân tộc có vị thế ra sao?",
+              "Các dân tộc hoàn toàn bình đẳng",
+              "Ngang nhau về quyền và nghĩa vụ, không có đặc quyền vì đông dân hay phát triển hơn."
+            ],
+            [
+              "Ai quyết định con đường phát triển?",
+              "Các dân tộc được quyền tự quyết",
+              "Tự lựa chọn chế độ chính trị và con đường phát triển của mình."
+            ],
+            [
+              "Liên kết lực lượng nào?",
+              "Liên hiệp công nhân tất cả các dân tộc",
+              "Gắn giải phóng dân tộc với giải phóng giai cấp, kết nối các nội dung của Cương lĩnh."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "**Bình đẳng** là cơ sở để thực hiện tự quyết và xây dựng quan hệ hữu nghị. Bình đẳng cần thể hiện cả trong quy định lẫn đời sống. **Tự quyết về chính trị** là nội dung cơ bản của quyền tự quyết, bao gồm khả năng thành lập quốc gia độc lập và quyền tự nguyện liên hiệp trên cơ sở bình đẳng."
+        ],
+        [
+          ">",
+          "Giả sử một nước lớn ép một nước nhỏ phải chọn chế độ chính trị theo ý mình. Nước nhỏ bị tước quyền **tự quyết**. Đồng thời, việc lấy quy mô hay sức mạnh làm lý do để áp đặt cũng đi ngược lại nguyên tắc **bình đẳng**."
+        ],
+        [
+          "!",
+          "Trong phạm vi lý luận của bài, quyền tự quyết của dân tộc không tự động đồng nghĩa với quyền tách thành quốc gia riêng của mỗi tộc người thiểu số trong một nước đa tộc người."
+        ]
+      ],
+      "recap": "**Bình đẳng** là cơ sở để mỗi dân tộc tự quyết định vận mệnh của mình mà không bị dân tộc khác áp đặt. **Liên hiệp công nhân tất cả các dân tộc** giúp người lao động cùng hành động để bảo vệ quyền bình đẳng và quyền tự quyết.",
+      "qs": [
+        [
+          "Trong Cương lĩnh dân tộc, quyền nào làm cơ sở thực hiện quyền tự quyết và xây dựng quan hệ hữu nghị?",
+          [
+            "Quyền bình đẳng giữa các dân tộc",
+            "Quyền sở hữu tư liệu sản xuất",
+            "Quyền ưu tiên của dân tộc đông dân",
+            "Quyền chọn ngôn ngữ của từng gia đình"
+          ],
+          "Khi các dân tộc bình đẳng, không dân tộc nào có đặc quyền áp đặt lên dân tộc khác. Đó là cơ sở để mỗi dân tộc tự lựa chọn con đường phát triển của mình."
+        ],
+        [
+          "Nội dung nào vừa thể hiện lập trường giai cấp vừa liên kết các nội dung trong Cương lĩnh dân tộc?",
+          [
+            "Liên hiệp công nhân tất cả các dân tộc",
+            "Các dân tộc có quyền tự quyết",
+            "Các dân tộc hoàn toàn bình đẳng",
+            "Liên kết các thị trường trong khu vực"
+          ],
+          "Liên hiệp công nhân gắn nhiệm vụ giải phóng dân tộc với giải phóng giai cấp, tạo lực lượng thúc đẩy bình đẳng và tự quyết."
+        ],
+        [
+          "Tự lựa chọn chế độ và con đường phát triển của dân tộc thể hiện trước hết quyền tự quyết về mặt nào?",
+          [
+            "Chính trị",
+            "Ngôn ngữ",
+            "Thương mại",
+            "Tín ngưỡng"
+          ],
+          "Tự quyết chính trị liên quan trực tiếp đến việc quyết định vận mệnh, chế độ và hướng phát triển của cộng đồng quốc gia."
+        ],
+        [
+          "Quyền dân tộc tự quyết cho phép một dân tộc lựa chọn giữa hai khả năng nào?",
+          [
+            "Thành lập quốc gia độc lập hoặc tự nguyện liên hiệp bình đẳng",
+            "Lập quốc gia độc lập rồi bắt buộc tham gia một liên minh",
+            "Tự chọn thể chế trong nước khác hoặc quyết định biên giới thay họ",
+            "Trao đặc quyền cho số đông hoặc chia quyền theo quy mô dân số"
+          ],
+          "Điểm chung là cộng đồng tự lựa chọn. Tách ra và liên hiệp đều có thể là kết quả của quyền này khi bảo đảm tính tự nguyện, bình đẳng."
+        ],
+        [
+          "Trong nội dung thứ ba của Cương lĩnh dân tộc, Lênin kêu gọi liên hiệp những ai?",
+          [
+            "Công nhân tất cả các dân tộc",
+            "Chính phủ tất cả các nước",
+            "Doanh nghiệp trong cùng khu vực",
+            "Các tộc người cùng ngôn ngữ"
+          ],
+          "Lênin kêu gọi công nhân thuộc tất cả các dân tộc đoàn kết với nhau. Chính sự liên kết giữa những người lao động giúp gắn vấn đề giai cấp với vấn đề dân tộc."
+        ]
+      ]
+    },
+    {
+      "title": "Sáu đặc điểm của các dân tộc ở Việt Nam",
+      "slides": "295–297",
+      "goal": "Nhận diện sáu đặc điểm qua ví dụ và phân biệt chênh lệch dân số với chênh lệch về điều kiện phát triển.",
+      "lead": "Trong một xã, nhiều dân tộc cùng sinh sống, cùng sửa cầu sau lũ và mỗi nhóm lại có một điệu múa riêng. Ba chi tiết ấy cho thấy điều gì?",
+      "body": [
+        [
+          "p",
+          "Việt Nam có **54 dân tộc** theo nghĩa tộc người. Giáo trình dẫn Tổng điều tra dân số năm 2019: người Kinh chiếm khoảng 85,3% dân số, 53 dân tộc thiểu số chiếm khoảng 14,7%. Hai từ “đa số” và “thiểu số” ở đây chỉ nói về **quy mô dân số**."
+        ],
+        [
+          "heading",
+          "Sáu đặc điểm của cộng đồng các dân tộc Việt Nam"
+        ],
+        [
+          "table",
+          [
+            "Đặc điểm",
+            "Cách hiểu"
+          ],
+          [
+            [
+              "1. Chênh lệch về số dân",
+              "Số người thuộc mỗi tộc người có thể rất khác nhau."
+            ],
+            [
+              "2. Cư trú xen kẽ",
+              "Nhiều tộc người cùng sống trên một địa bàn, có điều kiện tiếp xúc và trao đổi."
+            ],
+            [
+              "3. Địa bàn chiến lược",
+              "Nhiều đồng bào dân tộc thiểu số sinh sống ở miền núi, biên giới, những vùng quan trọng về quốc phòng, kinh tế và môi trường."
+            ],
+            [
+              "4. Trình độ phát triển không đồng đều",
+              "Các cộng đồng có điều kiện sản xuất, đi lại, tiếp cận giáo dục và y tế khác nhau."
+            ],
+            [
+              "5. Đoàn kết lâu đời",
+              "Quá trình cùng dựng nước, giữ nước và ứng phó với thiên tai tạo nên sự gắn bó."
+            ],
+            [
+              "6. Mỗi dân tộc có bản sắc riêng",
+              "Tiếng nói, lễ hội, nghệ thuật và phong tục cùng làm phong phú nền văn hóa Việt Nam."
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Hai bản có số dân chênh lệch rất lớn nhưng đều có đường đến trường và trạm y tế. Từ số dân, ta có thể so sánh **quy mô dân số**. Muốn biết mức phát triển có chênh lệch hay không, ta phải xem thêm thu nhập, giáo dục, y tế và điều kiện sống."
+        ],
+        [
+          "!",
+          "“Thiểu số” chỉ cho biết một dân tộc có số dân ít hơn. Từ đó không thể suy ra trình độ phát triển hay giá trị văn hóa của dân tộc ấy."
+        ]
+      ],
+      "recap": "Sống cùng địa bàn cho thấy **cư trú xen kẽ**. Cùng sửa cầu thể hiện **tinh thần đoàn kết**. Mỗi nhóm có một điệu múa riêng cho thấy các dân tộc có **bản sắc văn hóa riêng** trong nền văn hóa chung của Việt Nam.",
+      "qs": [
+        [
+          "Trong cộng đồng 54 dân tộc ở Việt Nam, có bao nhiêu dân tộc thiểu số?",
+          [
+            "53",
+            "54",
+            "52",
+            "51"
+          ],
+          "Người Kinh là dân tộc đa số. Lấy tổng số 54 trừ đi một còn 53 dân tộc thiểu số."
+        ],
+        [
+          "Nhiều hộ thuộc các tộc người khác nhau cùng sinh sống trong một thôn. Chi tiết này trực tiếp cho thấy điều gì?",
+          [
+            "Cư trú xen kẽ",
+            "Chênh lệch về số dân",
+            "Địa bàn có vị trí chiến lược",
+            "Trình độ phát triển khác nhau"
+          ],
+          "Nhiều tộc người sống cùng địa bàn là biểu hiện của cư trú xen kẽ. Chỉ từ việc sống cùng một thôn, ta chưa biết dân số hay mức sống của từng nhóm."
+        ],
+        [
+          "Khi gọi một dân tộc là “thiểu số”, ta đang căn cứ vào yếu tố nào?",
+          [
+            "Quy mô dân số",
+            "Số vùng có người cư trú",
+            "Mức thu nhập bình quân",
+            "Số người biết tiếng phổ thông"
+          ],
+          "Cách gọi dựa vào số dân của cộng đồng trong tương quan dân số cả nước, không xếp hạng về kinh tế hay văn hóa."
+        ],
+        [
+          "Chi tiết nào minh họa rõ nhất ý “thống nhất trong đa dạng” về văn hóa?",
+          [
+            "Các dân tộc góp những làn điệu riêng vào ngày hội chung",
+            "Người dân nhiều bản cùng làm một con đường liên xã",
+            "Các hộ dùng cùng một loại giống cho vụ lúa tới",
+            "Học sinh nhiều địa phương học cùng một bộ sách"
+          ],
+          "Ngày hội là không gian chung, các làn điệu thể hiện nét riêng của từng dân tộc. Cả hai vế của nhận định đều có mặt."
+        ],
+        [
+          "Nhận định nào trái với sáu đặc điểm đã học về các dân tộc ở Việt Nam?",
+          [
+            "Điều kiện phát triển giữa các dân tộc đã đồng đều",
+            "Các tộc người có quy mô dân số rất khác nhau",
+            "Nhiều dân tộc cùng cư trú trên một địa bàn",
+            "Nhiều vùng cư trú có vị trí quan trọng về quốc phòng"
+          ],
+          "Giáo trình nêu rõ sự phát triển không đồng đều. Cần tách việc có quyền bình đẳng khỏi mức độ tiếp cận các điều kiện phát triển trong thực tế."
+        ]
+      ]
+    },
+    {
+      "title": "Quan điểm và chính sách dân tộc ở Việt Nam",
+      "slides": "298–303",
+      "goal": "Phân biệt quan điểm chỉ đạo với biện pháp thực hiện trên năm lĩnh vực, giải thích vì sao bình đẳng cần gắn với phát triển.",
+      "lead": "Hai xã có số học sinh như nhau. Một xã đã có đường đến trường, một xã chưa có. Chia đều kinh phí làm đường đã chắc tạo ra cơ hội đi học như nhau chưa?",
+      "body": [
+        [
+          "p",
+          "Học sinh cần có đường đến trường ngay trong năm học này. Nhưng để các vùng có cơ hội phát triển ngang nhau, địa phương còn phải đầu tư lâu dài vào giáo dục, việc làm và hạ tầng. Hai mốc thời gian ấy giúp bạn hiểu vì sao Đảng xác định vấn đề dân tộc và đoàn kết dân tộc vừa là vấn đề **chiến lược cơ bản, lâu dài**, vừa **cấp bách**."
+        ],
+        [
+          "p",
+          "Các dân tộc **bình đẳng, đoàn kết, tôn trọng, giúp nhau cùng phát triển**. Công tác dân tộc là nhiệm vụ của toàn Đảng, toàn dân, toàn quân, các cấp, các ngành và cả hệ thống chính trị."
+        ],
+        [
+          "heading",
+          "Một quan điểm, năm lĩnh vực thực hiện"
+        ],
+        [
+          "table",
+          [
+            "Lĩnh vực",
+            "Mục tiêu và ví dụ"
+          ],
+          [
+            [
+              "Chính trị",
+              "Bảo đảm bình đẳng, tăng sự tham gia của người dân, bồi dưỡng cán bộ dân tộc thiểu số."
+            ],
+            [
+              "Kinh tế",
+              "Khai thác thế mạnh từng vùng, phát triển sản xuất và hạ tầng để thu hẹp chênh lệch."
+            ],
+            [
+              "Văn hóa",
+              "Gìn giữ tiếng nói, chữ viết, nghề thủ công và di sản của từng cộng đồng."
+            ],
+            [
+              "Xã hội",
+              "Bảo đảm an sinh, giảm nghèo, mở rộng cơ hội học tập và chăm sóc sức khỏe."
+            ],
+            [
+              "An ninh, quốc phòng",
+              "Phối hợp các lực lượng, gắn bó quân dân, giữ an ninh và trật tự tại địa bàn."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Cần kết hợp **nội lực** của người dân với hỗ trợ từ Trung ương và các địa phương khác. Đầu tư cho vùng khó khăn còn phải tính đến bảo vệ môi trường sinh thái."
+        ],
+        [
+          ">",
+          "Bà con chọn giống cây phù hợp với đất, địa phương hỗ trợ đường vận chuyển và kết nối đầu ra. Kinh nghiệm tại chỗ và nguồn lực bên ngoài cùng giúp tăng thu nhập."
+        ],
+        [
+          "!",
+          "Bình đẳng không có nghĩa là chia mọi nguồn lực thành các phần bằng nhau. Ưu tiên nơi thiếu điều kiện có thể giúp người dân thực sự tiếp cận các cơ hội chung."
+        ]
+      ],
+      "recap": "Chưa chắc. Xã chưa có đường có thể cần nhiều kinh phí hơn để học sinh đến được trường. **Bình đẳng về cơ hội** đôi khi đòi hỏi ưu tiên nguồn lực cho nơi còn thiếu điều kiện.",
+      "qs": [
+        [
+          "Quan điểm nào phản ánh đủ vị trí của vấn đề dân tộc và đoàn kết dân tộc trong cách mạng Việt Nam?",
+          [
+            "Vừa có tính chiến lược lâu dài, vừa cấp bách",
+            "Là nhiệm vụ cấp bách riêng ở địa bàn biên giới",
+            "Là mục tiêu dài hạn có thể hoãn xử lý trước mắt",
+            "Chủ yếu là nhiệm vụ của giai đoạn khôi phục kinh tế"
+          ],
+          "Củng cố lòng tin và sự đoàn kết giữa các dân tộc là công việc lâu dài. Nhưng những khó khăn cụ thể như thiếu nước sạch hay đường đến trường lại cần giải quyết ngay. Vì thế, vấn đề này vừa có tính chiến lược, vừa cấp bách."
+        ],
+        [
+          "Mở lớp truyền dạy chữ viết của một tộc người nhằm bảo tồn di sản thuộc lĩnh vực nào là chính?",
+          [
+            "Văn hóa",
+            "Kinh tế",
+            "Chính trị",
+            "Quốc phòng"
+          ],
+          "Dù có tổ chức lớp học, mục tiêu trực tiếp là giữ gìn chữ viết và bản sắc của cộng đồng. Đó là chính sách văn hóa."
+        ],
+        [
+          "Ví dụ nào thể hiện rõ cách phát huy nội lực đi đôi với hỗ trợ từ bên ngoài?",
+          [
+            "Dân chọn cây trồng, tỉnh hỗ trợ khâu tiêu thụ",
+            "Người dân tự lo mọi khoản chi cho sản xuất",
+            "Đơn vị tài trợ quyết định thay cả thôn về giống cây",
+            "Xã chờ có đủ kinh phí mới hỏi ý kiến người dân"
+          ],
+          "Người dân đóng góp hiểu biết về thổ nhưỡng và nhu cầu, còn địa phương hỗ trợ khâu họ khó tự giải quyết."
+        ],
+        [
+          "Theo giáo trình, điều gì là nền tảng để từng bước thu hẹp chênh lệch và thực hiện bình đẳng giữa các dân tộc?",
+          [
+            "Phát triển kinh tế và xã hội",
+            "Thống nhất phong tục giữa các vùng",
+            "Điều chỉnh để quy mô dân số bằng nhau",
+            "Tập trung dân cư về các đô thị lớn"
+          ],
+          "Điều kiện sản xuất và đời sống được cải thiện giúp người dân tiếp cận cơ hội thực tế. Bình đẳng không đòi hỏi dân số hay văn hóa giống nhau."
+        ],
+        [
+          "Phương án nào nêu đúng phạm vi trách nhiệm thực hiện công tác dân tộc?",
+          [
+            "Toàn bộ hệ thống chính trị và nhân dân",
+            "Các cơ quan chuyên trách về công tác dân tộc",
+            "Các tỉnh có đông đồng bào dân tộc thiểu số",
+            "Cán bộ cơ sở và người có uy tín tại địa phương"
+          ],
+          "Cơ quan chuyên trách và cán bộ tại chỗ có vai trò quan trọng, nhưng phạm vi trách nhiệm rộng hơn, bao gồm các cấp, các ngành và toàn dân."
+        ]
+      ]
+    },
+    {
+      "title": "Phân biệt tôn giáo, tín ngưỡng và mê tín dị đoan",
+      "slides": "304–312",
+      "goal": "Giải thích cách chủ nghĩa Mác – Lênin nhìn nhận tôn giáo và phân biệt bốn khái niệm bằng tình huống đời thường.",
+      "lead": "Một gia đình không theo tôn giáo nào nhưng vẫn thờ cúng tổ tiên. Hai việc này có mâu thuẫn không?",
+      "body": [
+        [
+          "heading",
+          "Hai cách tiếp cận tôn giáo"
+        ],
+        [
+          "p",
+          "Vì sao cùng một hiện tượng sấm sét, có người lại hình dung ra Thiên Lôi? Sấm sét là hiện tượng có thật, còn Thiên Lôi là cách con người hình dung sức mạnh ấy dưới dạng một lực lượng siêu nhiên. Đây là một cách hiểu lời giải thích của Ăngghen về khái niệm **phản ánh hư ảo hiện thực khách quan**. Theo chủ nghĩa Mác – Lênin, tôn giáo là một hình thái ý thức xã hội có đặc điểm đó."
+        ],
+        [
+          "p",
+          "Xét về bản chất, tôn giáo là hiện tượng xã hội và văn hóa do con người sáng tạo trong những điều kiện lịch sử nhất định. Giáo trình xếp thế giới quan tôn giáo vào lập trường duy tâm, đồng thời nhấn mạnh phải tôn trọng người có niềm tin khác mình."
+        ],
+        [
+          "p",
+          "Còn khi xem tôn giáo như một **thực thể xã hội**, ta tìm hiểu tôn giáo ấy hiện diện và hoạt động ra sao trong cộng đồng. Có năm yếu tố thường được nhắc đến: niềm tin, hệ thống giáo thuyết (giáo lý, giáo luật, lễ nghi), cơ sở thờ tự, tổ chức nhân sự và tín đồ."
+        ],
+        [
+          "heading",
+          "Phân biệt bốn khái niệm thường gặp"
+        ],
+        [
+          "table",
+          [
+            "Khái niệm",
+            "Dấu hiệu chính"
+          ],
+          [
+            [
+              "Tín ngưỡng",
+              "Niềm tin và cách thể hiện sự tôn kính đối với điều linh thiêng, như thờ Mẫu hay thờ cúng tổ tiên."
+            ],
+            [
+              "Tôn giáo",
+              "Niềm tin gắn với hệ thống giáo thuyết, nghi lễ và tổ chức của một cộng đồng tín đồ."
+            ],
+            [
+              "Mê tín",
+              "Tin mù quáng vào một quan hệ nhân quả thiếu căn cứ, thường gán cho sức mạnh thần bí."
+            ],
+            [
+              "Dị đoan",
+              "Suy đoán hoặc hành động tùy tiện, sai lệch chuẩn mực thông thường."
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Trước ngày thi, bạn thắp hương tưởng nhớ ông bà. Đó là một cách thực hành tín ngưỡng. Còn nếu chỉ vì gặp một con vật trên đường mà tin chắc mình sẽ trượt rồi bỏ thi, bạn đã để một suy đoán thiếu căn cứ gây hại cho chính mình."
+        ],
+        [
+          "!",
+          "Tín ngưỡng và tôn giáo có phần giao nhau. Khi nhận diện **mê tín dị đoan**, cần xem xét sự cuồng tín và hành vi lệch lạc gây hại, tránh quy chụp từ một nghi lễ."
+        ]
+      ],
+      "recap": "Không. Thờ cúng tổ tiên là một hình thức **tín ngưỡng**. Một gia đình có thể giữ nếp tưởng nhớ ông bà mà không theo một tôn giáo có giáo lý, tổ chức và nghi lễ riêng.",
+      "qs": [
+        [
+          "Ai giải thích rằng trong sự phản ánh của tôn giáo, những lực lượng trần thế mang hình thức lực lượng siêu trần thế?",
+          [
+            "Ph. Ăngghen",
+            "C. Mác",
+            "V.I. Lênin",
+            "R. Ôoen"
+          ],
+          "Đây là cách Ph. Ăngghen diễn giải sự phản ánh hư ảo. Câu nói ví tôn giáo với “thuốc phiện của nhân dân” là của C. Mác."
+        ],
+        [
+          "Theo chủ nghĩa Mác – Lênin, khi phân loại các hình thái ý thức xã hội, tôn giáo được hiểu thế nào?",
+          [
+            "Sự phản ánh hư ảo hiện thực khách quan",
+            "Một hệ quy tắc quản lý sản xuất vật chất",
+            "Sự phản ánh hiện thực bằng thực nghiệm khoa học",
+            "Một thuộc tính sinh học của từng cá nhân"
+          ],
+          "Có thể hình dung qua ví dụ về sấm sét. Hiện tượng sấm sét là có thật, nhưng khi cho rằng đó là do một vị thần tạo ra, người ta đã giải thích hiện tượng ấy bằng một sức mạnh siêu nhiên."
+        ],
+        [
+          "Khi phân tích một tôn giáo như thực thể xã hội, giáo lý, giáo luật và lễ nghi thuộc yếu tố nào?",
+          [
+            "Hệ thống giáo thuyết",
+            "Hệ thống cơ sở thờ tự",
+            "Tổ chức nhân sự",
+            "Cộng đồng tín đồ"
+          ],
+          "Giáo thuyết bao gồm nội dung giáo lý, quy tắc và lễ nghi. Cơ sở thờ tự là nơi diễn ra các hoạt động đó."
+        ],
+        [
+          "Một gia đình lập bàn thờ để tưởng nhớ ông bà. Chỉ từ chi tiết này, ta có thể nhận ra điều gì?",
+          [
+            "Tín ngưỡng thờ cúng tổ tiên",
+            "Tư cách tín đồ của một tôn giáo cụ thể",
+            "Một hành vi mê tín dị đoan",
+            "Tư cách chức sắc trong một giáo hội"
+          ],
+          "Thờ cúng tổ tiên là tín ngưỡng truyền thống. Gia đình có thể theo hoặc không theo một tôn giáo cụ thể."
+        ],
+        [
+          "Ví dụ nào thể hiện rõ nhất việc gán quan hệ nhân quả mang tính mê tín?",
+          [
+            "Tin màu áo quyết định điểm thi nhờ sức mạnh thần bí",
+            "Mặc chiếc áo quen vì thấy thoải mái khi dự thi",
+            "Dâng hoa tại nơi tưởng niệm một anh hùng dân tộc",
+            "Tham dự nghi lễ truyền thống cùng gia đình"
+          ],
+          "Điểm thi bị quy cho sức mạnh thần bí của màu áo mà không có căn cứ. Mặc áo quen vì cảm thấy dễ chịu là một lý do tâm lý bình thường."
+        ]
+      ]
+    },
+    {
+      "title": "Ba nguồn gốc và ba tính chất của tôn giáo",
+      "slides": "313–320",
+      "goal": "Phân biệt điều kiện làm nảy sinh tôn giáo với các tính chất của tôn giáo, kể cả khi một tình huống chứa nhiều dấu hiệu.",
+      "lead": "Trong một trận lũ, người dân thiếu phương tiện chống lũ, chưa hiểu vì sao nước dâng và lo mất mùa. Ba chi tiết này khác nhau ở đâu?",
+      "body": [
+        [
+          "heading",
+          "Nguồn gốc: điều gì góp phần làm nảy sinh tôn giáo?"
+        ],
+        [
+          "table",
+          [
+            "Nhóm nguồn gốc",
+            "Dấu hiệu cần tìm"
+          ],
+          [
+            [
+              "Tự nhiên, kinh tế và xã hội",
+              "Con người bị chi phối bởi sức mạnh tự nhiên hoặc xã hội mà mình chưa làm chủ được, như thiên tai, nghèo đói, áp bức."
+            ],
+            [
+              "Nhận thức",
+              "Khoảng cách giữa cái đã biết và chưa biết. Con người có thể tuyệt đối hóa suy đoán của mình và gán sức mạnh siêu nhiên cho một hiện tượng có thật."
+            ],
+            [
+              "Tâm lý",
+              "Sợ hãi, bất an, mong được chở che, hoặc những tình cảm tích cực như lòng biết ơn và kính trọng."
+            ]
+          ]
+        ],
+        [
+          ">",
+          "Sau khi được giải thích vì sao nước dâng, một người đã hiểu nguyên nhân trận lũ nhưng vẫn lo mất mùa. Như vậy, giới hạn về **nhận thức** có thể được khắc phục mà nỗi sợ về **tâm lý** vẫn còn. Còn muốn giảm thiệt hại thực tế, người dân cần thêm phương tiện và điều kiện phòng chống lũ."
+        ],
+        [
+          "p",
+          "Khi đọc câu “tôn giáo là thuốc phiện của nhân dân” của **C. Mác**, hãy chú ý đến hình ảnh thuốc giảm đau mà bài giảng dùng để giải thích. Niềm tin có thể an ủi con người khi gặp đau khổ, ngay cả khi điều kiện sống gây ra nỗi khổ ấy chưa thay đổi."
+        ],
+        [
+          "heading",
+          "Tính chất: tôn giáo biểu hiện ra sao trong xã hội?"
+        ],
+        [
+          "table",
+          [
+            "Tính chất",
+            "Cách nhận diện"
+          ],
+          [
+            [
+              "Lịch sử",
+              "Tôn giáo hình thành, phát triển và biến đổi khi hoàn cảnh kinh tế, xã hội thay đổi."
+            ],
+            [
+              "Quần chúng",
+              "Đông đảo người dân tìm thấy nơi sinh hoạt tinh thần, gửi gắm khát vọng tự do, bình đẳng và bác ái."
+            ],
+            [
+              "Chính trị",
+              "Theo giáo trình, tính chất này chỉ xuất hiện khi xã hội phân chia giai cấp, có sự khác biệt, đối kháng về lợi ích giai cấp."
+            ]
+          ]
+        ],
+        [
+          "!",
+          "**Nguồn gốc** giúp giải thích vì sao tôn giáo xuất hiện. **Tính chất** cho biết tôn giáo biểu hiện thế nào trong đời sống. Chẳng hạn, tôn giáo đã có trước khi xã hội phân chia giai cấp, nhưng tính chính trị của tôn giáo gắn với xã hội có giai cấp."
+        ]
+      ],
+      "recap": "Thiếu phương tiện chống lũ nói đến **điều kiện tự nhiên và kinh tế – xã hội**. Chưa hiểu nguyên nhân nước dâng thuộc về **nhận thức**. Nỗi lo mất mùa thuộc về **tâm lý**. Đó là ba nhóm nguồn gốc mà giáo trình dùng để giải thích sự hình thành tôn giáo.",
+      "qs": [
+        [
+          "Vì công cụ còn thô sơ, người xưa khó chống chọi với thiên tai. Chi tiết này giúp giải thích nguồn gốc nào của tôn giáo?",
+          [
+            "Tự nhiên, kinh tế và xã hội",
+            "Nhận thức",
+            "Tâm lý",
+            "Tính chất lịch sử"
+          ],
+          "Điều người dân thiếu ở đây là phương tiện để ứng phó với thiên tai. Nếu họ thiếu kiến thức để giải thích nguyên nhân thiên tai, ta mới xét đến nguồn gốc nhận thức."
+        ],
+        [
+          "Điều nào minh họa nguồn gốc nhận thức của tôn giáo rõ nhất?",
+          [
+            "Gán hiện tượng chưa lý giải được cho thần linh",
+            "Tìm chỗ dựa tinh thần vì sợ mất mùa",
+            "Cảm thấy bất lực trước sự áp bức kéo dài",
+            "Tỏ lòng biết ơn người có công với làng"
+          ],
+          "Khi chưa giải thích được vì sao trời mưa, con người có thể cho rằng mưa là do thần linh tạo ra. Sự hạn chế trong hiểu biết là phần thuộc về nhận thức."
+        ],
+        [
+          "Ngoài nỗi sợ, tình cảm nào cũng được giáo trình xếp vào nguồn gốc tâm lý của tôn giáo?",
+          [
+            "Lòng biết ơn và sự kính trọng",
+            "Sự hạn chế của công cụ sản xuất",
+            "Khoảng cách giữa biết và chưa biết",
+            "Tình trạng bất bình đẳng kinh tế"
+          ],
+          "Tâm lý bao gồm cả tình cảm tích cực. Lòng biết ơn hay kính trọng có thể góp phần hình thành sự tôn thờ."
+        ],
+        [
+          "Theo bài giảng, tính chính trị của tôn giáo xuất hiện khi nào?",
+          [
+            "Khi xã hội phân chia giai cấp",
+            "Khi hình thành niềm tin vào tự nhiên",
+            "Khi xuất hiện nghi thức thờ cúng đầu tiên",
+            "Khi tôn giáo có đông người tin theo"
+          ],
+          "Quan hệ lợi ích giai cấp là điều kiện xuất hiện tính chính trị. Số người tin theo liên quan nhiều hơn đến tính quần chúng."
+        ],
+        [
+          "Nhiều người cùng sinh hoạt tôn giáo và gửi gắm mong ước về một xã hội bình đẳng, bác ái. Đó là biểu hiện của tính chất nào?",
+          [
+            "Tính quần chúng",
+            "Tính lịch sử",
+            "Tính chính trị",
+            "Nguồn gốc nhận thức"
+          ],
+          "Tính quần chúng thể hiện qua số người tham gia và nhu cầu văn hóa, tinh thần cũng như khát vọng mà họ chia sẻ."
+        ]
+      ]
+    },
+    {
+      "title": "Bốn nguyên tắc giải quyết vấn đề tôn giáo",
+      "slides": "321–322",
+      "goal": "Chọn cách xử lý phù hợp với từng nguyên tắc và phân biệt khác biệt niềm tin với hành vi lợi dụng tôn giáo.",
+      "lead": "Hai người có niềm tin khác nhau về cuộc sống sau khi chết. Có thể từ đó kết luận họ đối lập nhau về lợi ích chính trị không?",
+      "body": [
+        [
+          "p",
+          "Theo giáo trình, trong thời kỳ quá độ lên chủ nghĩa xã hội, tôn giáo vẫn tồn tại và có những biến đổi. Có thể nhớ bốn nguyên tắc bằng bốn câu hỏi."
+        ],
+        [
+          "table",
+          [
+            "Câu hỏi",
+            "Nguyên tắc và cách hiểu"
+          ],
+          [
+            [
+              "Ai được lựa chọn?",
+              "Tôn trọng, bảo đảm **tự do tín ngưỡng và không tín ngưỡng**. Mỗi người tự quyết định việc theo, đổi hoặc không theo tôn giáo."
+            ],
+            [
+              "Cần khắc phục điều gì?",
+              "Khắc phục dần **ảnh hưởng tiêu cực** gắn với cải tạo xã hội cũ, xây dựng xã hội mới. Chú ý cải thiện đời sống, giảm nghèo đói và mở rộng giáo dục."
+            ],
+            [
+              "Vấn đề nằm ở đâu?",
+              "Phân biệt **mặt tư tưởng và mặt chính trị**. Xem xét niềm tin và hành vi cụ thể, tránh suy diễn từ danh tính tôn giáo."
+            ],
+            [
+              "Bối cảnh thế nào?",
+              "Vận dụng **quan điểm lịch sử cụ thể**. Cùng một tôn giáo có thể có vai trò khác nhau tùy thời điểm, địa bàn và điều kiện xã hội."
+            ]
+          ]
+        ],
+        [
+          "heading",
+          "Khác niềm tin có đồng nghĩa với xung đột lợi ích?"
+        ],
+        [
+          "p",
+          "**Mặt tư tưởng** là sự khác nhau về niềm tin hay mức độ tin, kể cả giữa người theo và không theo đạo. Khác biệt này không mang tính đối kháng. **Mặt chính trị** liên quan đến lợi ích giai cấp, quan hệ giữa tiến bộ và phản tiến bộ, chẳng hạn việc lợi dụng tôn giáo để kích động chia rẽ vì mục đích chính trị."
+        ],
+        [
+          ">",
+          "Hai sinh viên không cùng niềm tin vẫn có thể chung nhóm thiện nguyện. Nếu một người mượn danh tôn giáo để kích động thù hằn, cần xem xét hành vi và mục đích của người đó, không quy trách nhiệm cho cả cộng đồng."
+        ],
+        [
+          "!",
+          "Điều cần từng bước khắc phục là **ảnh hưởng tiêu cực**. Ép một người từ bỏ tín ngưỡng của mình lại vi phạm nguyên tắc tôn trọng quyền tự do tín ngưỡng, tôn giáo."
+        ]
+      ],
+      "recap": "Không. Khác nhau về niềm tin là khác biệt ở **mặt tư tưởng**. Muốn xem xét **mặt chính trị**, phải có căn cứ về lợi ích, mục đích và hành động cụ thể. Hai người khác đạo vẫn có thể cùng làm việc vì lợi ích chung.",
+      "qs": [
+        [
+          "Theo nguyên tắc tự do tín ngưỡng, ai quyết định một người có theo tôn giáo hay không?",
+          [
+            "Chính người đó",
+            "Những người lớn tuổi trong gia đình",
+            "Đại diện tôn giáo tại nơi cư trú",
+            "Đa số thành viên của cộng đồng"
+          ],
+          "Tự do tín ngưỡng bao gồm cả tự do không tín ngưỡng. Người khác không thể quyết định thay hay ép buộc cá nhân."
+        ],
+        [
+          "Theo chủ nghĩa Mác – Lênin, khắc phục dần ảnh hưởng tiêu cực của tôn giáo phải gắn với quá trình nào?",
+          [
+            "Cải tạo xã hội cũ, xây dựng xã hội mới",
+            "Giảm đồng loạt số cơ sở sinh hoạt tôn giáo",
+            "Thống nhất các tôn giáo vào một tổ chức",
+            "Đặt thời hạn kết thúc các nghi lễ truyền thống"
+          ],
+          "Cải thiện điều kiện kinh tế, xã hội và giáo dục giúp giải quyết những nguyên nhân trong đời sống. Biện pháp cưỡng ép niềm tin đi ngược quyền tự do lựa chọn."
+        ],
+        [
+          "Hai người cùng theo một tôn giáo nhưng mức độ tin tưởng khác nhau. Sự khác biệt này thuộc mặt nào?",
+          [
+            "Tư tưởng",
+            "Chính trị",
+            "Tổ chức nhân sự",
+            "Quan hệ giai cấp"
+          ],
+          "Mức độ tin là một biểu hiện của mặt tư tưởng. Khác biệt này không tự nó tạo thành mâu thuẫn đối kháng về lợi ích."
+        ],
+        [
+          "Một người mượn danh tôn giáo để kích động xung đột nhằm đạt mục đích chính trị. Cần phân tích trước hết điều gì?",
+          [
+            "Mục đích và hành vi lợi dụng tôn giáo",
+            "Số năm người đó đã tham gia nghi lễ",
+            "Quy mô cộng đồng tín đồ tại địa phương",
+            "Sự khác nhau giữa các hình thức thờ tự"
+          ],
+          "Động cơ và hành vi cụ thể cho thấy mặt chính trị. Quy mô cộng đồng hay thời gian theo đạo không chứng minh được hành vi lợi dụng."
+        ],
+        [
+          "Nghiên cứu cùng một tổ chức tôn giáo qua nhiều giai đoạn rồi mới đánh giá vai trò của nó là vận dụng nguyên tắc nào?",
+          [
+            "Quan điểm lịch sử cụ thể",
+            "Bảo đảm tự do không tín ngưỡng",
+            "Phân biệt quyền và nghĩa vụ công dân",
+            "Kết hợp phát triển kinh tế với giảm nghèo"
+          ],
+          "Xem xét tổ chức trong từng hoàn cảnh thời gian và không gian là dấu hiệu của quan điểm lịch sử cụ thể."
+        ]
+      ]
+    },
+    {
+      "title": "Tôn giáo ở Việt Nam và chính sách tôn giáo",
+      "slides": "323–331",
+      "goal": "Nêu năm đặc điểm tôn giáo ở Việt Nam và phân biệt nội dung cốt lõi với chủ thể chịu trách nhiệm về công tác tôn giáo.",
+      "lead": "Ở Việt Nam, công tác tôn giáo tập trung vào việc gì và ai có trách nhiệm thực hiện?",
+      "body": [
+        [
+          "heading",
+          "Năm đặc điểm của tôn giáo ở Việt Nam"
+        ],
+        [
+          "table",
+          [
+            "Nhìn vào",
+            "Điểm cần nhớ"
+          ],
+          [
+            [
+              "Số lượng và nguồn gốc",
+              "Việt Nam có nhiều tôn giáo. Cao Đài và Phật giáo Hòa Hảo ra đời ở Việt Nam. Phật giáo, Công giáo, Tin Lành, Hồi giáo du nhập từ bên ngoài."
+            ],
+            [
+              "Cách chung sống",
+              "Các tôn giáo đa dạng, đan xen, cùng tồn tại hòa bình và chịu ảnh hưởng của văn hóa Việt Nam."
+            ],
+            [
+              "Tín đồ",
+              "Phần lớn là nhân dân lao động, có lòng yêu nước và tinh thần dân tộc."
+            ],
+            [
+              "Chức sắc",
+              "Có vị trí quan trọng trong giáo hội, có uy tín với tín đồ, hướng dẫn nghi lễ và chăm lo đời sống tinh thần."
+            ],
+            [
+              "Giao lưu quốc tế",
+              "Cả tôn giáo nội sinh và tôn giáo du nhập đều có quan hệ với tổ chức, cá nhân tôn giáo ở nước ngoài."
+            ]
+          ]
+        ],
+        [
+          "heading",
+          "Chính sách tôn giáo ở Việt Nam"
+        ],
+        [
+          "p",
+          "Tín ngưỡng, tôn giáo là **nhu cầu tinh thần của một bộ phận nhân dân**, tồn tại lâu dài cùng dân tộc. Chính sách nhấn mạnh quyền tự do theo hoặc không theo đạo, bình đẳng và đoàn kết giữa người theo các tôn giáo khác nhau cũng như người không theo đạo."
+        ],
+        [
+          "p",
+          "**Nội dung cốt lõi** của công tác tôn giáo là **vận động quần chúng**. Việc này gắn với lắng nghe nguyện vọng, chăm lo đời sống và động viên người dân tham gia các việc chung. **Trách nhiệm** thuộc về **cả hệ thống chính trị**."
+        ],
+        [
+          ">",
+          "Để mở một bếp ăn hỗ trợ người khó khăn, địa phương cùng các đoàn thể và đại diện tôn giáo bàn nhu cầu, vận động người dân tự nguyện góp sức. Chính sự tham gia của người dân giúp bếp ăn duy trì được lâu dài."
+        ],
+        [
+          "!",
+          "Theo đạo và truyền đạo phải tuân thủ Hiến pháp và pháp luật. Tự do theo đạo đi cùng việc tôn trọng quyết định của người khác, không ép buộc họ."
+        ]
+      ],
+      "recap": "Công việc cốt lõi là **vận động quần chúng**, tức lắng nghe nguyện vọng, chăm lo đời sống và khuyến khích người dân cùng tham gia việc chung. Trách nhiệm này thuộc về **cả hệ thống chính trị**.",
+      "qs": [
+        [
+          "Cặp tôn giáo nào được giáo trình xếp vào nhóm nội sinh ở Việt Nam?",
+          [
+            "Cao Đài và Phật giáo Hòa Hảo",
+            "Phật giáo và Cao Đài",
+            "Tin Lành và Công giáo",
+            "Phật giáo Hòa Hảo và Hồi giáo"
+          ],
+          "Nội sinh nghĩa là hình thành ở Việt Nam. Cần phân biệt Phật giáo Hòa Hảo với Phật giáo khi xét theo nơi ra đời."
+        ],
+        [
+          "Nhận xét nào đúng về thành phần tín đồ tôn giáo ở Việt Nam theo giáo trình?",
+          [
+            "Phần lớn là nhân dân lao động",
+            "Phần lớn là chức sắc chuyên trách",
+            "Chủ yếu là những người sống ở biên giới",
+            "Chủ yếu là người làm công tác quản lý"
+          ],
+          "Giáo trình mô tả thành phần tín đồ đa dạng, chủ yếu là người lao động, có lòng yêu nước và tinh thần dân tộc."
+        ],
+        [
+          "Nội dung cốt lõi của công tác tôn giáo ở Việt Nam là gì?",
+          [
+            "Vận động quần chúng",
+            "Thống kê cơ sở thờ tự",
+            "Quản lý hoạt động đối ngoại",
+            "Nghiên cứu lịch sử các giáo hội"
+          ],
+          "Vận động quần chúng gắn với chăm lo đời sống, lắng nghe và phát huy sự tham gia của người dân. Các công việc chuyên môn không thay thế được nội dung cốt lõi này."
+        ],
+        [
+          "Công tác tôn giáo ở Việt Nam là trách nhiệm của chủ thể nào?",
+          [
+            "Cả hệ thống chính trị",
+            "Các tổ chức tôn giáo trong nước",
+            "Cơ quan chuyên trách về tôn giáo",
+            "Chính quyền ở địa bàn có cơ sở thờ tự"
+          ],
+          "Công tác tôn giáo liên quan nhiều lĩnh vực và địa bàn nên cần phối hợp toàn hệ thống, từ tổ chức đảng, chính quyền đến Mặt trận và các đoàn thể."
+        ],
+        [
+          "Theo giáo trình, nhu cầu tín ngưỡng, tôn giáo ở Việt Nam sẽ thay đổi thế nào trong quá trình xây dựng chủ nghĩa xã hội?",
+          [
+            "Nhu cầu tinh thần còn tồn tại lâu dài",
+            "Nhu cầu tạm thời, hết khi thu nhập tăng",
+            "Nhu cầu chung bắt buộc của mọi người",
+            "Nhu cầu chỉ xuất hiện ở vùng nông thôn"
+          ],
+          "Đây là nhu cầu tinh thần của một bộ phận nhân dân. Điều kiện sống thay đổi có thể làm hình thức sinh hoạt thay đổi, nhưng không đồng nghĩa nhu cầu lập tức mất đi."
+        ]
+      ]
+    },
+    {
+      "title": "Quan hệ giữa dân tộc và tôn giáo ở Việt Nam",
+      "slides": "332–336",
+      "goal": "Phân tích một tình huống có cả yếu tố dân tộc và tôn giáo, liên hệ với đoàn kết, ổn định xã hội và trách nhiệm cá nhân.",
+      "lead": "Biết một người thuộc dân tộc nào, ta có thể suy ra người ấy theo tôn giáo nào không?",
+      "body": [
+        [
+          "p",
+          "Hãy hình dung một ngày hội ở địa phương. Hai người cùng dân tộc có thể tham gia những sinh hoạt tôn giáo khác nhau. Trong một cơ sở thờ tự, ta lại có thể gặp người thuộc nhiều dân tộc. **Quan hệ dân tộc và tôn giáo** nói đến cách hai yếu tố này gắn bó, tác động qua lại trong một nước và giữa các nước."
+        ],
+        [
+          "heading",
+          "Nhận diện các đặc điểm ở Việt Nam"
+        ],
+        [
+          "table",
+          [
+            "Đặc điểm",
+            "Biểu hiện"
+          ],
+          [
+            [
+              "Cùng một cộng đồng quốc gia",
+              "Nhiều dân tộc, nhiều tôn giáo cùng gắn bó và có trách nhiệm xây dựng, bảo vệ Tổ quốc."
+            ],
+            [
+              "Ảnh hưởng của tín ngưỡng truyền thống",
+              "Thờ cúng tổ tiên, tưởng nhớ người có công là điểm gặp gỡ của nhiều người có niềm tin khác nhau."
+            ],
+            [
+              "Tác động của hiện tượng tôn giáo mới",
+              "Những hình thức sinh hoạt mới có thể làm thay đổi quan hệ trong gia đình và cộng đồng. Cần xem xét tác động thực tế."
+            ],
+            [
+              "Nguy cơ bị lợi dụng",
+              "Một số người có thể mượn khác biệt dân tộc, tôn giáo để gây nghi kỵ, chia rẽ cộng đồng."
+            ]
+          ]
+        ],
+        [
+          "heading",
+          "Ba định hướng giải quyết"
+        ],
+        [
+          "p",
+          "Trước hết, cần củng cố **đại đoàn kết toàn dân tộc và đoàn kết tôn giáo**. Tiếp đó, cần đặt mối quan hệ này trong cộng đồng quốc gia thống nhất, gắn với độc lập, chủ quyền và định hướng xã hội chủ nghĩa. Trong thực tế, điều đó đòi hỏi vừa bảo đảm quyền của các dân tộc thiểu số và quyền tự do tín ngưỡng, tôn giáo, vừa xử lý những hành vi lợi dụng sự khác biệt để gây chia rẽ."
+        ],
+        [
+          ">",
+          "Một bài đăng quy hành vi của một người cho cả tộc người và tôn giáo của họ. Ta nên kiểm tra nguồn tin, tránh chia sẻ lời quy chụp và trao đổi dựa trên việc đã được xác minh. Cách làm này giúp giữ lòng tin giữa các nhóm."
+        ],
+        [
+          "!",
+          "Bảo vệ quyền của cộng đồng và xử lý hành vi sai phạm cụ thể là hai việc có thể thực hiện đồng thời."
+        ]
+      ],
+      "recap": "Không. Người cùng một tộc người có thể theo các tôn giáo khác nhau hoặc không theo đạo. Ngược lại, một tôn giáo có thể có tín đồ thuộc nhiều tộc người.",
+      "qs": [
+        [
+          "Khái niệm quan hệ dân tộc và tôn giáo trong giáo trình bao quát phạm vi nào?",
+          [
+            "Trong một nước và giữa các nước",
+            "Trong nội bộ của một tộc người",
+            "Trong từng tổ chức tôn giáo riêng lẻ",
+            "Giữa các nước có chung tôn giáo"
+          ],
+          "Sự liên kết và tác động qua lại có thể diễn ra trên nhiều lĩnh vực, ở cả phạm vi nội bộ quốc gia và quốc tế."
+        ],
+        [
+          "Quan hệ dân tộc và tôn giáo ở Việt Nam được thiết lập và củng cố trên cơ sở nào?",
+          [
+            "Cộng đồng quốc gia – dân tộc thống nhất",
+            "Sự thống nhất giáo lý giữa các tôn giáo",
+            "Sự trùng khít giữa tộc người với tôn giáo",
+            "Một hình thức nghi lễ chung trong cả nước"
+          ],
+          "Nền tảng là cùng thuộc về cộng đồng quốc gia, dù các thành viên có thể khác tộc người và niềm tin tôn giáo."
+        ],
+        [
+          "Nhiều gia đình có tôn giáo khác nhau cùng tổ chức giỗ tổ dòng họ. Đặc điểm nào được thể hiện trực tiếp nhất?",
+          [
+            "Ảnh hưởng của tín ngưỡng truyền thống",
+            "Xu hướng hình thành một tôn giáo mới",
+            "Sự tách biệt về nơi cư trú giữa các dân tộc",
+            "Ảnh hưởng của tổ chức tôn giáo ở nước ngoài"
+          ],
+          "Giỗ tổ gắn với tín ngưỡng thờ cúng tổ tiên. Đây là điểm gặp gỡ văn hóa của những người không nhất thiết cùng tôn giáo."
+        ],
+        [
+          "Từ việc hai người cùng một tộc người, ta có thể kết luận điều gì về tôn giáo của họ?",
+          [
+            "Chưa đủ dữ kiện để xác định",
+            "Họ cùng theo một tôn giáo",
+            "Họ chỉ thực hành tín ngưỡng truyền thống",
+            "Họ sinh hoạt tại cùng một cơ sở thờ tự"
+          ],
+          "Tộc người gắn với ngôn ngữ, văn hóa, ý thức tự giác tộc người. Niềm tin tôn giáo là một phương diện khác."
+        ],
+        [
+          "Khi xuất hiện tin đồn kích động thành kiến giữa hai cộng đồng, hành động nào phù hợp với trách nhiệm của sinh viên?",
+          [
+            "Kiểm chứng, tránh lan truyền lời quy chụp",
+            "Chia sẻ ngay để bạn bè cùng lên tiếng cảnh báo",
+            "Dựa vào số lượt chia sẻ để xác nhận sự việc",
+            "Đề nghị loại cả nhóm liên quan khỏi sinh hoạt chung"
+          ],
+          "Kiểm chứng trước khi chia sẻ giúp hạn chế hiểu lầm. Cần đánh giá hành vi có căn cứ của từng người và tôn trọng quyền của các cộng đồng."
+        ]
+      ]
+    }
+  ],
+  "review": [
+    [
+      1,
+      "Cùng một tài liệu viết “dân tộc Việt Nam có chủ quyền” và “người Chăm có bản sắc văn hóa riêng”. Hai cách dùng lần lượt là gì?",
+      [
+        "Quốc gia – dân tộc rồi tộc người",
+        "Tộc người rồi quốc gia – dân tộc",
+        "Cả hai đều chỉ quốc gia – dân tộc",
+        "Cả hai đều chỉ tộc người"
+      ],
+      "“Chủ quyền” ở vế đầu gợi tới quốc gia với lãnh thổ và nhà nước. Vế sau nhấn mạnh bản sắc của một cộng đồng tộc người trong quốc gia."
+    ],
+    [
+      1,
+      "Các thành viên của một cộng đồng sống ở nhiều tỉnh và đều nói thạo tiếng phổ thông. Vì sao họ vẫn nhận mình thuộc cùng một tộc người?",
+      [
+        "Ý thức tự giác tộc người",
+        "Có cùng địa chỉ hành chính",
+        "Sở hữu một lãnh thổ quốc gia riêng",
+        "Tham gia cùng một thị trường lao động"
+      ],
+      "Việc tự nhận mình thuộc cùng một tộc người là dấu hiệu quan trọng. Thay đổi nơi sống hay dùng thêm ngôn ngữ khác không tự làm mất ý thức đó."
+    ],
+    [
+      2,
+      "Sau khi giành độc lập, một nước tự nguyện hợp tác kinh tế với các nước láng giềng trên cơ sở bình đẳng. Điều này cho thấy gì về hai xu hướng trong quan hệ dân tộc?",
+      [
+        "Hai xu hướng có thể diễn ra nối tiếp và hỗ trợ nhau",
+        "Chỉ có xu hướng tách ra vì hợp tác không liên quan tới dân tộc",
+        "Chỉ có xu hướng liên hiệp vì quá trình giành độc lập không có ý nghĩa",
+        "Hai xu hướng loại trừ nhau nên ví dụ này không thể có"
+      ],
+      "Giành độc lập thể hiện xu hướng tách ra. Sau đó, chính quốc gia độc lập ấy tự chọn cách hợp tác với các nước khác, thể hiện xu hướng liên hiệp. Hai xu hướng này có thể hỗ trợ nhau."
+    ],
+    [
+      2,
+      "Vì sao các quốc gia ngày càng hợp tác nhiều hơn trong sản xuất, giao thông và thông tin liên lạc?",
+      [
+        "Giao lưu và lực lượng sản xuất phát triển làm tăng sự phụ thuộc lẫn nhau",
+        "Mọi cộng đồng đã có chung một ngôn ngữ và phong tục",
+        "Các nền kinh tế có thể tự cung cấp toàn bộ mọi thứ",
+        "Quyền lựa chọn hợp tác của từng quốc gia không còn ý nghĩa"
+      ],
+      "Sản xuất, trao đổi và giao tiếp vượt biên giới tạo nhu cầu phối hợp. Hợp tác vẫn có thể dựa trên tự nguyện và bình đẳng."
+    ],
+    [
+      3,
+      "Một nước được quyền tự lựa chọn con đường phát triển, nhưng không được quyết định thay một dân tộc khác. Nguyên tắc nào giải thích trực tiếp quyền lựa chọn ấy?",
+      [
+        "Quyền dân tộc tự quyết",
+        "Liên hiệp công nhân các dân tộc",
+        "Bảo tồn văn hóa tộc người",
+        "Phân bố dân cư xen kẽ"
+      ],
+      "Chủ thể quyết định là chính dân tộc đó. Liên hiệp là yêu cầu hợp tác và đoàn kết, không thay cho quyền tự quyết."
+    ],
+    [
+      3,
+      "Vì sao nguyên tắc bình đẳng giữa các dân tộc đi cùng việc hỗ trợ những vùng gặp nhiều khó khăn?",
+      [
+        "Bình đẳng thực chất cần điều kiện để các cộng đồng tiếp cận cơ hội phát triển",
+        "Bình đẳng đòi hỏi mọi vùng có cùng dân số và diện tích",
+        "Được hỗ trợ thì một cộng đồng phải bỏ bản sắc để hòa nhập",
+        "Bình đẳng chỉ cần được tuyên bố chung, không liên quan điều kiện sống"
+      ],
+      "Nguồn lực ban đầu có thể khác nhau. Hỗ trợ phù hợp giúp các cộng đồng có điều kiện học tập, sinh kế và tham gia đời sống chung."
+    ],
+    [
+      4,
+      "Tại một huyện, nhiều tộc người sống xen kẽ, nhưng vẫn giữ lễ hội và nghề truyền thống riêng. Hai đặc điểm nào được nêu trực tiếp?",
+      [
+        "Cư trú xen kẽ và có bản sắc văn hóa riêng",
+        "Chênh lệch dân số và có chung một phong tục",
+        "Chênh lệch trình độ phát triển và biệt lập về cư trú",
+        "Sinh sống ở địa bàn biên giới và sử dụng duy nhất một ngôn ngữ"
+      ],
+      "Sống cùng địa bàn cho thấy cư trú xen kẽ. Lễ hội và nghề truyền thống khác nhau cho thấy sự đa dạng bản sắc."
+    ],
+    [
+      4,
+      "Vì sao không nên dùng số dân của một tộc người để suy ra trình độ phát triển của cộng đồng đó?",
+      [
+        "Quy mô dân số và trình độ phát triển là hai đặc điểm cần xét riêng",
+        "Cộng đồng đông người luôn có trình độ phát triển thấp hơn",
+        "Mỗi tộc người có một mức phát triển cố định",
+        "Quy mô dân số đo được trực tiếp cơ hội tiếp cận hạ tầng"
+      ],
+      "Thiểu số hay đa số xét về số lượng. Điều kiện phát triển còn phụ thuộc địa bàn, hạ tầng, lịch sử và các yếu tố khác."
+    ],
+    [
+      5,
+      "Nhà trường phối hợp với nghệ nhân để học sinh học tiếng mẹ đẻ và hiểu lễ hội của cộng đồng. Chính sách ở lĩnh vực nào thể hiện rõ nhất?",
+      [
+        "Văn hóa",
+        "Quốc phòng",
+        "Quản lý thị trường",
+        "Đối ngoại"
+      ],
+      "Đích trực tiếp là giữ ngôn ngữ và di sản. Việc hoạt động diễn ra ở trường là cách thực hiện, không làm thay đổi mục tiêu văn hóa."
+    ],
+    [
+      5,
+      "Một địa phương nâng cấp đường sá, mở lớp dạy nghề và tìm đầu ra cho nông sản ở vùng khó khăn. Những việc này cùng hướng đến mục tiêu nào?",
+      [
+        "Cải thiện cơ hội phát triển kinh tế, xã hội và thu hẹp chênh lệch",
+        "Tạo ra một tôn giáo chung giữa các vùng",
+        "Xóa mọi sự khác biệt về văn hóa và tập quán",
+        "Chuyển toàn bộ quyền quyết định sang cơ quan bên ngoài"
+      ],
+      "Đường, kỹ năng và đầu ra góp phần tạo sinh kế. Các biện pháp nên phù hợp với điều kiện và phát huy khả năng của cộng đồng địa phương."
+    ],
+    [
+      6,
+      "Điều gì giúp phân biệt tôn giáo như một thực thể xã hội với một phong tục tưởng nhớ đơn lẻ?",
+      [
+        "Có hệ thống giáo lý, nghi lễ, tổ chức và cộng đồng tín đồ",
+        "Luôn do một dòng họ tổ chức",
+        "Chỉ xuất hiện tại nơi không có sinh hoạt tập thể",
+        "Có đúng một biểu tượng truyền thống"
+      ],
+      "Một phong tục có thể thuộc đời sống tín ngưỡng. Khi xét tôn giáo như thực thể xã hội, cần nhìn cả hệ thống niềm tin và tổ chức gắn với cộng đồng tín đồ."
+    ],
+    [
+      6,
+      "Một người giữ tục giỗ tổ, còn người khác quả quyết chỉ cần làm lễ là có thể chữa mọi bệnh và bỏ điều trị. Chi tiết nào khiến hành vi thứ hai có dấu hiệu mê tín dị đoan?",
+      [
+        "Gán tác dụng chữa bệnh không có căn cứ, dẫn tới bỏ việc điều trị",
+        "Có sự tham gia của người thân trong gia đình",
+        "Dùng nghi thức để bày tỏ lòng biết ơn",
+        "Giữ một ngày có ý nghĩa với dòng họ"
+      ],
+      "Cần xét cách tin và hệ quả của hành vi cụ thể. Không thể đồng nhất mọi nghi thức có ý nghĩa tinh thần với mê tín dị đoan."
+    ],
+    [
+      7,
+      "Vì chưa giải thích được mưa hình thành thế nào, người xưa cho rằng có thần mưa. Đây là ví dụ về nguồn gốc nào của tôn giáo?",
+      [
+        "Nhận thức",
+        "Tâm lý",
+        "Tính chính trị",
+        "Tính quần chúng"
+      ],
+      "Điểm chính là người xưa chưa hiểu cơ chế hình thành mưa. Đó là giới hạn về nhận thức. Nếu nói đến nỗi lo khi gặp hạn hán, ta mới xét yếu tố tâm lý."
+    ],
+    [
+      7,
+      "Một cộng đồng tôn giáo thay đổi cách sinh hoạt khi nơi cư trú dần trở thành đô thị. Điều này thể hiện tính chất nào của tôn giáo?",
+      [
+        "Tính lịch sử",
+        "Tính chính trị",
+        "Tính quần chúng",
+        "Tính bất biến"
+      ],
+      "Cách sinh hoạt tôn giáo thay đổi theo thời gian và hoàn cảnh xã hội. Đó là biểu hiện của tính lịch sử."
+    ],
+    [
+      8,
+      "Nhóm nghiên cứu dùng cùng một nhận định về vai trò tôn giáo ở mọi thời đại mà không xét hoàn cảnh. Nguyên tắc nào giúp sửa cách tiếp cận?",
+      [
+        "Quan điểm lịch sử – cụ thể",
+        "Phân phối theo lao động",
+        "Quyền tự quyết dân tộc",
+        "Cơ chế dân chủ đại diện"
+      ],
+      "Vai trò và biểu hiện của tôn giáo khác nhau theo thời gian và bối cảnh. Cần xem xét điều kiện của từng trường hợp trước khi nhận định."
+    ],
+    [
+      8,
+      "Khi giải quyết một tranh chấp có người theo đạo tham gia, cách nào thể hiện đúng việc phân biệt mặt tư tưởng và mặt chính trị?",
+      [
+        "Tôn trọng niềm tin, xem xét hành vi và mục đích cụ thể trong tranh chấp",
+        "Coi việc theo đạo tự nó là bằng chứng về mục đích gây rối",
+        "Áp một kết luận chung cho mọi người cùng tín ngưỡng",
+        "Chỉ hỏi tên tôn giáo rồi bỏ qua toàn bộ chứng cứ về hành vi"
+      ],
+      "Tôn trọng lựa chọn niềm tin đi cùng phân tích hành vi cụ thể. Không được suy từ việc có đạo sang kết luận về động cơ chính trị."
+    ],
+    [
+      9,
+      "Một địa phương đối thoại với đại diện các cộng đồng tôn giáo, nghe nhu cầu người dân và cùng tổ chức giúp đỡ hộ khó khăn. Hoạt động này làm rõ nội dung cốt lõi nào?",
+      [
+        "Vận động quần chúng",
+        "Thay đổi giáo lý của các tôn giáo",
+        "Đồng nhất mọi nghi lễ",
+        "Chuyển trách nhiệm cho riêng chức sắc"
+      ],
+      "Lắng nghe, chăm lo đời sống và động viên người dân tự nguyện tham gia việc chung là dấu hiệu của công tác vận động quần chúng."
+    ],
+    [
+      9,
+      "Phát biểu nào đúng với quan điểm về nhu cầu tín ngưỡng trong bài học về Việt Nam?",
+      [
+        "Đó là nhu cầu tinh thần của một bộ phận nhân dân, còn tồn tại trong quá trình xây dựng xã hội mới",
+        "Nhu cầu đó chỉ tồn tại trong các cộng đồng dân tộc thiểu số",
+        "Mọi người đều có cùng nhu cầu và mức độ thực hành tín ngưỡng",
+        "Mọi sinh hoạt tôn giáo đều thuộc trách nhiệm riêng của người có đạo"
+      ],
+      "Giáo trình thừa nhận nhu cầu tinh thần và sự tồn tại của tín ngưỡng, tôn giáo. Từ “một bộ phận” giúp tránh suy rộng cho tất cả mọi người."
+    ],
+    [
+      10,
+      "Hai người cùng một tộc người nhưng có niềm tin khác nhau, vẫn hợp tác giữ môi trường sống của làng. Ý nào được minh họa rõ nhất?",
+      [
+        "Bản sắc tộc người và niềm tin tôn giáo có thể khác nhau trong cộng đồng đoàn kết",
+        "Cùng tộc người thì luôn cùng tôn giáo",
+        "Khác tôn giáo thì không thể chia sẻ lợi ích chung",
+        "Đoàn kết chỉ có thể đạt được nếu mọi người theo một đạo"
+      ],
+      "Tộc người và tôn giáo không trùng khít. Cùng chăm lo việc chung là một cách xây dựng đoàn kết dù có khác biệt về niềm tin."
+    ],
+    [
+      10,
+      "Khi địa phương muốn giảm căng thẳng do tin đồn chia rẽ hai nhóm cư dân, cách làm nào phù hợp với mục tiêu đoàn kết dân tộc và tôn giáo?",
+      [
+        "Xác minh thông tin, đối thoại với cộng đồng và xử lý theo hành vi cụ thể",
+        "Giữ nguyên tin đồn để mỗi nhóm tự đề phòng nhóm kia",
+        "Nêu danh tính tộc người rồi quy trách nhiệm tập thể",
+        "Tách biệt lâu dài sinh hoạt của các nhóm dân cư"
+      ],
+      "Xác minh và đối thoại giúp nhận ra vấn đề thật, tránh biến hành vi cá nhân hay tin đồn thành thành kiến với cả cộng đồng."
+    ]
+  ]
+}
