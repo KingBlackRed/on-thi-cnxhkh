@@ -15,6 +15,12 @@ for(const c of CH){
  for(const l of c.lessons)addMode('p'+l.id,pathOf(l,'luyen'),l.id+' · '+l.title,l.qids,{c:c.n,l:l.id});
 }
 for(const s of SETS){s.ids=moreQuestions(s.key,s.questions);addMode(s.key,'#bo/'+s.key,s.title,s.ids,{set:s.key});}
+const QUIZZES=[[1,2,3],[4,5],[6,7]].map((chapters,i)=>{
+ const key='quiz'+(i+1),name='Luyện quiz '+(i+1)+' · Chương '+chapters.join(', ');
+ const ids=chapters.flatMap(n=>{const c=ch(n);return [...allIds(c),...c.rids];});
+ const mode={key,path:'#quiz/'+(i+1),name,ids,opts:{quiz:i+1}};
+ addMode(key,mode.path,name,ids,mode.opts);return mode;
+});
 const int=(v,min,max)=>Number.isSafeInteger(v)&&v>=min&&v<=max;
 function cleanInfo(o={}){
  const filtered=(xs,map)=>Array.isArray(xs)?[...new Set(xs.filter(x=>map.has(x)))]:[];
@@ -34,7 +40,7 @@ function validSession(k,a){
   if(!v||!BANK.has(v.qid)||(ids&&!ids.has(v.qid))||uniq.has(v.qid)||!Array.isArray(v.order)||v.order.length!==4||![0,1,2,3].every(x=>v.order.includes(x))||!(v.answer===null||int(v.answer,0,3))||typeof v.flag!=='boolean')return false;
   uniq.add(v.qid);
  }
- if(m){if(uniq.size!==ids.size)return false;a.opts=m.opts;a.name=m.name;}
+ if(m){a.opts=m.opts;a.name=m.name;}
  else if(k!=='thi')a.opts={};else a.opts={minutes:a.opts.minutes};
  return true;
 }
@@ -49,7 +55,7 @@ function writeMem(){const was=canSave;try{localStorage.setItem(KEY,JSON.stringif
 function openMode(key){const m=modes.get(key);if(!m)return go('#luyen');if(m.opts.c)chosen=m.opts.c;openAttempt(mem.attempts[key]||createSession(key,m.name,m.ids,m.opts));}
 const badge=c=>`<span class="tag main">${doneCount(c)}/${c.lessons.length} mục đã học</span>`;
 function sourceLink(id,page,label){const s=COURSE.sources[id];if(!s)return '';if(!COURSE.local)return `<span class="source-label">${esc(label||s.label)}</span>`;return `<a class="sourcelink" href="${esc(encodeURI(s.path).replaceAll('#','%23').replaceAll('?','%3F'))}${page?'#page='+page:''}" target="_blank" rel="noopener">${esc(label||s.label)} ${ic('ext',15)}</a>`;}
-function srcLinks(l){return `<div class="sources"><span>Tra cứu</span>${sourceLink(10,l.slide,'Slide '+l.slides)}${sourceLink(3,l.page-3,'Giáo trình từ trang '+l.page)}${l.id==='7.8'?sourceLink(1,0,'Bài viết mục 2.2')+sourceLink(2,0,'Ghi chú 2.2.1'):''}</div>`;}
+function srcLinks(l){return `<div class="sources"><span>Tra cứu</span>${sourceLink(10,l.slide,'PDF bài giảng · trang '+l.slides)}${l.pptSlides?sourceLink(l.pptSource,0,'PowerPoint chương '+l.n+' · slide '+l.pptSlides):''}${sourceLink(3,l.page-3,'Giáo trình từ trang '+l.page)}${l.id==='7.8'?sourceLink(1,0,'Bài viết mục 2.2')+sourceLink(2,0,'Ghi chú 2.2.1'):''}</div>`;}
 function reviewLink(c,cls='btn soft'){
  const a=mem.attempts['r'+c.n];return link('#tong-ket/'+c.n,(a?(a.ended?'Kết quả tổng kết':'Tiếp tục tổng kết'):'Tổng kết · '+c.rids.length+' câu'),'target',cls);
 }

@@ -11,6 +11,7 @@ def clean(s):return re.sub(r'\W+', ' ',unicodedata.normalize('NFC',s).lower()).s
 # Each breakpoint links the first relevant slide to the printed page of that part in the 2021 edition.
 references=[[(11,11),(41,22),(51,39)],[(57,52),(96,65),(101,72)],[(114,86),(135,104),(150,109)],[(164,125),(189,141),(211,149)],[(236,165),(252,173),(258,177)],[(279,196),(304,214),(332,228)],[(337,239),(354,250),(359,257)]]
 chapters=[]; seen={}; lessons=set(); counts=[]
+ppt_counts={1:59,2:54,3:55,4:65,5:61,6:89,7:73}
 def question(q,label):
     stem,opts,explain=q
     check(len(opts)==4 and len(set(map(clean,opts)))==4,(label,opts))
@@ -27,6 +28,12 @@ for n in range(1,8):
         match=re.search(r'\d+',str(l['slides']));check(match,label);slide=int(match[0]);check(1<=slide<=366,label)
         page=[p for s,p in references[n-1] if s<=slide] or [references[n-1][0][1]]
         l.update(id=label,n=n,j=j,page=page[-1],slide=slide)
+        check(l.get('pptSource')==26+n,(label,'Missing PowerPoint source'))
+        ppt=str(l.get('pptSlides',''))
+        check(re.fullmatch(r'\d+(?:–\d+)?(?:, \d+(?:–\d+)?)*',ppt),(label,'Invalid PowerPoint slides'))
+        for span in ppt.split(', '):
+            bounds=list(map(int,span.split('–')))
+            check(1<=bounds[0]<=bounds[-1]<=ppt_counts[n],(label,ppt))
         check(all(l[k] for k in ['title','goal','lead','recap','body']) and len(l['qs'])>=4,label)
         for r in l['body']:
             check(r[0] in ['p','heading','flow','table','>','!','^','='],(label,r))
@@ -48,6 +55,7 @@ template=read('shell.html').replace('@@CSS@@',css).replace('@@APP@@',app)
 
 def build(filename,sources,local=False):
     check(all(str(s['source']) in sources for s in sets),'Missing reference')
+    check(all(str(l['pptSource']) in sources for c in chapters for l in c['lessons']),'Missing PowerPoint reference')
     if not local:
         check(all(set(s)=={'label','type'} for s in sources.values()),'Public references must contain only labels and file types')
     course=dict(chapters=chapters,sets=sets,sources=sources,local=local)

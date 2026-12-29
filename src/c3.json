@@ -68,6 +68,43 @@
           "An và Bình cùng may một loại áo, chất lượng như nhau. An may được 10 chiếc, Bình may được 8 chiếc. Nếu phần được hưởng phụ thuộc vào số áo mỗi người may được, đó là một ví dụ đơn giản về **phân phối theo lao động**."
         ],
         [
+          "heading",
+          "Đặt thời kỳ quá độ cạnh hai giai đoạn để khỏi nhầm"
+        ],
+        [
+          "table",
+          [
+            "Mặt so sánh",
+            "Thời kỳ quá độ",
+            "CNXH — giai đoạn thấp",
+            "Giai đoạn cao"
+          ],
+          [
+            [
+              "Sở hữu và thành phần kinh tế",
+              "Còn nhiều hình thức cùng tồn tại.",
+              "Theo mô hình lý luận trong slide, công hữu có hình thức nhà nước và tập thể.",
+              "Mô hình lý luận hướng tới sở hữu toàn dân."
+            ],
+            [
+              "Phân phối",
+              "Có nhiều hình thức như theo lao động, vốn và nguồn lực khác.",
+              "Làm theo năng lực, hưởng theo lao động.",
+              "Làm theo năng lực, hưởng theo nhu cầu khi đủ điều kiện."
+            ],
+            [
+              "Nhà nước",
+              "Có nhà nước để tổ chức quá trình chuyển biến.",
+              "Giáo trình dùng khái niệm “nửa nhà nước”.",
+              "Nhà nước tự tiêu vong khi những điều kiện tồn tại của nó không còn."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Đây là sơ đồ lý luận để phân biệt các giai đoạn. Không dùng mô hình của giai đoạn đã phát triển để kết luận rằng một nước đang quá độ phải lập tức chỉ còn một hoặc hai thành phần kinh tế."
+        ],
+        [
           "!",
           "**Thời kỳ quá độ** là quá trình chuyển từ xã hội cũ lên xã hội mới. **Chủ nghĩa xã hội** là tên giai đoạn thấp của hình thái cộng sản chủ nghĩa. Ở giai đoạn thấp, nguyên tắc là hưởng theo lao động. Ở giai đoạn cao, nguyên tắc là hưởng theo nhu cầu."
         ]
@@ -123,8 +160,30 @@
             "Nhà nước và cách mạng"
           ],
           "C. Mác phân tích giai đoạn thấp và cao trong Phê phán Cương lĩnh Gôta. Nhà nước và cách mạng là tác phẩm của V.I. Lênin."
+        ],
+        [
+          "Theo sơ đồ lý luận trong PowerPoint chương 3, nhận định nào phân biệt đúng thời kỳ quá độ với giai đoạn xã hội chủ nghĩa?",
+          [
+            "Thời kỳ quá độ còn nhiều hình thức sở hữu và phân phối cùng tồn tại",
+            "Ngay khi quá độ bắt đầu đã chỉ còn sở hữu toàn dân",
+            "Trong thời kỳ quá độ, nhà nước đã tự tiêu vong hoàn toàn",
+            "Hưởng theo nhu cầu là nguyên tắc chủ yếu ở mọi thời điểm quá độ"
+          ],
+          "Slide 10–11 đặt ba thời kỳ cạnh nhau để so sánh. Các hình thức kinh tế còn đan xen trong quá độ, vì vậy không thể áp thẳng mô hình của giai đoạn cao vào thời kỳ này."
+        ],
+        [
+          "Trong bảng ở slide 10 chương 3, phân phối của giai đoạn thấp và giai đoạn cao khác nhau ở điểm nào?",
+          [
+            "Giai đoạn thấp chủ yếu theo lao động, giai đoạn cao theo nhu cầu",
+            "Cả hai giai đoạn đều chỉ phân phối theo vốn",
+            "Giai đoạn thấp theo nhu cầu, giai đoạn cao theo lao động",
+            "Cả hai giai đoạn đều không có hoạt động phân phối"
+          ],
+          "Slide 10 đối chiếu giai đoạn thấp của xã hội cộng sản chủ nghĩa với nguyên tắc hưởng theo lao động và giai đoạn cao với hưởng theo nhu cầu."
         ]
-      ]
+      ],
+      "pptSource": 29,
+      "pptSlides": "5–11"
     },
     {
       "title": "Điều kiện kinh tế và chính trị để chủ nghĩa xã hội ra đời",
@@ -229,7 +288,9 @@
           ],
           "Cách mạng xã hội chủ nghĩa tác động tới quyền lực và quan hệ xã hội. Cách mạng công nghệ có thể tạo tiền đề vật chất cho sự thay đổi."
         ]
-      ]
+      ],
+      "pptSource": 29,
+      "pptSlides": "12–22"
     },
     {
       "title": "Sáu đặc trưng cơ bản của chủ nghĩa xã hội",
@@ -339,7 +400,9 @@
           ],
           "Đặc trưng thứ sáu gắn quan hệ giữa các dân tộc với quan hệ đối ngoại. Hai mặt này được trình bày riêng trong mô hình Việt Nam năm 2011."
         ]
-      ]
+      ],
+      "pptSource": 29,
+      "pptSlides": "23"
     },
     {
       "title": "Vì sao cần thời kỳ quá độ? Trực tiếp và gián tiếp",
@@ -386,6 +449,31 @@
         [
           "p",
           "C. Mác nói về thời kỳ cải biến giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa. Từ thực tiễn nước Nga, V.I. Lênin nhấn mạnh quá trình lâu dài để tiến lên **giai đoạn đầu** ở những nước chưa trải qua chủ nghĩa tư bản phát triển."
+        ],
+        [
+          "table",
+          [
+            "Vì sao cần thời gian?",
+            "Hiểu dễ hơn"
+          ],
+          [
+            [
+              "Hai chế độ khác nhau về bản chất",
+              "Thay đổi quyền sở hữu và cách tổ chức xã hội cần cả một quá trình."
+            ],
+            [
+              "Cần kế thừa thành tựu đã có",
+              "Phải lựa chọn, sắp xếp lại công nghệ, cơ sở vật chất và kinh nghiệm quản lý."
+            ],
+            [
+              "Quan hệ mới không tự xuất hiện đầy đủ",
+              "Có nhà máy hiện đại chưa có nghĩa là đã có ngay quan hệ sở hữu, quản lý, phân phối mới."
+            ],
+            [
+              "Xây dựng xã hội mới là việc khó và mới",
+              "Những người tham gia phải học cách quản lý, thử nghiệm và rút kinh nghiệm."
+            ]
+          ]
         ],
         [
           "!",
@@ -443,8 +531,20 @@
             "Quá độ kỹ thuật"
           ],
           "C. Mác bàn về thời kỳ quá độ chính trị tương ứng với sự cải biến xã hội và về nhà nước của thời kỳ ấy."
+        ],
+        [
+          "Lý do nào được slide 28 chương 3 dùng để giải thích sự cần thiết của thời kỳ quá độ?",
+          [
+            "Các quan hệ xã hội mới cần thời gian xây dựng và phát triển",
+            "Mọi quan hệ mới tự hoàn thiện ngay khi thay đổi chính quyền",
+            "Không cần tiếp thu bất kỳ nhân tố nào của xã hội cũ",
+            "Công cuộc xây dựng xã hội mới đã có sẵn một công thức áp dụng tức thì"
+          ],
+          "Slide 28 nhấn mạnh các quan hệ xã hội mới cần thời gian xây dựng; công cuộc xây dựng xã hội mới còn mới mẻ, khó khăn và phải kế thừa có tổ chức những nhân tố từ xã hội cũ."
         ]
-      ]
+      ],
+      "pptSource": 29,
+      "pptSlides": "24–28, 35–36"
     },
     {
       "title": "Cái cũ và cái mới đan xen trên bốn lĩnh vực",
@@ -550,7 +650,9 @@
           ],
           "Sau khi giành chính quyền, nhiệm vụ chuyển sang bảo vệ thành quả và tổ chức xây dựng. Các quan hệ giai cấp vẫn còn trong thời kỳ quá độ."
         ]
-      ]
+      ],
+      "pptSource": 29,
+      "pptSlides": "29–33"
     },
     {
       "title": "Việt Nam bỏ qua chế độ tư bản chủ nghĩa theo nghĩa nào?",
@@ -656,7 +758,9 @@
           ],
           "Công nghiệp hóa và hiện đại hóa giúp nâng năng suất và xây dựng cơ sở vật chất. Đó cũng là lý do cần tiếp thu thành tựu khoa học phù hợp."
         ]
-      ]
+      ],
+      "pptSource": 29,
+      "pptSlides": "34–39"
     },
     {
       "title": "Tám đặc trưng của xã hội Việt Nam trong Cương lĩnh 2011",
@@ -718,6 +822,18 @@
           "Người dân cùng quyết định xây một công trình công cộng. Chi tiết “cùng quyết định” cho thấy **ai làm chủ**. Nếu công trình giúp người dân có nước sạch, sống khỏe hơn, ta đang nói đến **chất lượng cuộc sống** của họ."
         ],
         [
+          "heading",
+          "Sáu đặc trưng năm 1991 được phát triển ra sao?"
+        ],
+        [
+          "p",
+          "Slide 42 nêu sáu ý của Cương lĩnh 1991: nhân dân lao động làm chủ; kinh tế phát triển cao dựa vào lực lượng sản xuất hiện đại và công hữu về tư liệu sản xuất chủ yếu; văn hóa tiên tiến, đậm đà bản sắc dân tộc; con người được giải phóng, sống ấm no, hạnh phúc và phát triển; các dân tộc bình đẳng, đoàn kết, giúp nhau tiến bộ; quan hệ hữu nghị và hợp tác với nhân dân các nước."
+        ],
+        [
+          "p",
+          "Đến bản năm 2011, mục tiêu **dân giàu, nước mạnh, dân chủ, công bằng, văn minh** và đặc trưng về **Nhà nước pháp quyền** được nêu riêng. Cách diễn đạt về chủ thể làm chủ, kinh tế và con người cũng được bổ sung, phát triển. Vì vậy, không chỉ học thuộc số sáu và số tám."
+        ],
+        [
           "!",
           "Bản năm 1991 dùng “nhân dân lao động làm chủ” và nêu công hữu về tư liệu sản xuất chủ yếu. Với bản 2011, hãy nhớ đúng hai cụm “nhân dân làm chủ” và “quan hệ sản xuất tiến bộ phù hợp”."
         ]
@@ -773,8 +889,20 @@
             "Một trường đại học tổ chức trao đổi sinh viên quốc tế"
           ],
           "Câu hỏi giới hạn ở các dân tộc trong cộng đồng Việt Nam. Hợp tác giữa hai quốc gia thuộc quan hệ đối ngoại."
+        ],
+        [
+          "So với Cương lĩnh 1991, cách diễn đạt về chủ thể làm chủ trong các slide 42 và 44 thay đổi thế nào?",
+          [
+            "Từ nhân dân lao động làm chủ thành nhân dân làm chủ",
+            "Từ nhân dân làm chủ thành chỉ doanh nhân làm chủ",
+            "Từ nhân dân lao động làm chủ thành không có chủ thể làm chủ",
+            "Hai bản đều chỉ nói một cá nhân làm chủ"
+          ],
+          "Slide 42 khái quát sáu đặc trưng năm 1991 với nhân dân lao động làm chủ; slide 44 trong hệ thống tám đặc trưng dùng cách diễn đạt do nhân dân làm chủ."
         ]
-      ]
+      ],
+      "pptSource": 29,
+      "pptSlides": "40–50"
     },
     {
       "title": "Tám phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam",
@@ -840,6 +968,51 @@
           "Khi áp dụng, cần giải quyết đồng thời các quan hệ lớn như tăng trưởng đi đôi với công bằng xã hội, độc lập tự chủ đi cùng hội nhập quốc tế. Đại hội XII năm 2016 bàn thêm về **12 nhiệm vụ và 9 mối quan hệ lớn** trong giai đoạn đó."
         ],
         [
+          "heading",
+          "Các mối quan hệ lớn trong slide 54"
+        ],
+        [
+          "p",
+          "Bên cạnh tám phương hướng, PowerPoint còn nhắc đến các **mối quan hệ lớn** cần giải quyết đồng bộ. Sơ đồ thể hiện những cặp sau; hãy nhớ nội dung của từng cặp thay vì nhầm chúng với tám đặc trưng hoặc tám phương hướng."
+        ],
+        [
+          "table",
+          [
+            "Mối quan hệ",
+            "Cách hiểu khi tự ôn"
+          ],
+          [
+            [
+              "Đổi mới, ổn định và phát triển",
+              "Đổi mới để phát triển, đồng thời giữ điều kiện ổn định cho quá trình đó."
+            ],
+            [
+              "Đổi mới kinh tế và đổi mới chính trị",
+              "Sự thay đổi ở hai lĩnh vực cần phù hợp, hỗ trợ nhau."
+            ],
+            [
+              "Kinh tế thị trường và định hướng xã hội chủ nghĩa",
+              "Phát triển thị trường gắn với mục tiêu phát triển xã hội."
+            ],
+            [
+              "Tăng trưởng kinh tế và tiến bộ, công bằng xã hội",
+              "Nâng sản lượng và thu nhập cần đi cùng cải thiện cơ hội, đời sống."
+            ],
+            [
+              "Xây dựng chủ nghĩa xã hội và bảo vệ Tổ quốc xã hội chủ nghĩa",
+              "Xây dựng và bảo vệ là hai nhiệm vụ gắn bó với nhau."
+            ],
+            [
+              "Độc lập, tự chủ và hội nhập quốc tế",
+              "Mở rộng hợp tác đồng thời giữ khả năng tự quyết."
+            ],
+            [
+              "Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ",
+              "Phân biệt vai trò của từng chủ thể trong cơ chế chung."
+            ]
+          ]
+        ],
+        [
           "!",
           "Cương lĩnh năm 2011 có tám đặc trưng và tám phương hướng, nhưng bạn không thể ghép chúng theo số thứ tự. Chẳng hạn, đặc trưng thứ tám nói về quan hệ đối ngoại, còn phương hướng thứ tám nói về xây dựng Đảng."
         ]
@@ -895,8 +1068,20 @@
             "Hoàn thiện các quy trình kiểm soát ô nhiễm"
           ],
           "Mở rộng mặt trận là một nội dung của phương hướng xây dựng dân chủ và thực hiện đại đoàn kết toàn dân tộc."
+        ],
+        [
+          "Một địa phương phát triển xuất khẩu nhưng đồng thời bảo vệ khả năng tự quyết trong các dự án. Cặp quan hệ nào ở slide 54 chương 3 được thể hiện rõ nhất?",
+          [
+            "Độc lập, tự chủ và hội nhập quốc tế",
+            "Đổi mới kinh tế và đổi mới chính trị",
+            "Đảng lãnh đạo và Nhà nước quản lý",
+            "Lực lượng sản xuất và số lượng thành viên gia đình"
+          ],
+          "Mở rộng xuất khẩu gắn với hội nhập quốc tế, còn duy trì khả năng tự quyết gắn với độc lập, tự chủ. Đây là một trong các cặp quan hệ được nêu ở slide 54."
         ]
-      ]
+      ],
+      "pptSource": 29,
+      "pptSlides": "51–54"
     }
   ],
   "review": [

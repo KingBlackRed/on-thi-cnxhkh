@@ -107,7 +107,9 @@
           ],
           "Chế độ chính trị tồn tại trong điều kiện lịch sử cụ thể. Các giá trị chung có thể tiếp tục tồn tại khi hình thức nhà nước thay đổi."
         ]
-      ]
+      ],
+      "pptSource": 30,
+      "pptSlides": "5–10"
     },
     {
       "title": "Từ dân chủ nguyên thủy đến ba nền dân chủ",
@@ -217,7 +219,9 @@
           ],
           "Theo lập luận của môn học, khi không còn giai cấp và nhà nước, dân chủ mất dần tính chính trị. Giá trị tự quản vẫn tồn tại."
         ]
-      ]
+      ],
+      "pptSource": 30,
+      "pptSlides": "11–25"
     },
     {
       "title": "Dân chủ xã hội chủ nghĩa ra đời thế nào và có bản chất gì?",
@@ -327,7 +331,9 @@
           ],
           "Chủ nghĩa Mác – Lênin được xác định là hệ tư tưởng của giai cấp công nhân. Ba trường phái còn lại thuộc các tiền đề lý luận đã học ở chương 1."
         ]
-      ]
+      ],
+      "pptSource": 30,
+      "pptSlides": "26–32"
     },
     {
       "title": "Nguồn gốc nhà nước và bản chất nhà nước xã hội chủ nghĩa",
@@ -447,7 +453,9 @@
           ],
           "Cơ hội phát triển của con người và quan hệ bình đẳng giữa các tầng lớp là nội dung văn hóa – xã hội."
         ]
-      ]
+      ],
+      "pptSource": 30,
+      "pptSlides": "33–42, 44"
     },
     {
       "title": "Ba cách phân loại chức năng của nhà nước",
@@ -499,6 +507,43 @@
         [
           "p",
           "Giáo trình dùng cụm **“nửa nhà nước”** để diễn tả sự thay đổi này. Bộ máy cưỡng chế vẫn tồn tại, đồng thời nhà nước tổ chức đời sống kinh tế và xã hội vì lợi ích của đại đa số nhân dân lao động."
+        ],
+        [
+          "heading",
+          "Phân biệt chức năng với hình thức nhà nước"
+        ],
+        [
+          "p",
+          "**Chức năng** cho biết nhà nước làm gì. **Hình thức nhà nước** cho biết quyền lực được tổ chức và thực hiện như thế nào. Các sơ đồ ở slide 45–47 bổ sung ba góc nhìn sau."
+        ],
+        [
+          "table",
+          [
+            "Góc nhìn",
+            "Câu hỏi để nhớ",
+            "Ví dụ trong sơ đồ"
+          ],
+          [
+            [
+              "Hình thức chính thể",
+              "Các cơ quan quyền lực tối cao được hình thành và quan hệ với nhau thế nào?",
+              "Quân chủ hoặc cộng hòa."
+            ],
+            [
+              "Hình thức cấu trúc",
+              "Quan hệ giữa trung ương với các bộ phận lãnh thổ được tổ chức ra sao?",
+              "Nhà nước đơn nhất hoặc nhà nước liên bang."
+            ],
+            [
+              "Chế độ chính trị",
+              "Nhà nước thực hiện quyền lực bằng những phương pháp nào?",
+              "Phương pháp dân chủ hoặc phản dân chủ."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Trong sơ đồ về Việt Nam ở slide 47, ba ô tương ứng là **cộng hòa dân chủ**, **đơn nhất** và **dân chủ xã hội chủ nghĩa**. Đây là cách gọi trong sơ đồ để phân biệt ba tiêu chí, không phải ba chức năng của Nhà nước."
         ],
         [
           "!",
@@ -556,8 +601,30 @@
             "Tổ chức, xây dựng"
           ],
           "Thỏa thuận được ký giữa hai nước nên thuộc chức năng đối ngoại. Giáo dục cho biết lĩnh vực hợp tác, còn đối ngoại cho biết phạm vi hoạt động."
+        ],
+        [
+          "Một sơ đồ chia nhà nước thành đơn nhất và liên bang. Sơ đồ đang phân loại theo tiêu chí nào?",
+          [
+            "Hình thức cấu trúc nhà nước",
+            "Chức năng đối nội và đối ngoại",
+            "Chức năng kinh tế và văn hóa",
+            "Bản chất giai cấp của nhà nước"
+          ],
+          "Đơn nhất và liên bang cho biết cách tổ chức nhà nước theo lãnh thổ và quan hệ giữa các bộ phận. Đây là hình thức cấu trúc, được PowerPoint chương 4 trình bày ở slide 45–47."
+        ],
+        [
+          "Khi phân biệt chính thể, cấu trúc lãnh thổ và chế độ chính trị, ta đang nghiên cứu điều gì?",
+          [
+            "Hình thức tổ chức và thực hiện quyền lực nhà nước",
+            "Chỉ riêng chức năng kinh tế của nhà nước",
+            "Chỉ riêng nguồn thu ngân sách",
+            "Số lượng các giai cấp trong một nhà máy"
+          ],
+          "Các slide 45–47 phân biệt những góc nhìn về hình thức nhà nước. Chúng trả lời quyền lực được tổ chức và thực hiện ra sao, khác với phân loại chức năng theo việc nhà nước đảm nhiệm."
         ]
-      ]
+      ],
+      "pptSource": 30,
+      "pptSlides": "43, 45–47"
     },
     {
       "title": "Dân chủ và nhà nước hỗ trợ nhau ra sao?",
@@ -650,7 +717,9 @@
           ],
           "Quyền phản ánh đã được ghi nhận. Việc còn thiếu là quy định rõ nơi nhận, người xử lý và trách nhiệm trả lời để người dân thực hiện được quyền ấy."
         ]
-      ]
+      ],
+      "pptSource": 30,
+      "pptSlides": "51"
     },
     {
       "title": "Dân chủ ở Việt Nam và hai hình thức thực hiện",
@@ -764,7 +833,9 @@
           ],
           "Động lực là nguồn thúc đẩy hành động. Khi người dân đóng góp trí tuệ và công sức, nguồn lực xã hội được phát huy."
         ]
-      ]
+      ],
+      "pptSource": 30,
+      "pptSlides": "52–55"
     },
     {
       "title": "Sáu đặc điểm của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam",
@@ -822,6 +893,39 @@
           "Đặt Nhà nước trong toàn bộ hệ thống chính trị, bạn còn thấy vai trò của Đảng Cộng sản Việt Nam, Mặt trận Tổ quốc và các đoàn thể. Có thể nhớ cơ chế chung qua ba vế: **Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ**."
         ],
         [
+          "heading",
+          "Bốn cơ sở của hệ thống chính trị Việt Nam"
+        ],
+        [
+          "table",
+          [
+            "Cơ sở",
+            "Nội dung trong PowerPoint"
+          ],
+          [
+            [
+              "Chính trị",
+              "Nhất nguyên chính trị, một Đảng lãnh đạo."
+            ],
+            [
+              "Kinh tế",
+              "Kinh tế thị trường định hướng xã hội chủ nghĩa."
+            ],
+            [
+              "Xã hội",
+              "Liên minh công nhân – nông dân – trí thức."
+            ],
+            [
+              "Tư tưởng",
+              "Chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Đừng trộn **cơ sở kinh tế của hệ thống chính trị Việt Nam trong thời kỳ quá độ** với **cơ sở kinh tế của dân chủ XHCN trong mô hình lý luận chung**. Cụm thứ nhất trong slide 49 nói đến kinh tế thị trường định hướng XHCN; cụm thứ hai nhấn mạnh công hữu về tư liệu sản xuất chủ yếu."
+        ],
+        [
           "!",
           "“Thống nhất” không có nghĩa là dồn mọi việc cho một cơ quan. “Phân công” cũng không đồng nghĩa với việc các cơ quan tách rời, không phối hợp và không kiểm soát nhau."
         ]
@@ -877,22 +981,44 @@
             "Tập trung mọi thẩm quyền"
           ],
           "Nguyên tắc tập trung dân chủ kết hợp phân công, phân cấp với chỉ đạo thống nhất. Đưa mọi quyết định về một cấp sẽ bỏ mất vế phân cấp."
+        ],
+        [
+          "Trong bốn cơ sở của hệ thống chính trị Việt Nam ở slide 49 chương 4, liên minh công nhân – nông dân – trí thức thuộc cơ sở nào?",
+          [
+            "Cơ sở xã hội",
+            "Cơ sở kinh tế",
+            "Cơ sở tư tưởng",
+            "Hình thức cấu trúc lãnh thổ"
+          ],
+          "Liên minh nói đến những lực lượng xã hội làm nền tảng cho hệ thống chính trị. Cơ sở kinh tế và tư tưởng được trình bày thành hai nhóm khác."
+        ],
+        [
+          "Theo slide 49 chương 4, cơ sở kinh tế của hệ thống chính trị Việt Nam được nêu là gì?",
+          [
+            "Kinh tế thị trường định hướng xã hội chủ nghĩa",
+            "Chỉ một hình thức sản xuất tự cấp tự túc",
+            "Xóa bỏ mọi trao đổi hàng hóa trong thời kỳ quá độ",
+            "Một nền kinh tế chỉ dựa vào viện trợ"
+          ],
+          "Slide 49 nêu nền kinh tế thị trường định hướng xã hội chủ nghĩa. Cần phân biệt cơ sở của hệ thống chính trị Việt Nam trong thời kỳ quá độ với mô hình kinh tế của xã hội tương lai trong lý luận chung."
         ]
-      ]
+      ],
+      "pptSource": 30,
+      "pptSlides": "48–49, 56–62"
     },
     {
       "title": "Phát huy dân chủ và hoàn thiện Nhà nước pháp quyền",
       "slides": "231–235",
-      "goal": "Phân biệt năm hướng phát huy dân chủ với bốn hướng hoàn thiện Nhà nước, rồi liên hệ việc sinh viên có thể làm.",
+      "goal": "Nắm bốn hướng phát huy dân chủ và bốn hướng hoàn thiện Nhà nước trong slide; đối chiếu phần mở rộng của giáo trình.",
       "lead": "Địa phương đã có nơi nhận góp ý, nhưng thủ tục rườm rà và người dân không biết ý kiến được xử lý thế nào. Có thể cải thiện từ đâu?",
       "body": [
         [
           "heading",
-          "Năm hướng phát huy dân chủ"
+          "Bốn hướng phát huy dân chủ theo PowerPoint"
         ],
         [
           "p",
-          "Để góp ý có ích, người dân cần biết chuyện gì đang diễn ra, có cơ hội tham gia và được bảo vệ quyền lợi. Năm hướng dưới đây giải thích những điều kiện giúp người dân thực hiện quyền ấy."
+          "Để góp ý có ích, người dân cần biết chuyện gì đang diễn ra, có cơ hội tham gia và được bảo vệ quyền lợi. Slide 63 hệ thống bốn hướng dưới đây."
         ],
         [
           "table",
@@ -901,10 +1027,6 @@
             "Ý nghĩa hoặc việc cụ thể"
           ],
           [
-            [
-              "Hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa",
-              "Tạo cơ sở kinh tế vững chắc, bảo vệ quyền và lợi ích hợp pháp của các chủ thể."
-            ],
             [
               "Xây dựng Đảng trong sạch, vững mạnh",
               "Điều kiện tiên quyết để xây dựng nền dân chủ xã hội chủ nghĩa ở Việt Nam."
@@ -936,6 +1058,10 @@
           "Khi trường lấy ý kiến về giờ mở cửa thư viện, sinh viên có thể khảo sát nhu cầu, đề xuất khung giờ dựa trên số liệu rồi theo dõi kết quả thử nghiệm. Góp ý có căn cứ minh họa **phản biện**, còn theo dõi việc thực hiện minh họa **giám sát**."
         ],
         [
+          "p",
+          "**Đối chiếu giáo trình:** phần tương ứng trong PDF còn nêu riêng việc hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa để tạo cơ sở kinh tế cho dân chủ, nên được hệ thống thành năm hướng. Khi trả lời câu hỏi về số lượng theo PowerPoint, dùng bốn hướng trong bảng; khi câu hỏi nêu giáo trình, chú ý cách hệ thống hóa của tài liệu đó."
+        ],
+        [
           "!",
           "Ba việc này giải quyết ba vấn đề khác nhau. Hoàn thiện thể chế kinh tế tạo **cơ sở kinh tế** cho dân chủ. Xây dựng Đảng là **điều kiện tiên quyết**. Xây dựng Nhà nước pháp quyền giúp các quyền dân chủ **được thực hiện** trong đời sống."
         ]
@@ -943,7 +1069,7 @@
       "recap": "Có thể đơn giản hóa thủ tục, công khai nơi tiếp nhận và thông báo kết quả xử lý. Cách làm này vừa giúp cơ quan nhà nước hoạt động hiệu quả hơn, vừa giúp người dân theo dõi và giám sát việc giải quyết ý kiến.",
       "qs": [
         [
-          "Trong năm hướng phát huy dân chủ, việc nào được coi là điều kiện tiên quyết?",
+          "Theo nội dung về phát huy dân chủ, việc nào được coi là điều kiện tiên quyết?",
           [
             "Xây dựng Đảng trong sạch, vững mạnh",
             "Hoàn thiện hệ thống phản biện xã hội",
@@ -991,8 +1117,20 @@
             "Phân cấp trách nhiệm hành chính"
           ],
           "Đối chiếu kết quả với điều đã cam kết là giám sát. Phản biện tập trung vào phân tích, đánh giá và đề xuất cách điều chỉnh."
+        ],
+        [
+          "Theo riêng PowerPoint chương 4, slide 63 hệ thống việc phát huy dân chủ thành bao nhiêu hướng?",
+          [
+            "Bốn hướng",
+            "Ba hướng",
+            "Năm hướng",
+            "Sáu hướng"
+          ],
+          "Slide 63 nêu bốn hướng: xây dựng Đảng, xây dựng Nhà nước pháp quyền, phát huy các tổ chức chính trị – xã hội, hoàn thiện giám sát và phản biện. Giáo trình được dùng trên web có thêm một hướng riêng về thể chế kinh tế."
         ]
-      ]
+      ],
+      "pptSource": 30,
+      "pptSlides": "63–64"
     }
   ],
   "review": [

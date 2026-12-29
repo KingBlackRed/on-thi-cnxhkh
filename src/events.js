@@ -48,12 +48,14 @@ function render(){
  }else if(page==='bai'&&c&&(!unit||l))lessonView(c,l);
  else if(page==='phieu'&&c&&(!unit||l||unit==='tong-ket'))paperPage(unit==='tong-ket'?'r'+c.n:'p'+(l?l.id:c.n));
  else if(page==='phieu'&&num==='bo'&&modes.get(unit)?.opts.set)paperPage(unit);
+ else if(page==='phieu'&&num==='quiz'&&/^[1-3]$/.test(unit))paperPage('quiz'+unit);
  else if(page==='luyen'&&num==='sai')loadMistakes();
  else if(page==='luyen'&&c&&(!unit||l))openMode('p'+(l?l.id:c.n));
  else if(page==='luyen'){if(num==='muc-luc'&&/^[1-7]$/.test(unit))chosen=Number(unit);indexPage(true);}
  else if(page==='on-nhanh'&&c)recall(c);
  else if(page==='tong-ket'&&c)openMode('r'+c.n);
  else if(page==='bo'&&modes.get(num)?.opts.set)openMode(num);
+ else if(page==='quiz'&&/^[1-3]$/.test(num))openMode('quiz'+num);
  else if(page==='cac-bo'||page==='bo-de')setsPage(page==='bo-de');
  else if(page==='thi')examIntro(num);
  else if(page==='lam'&&['thi','lai','sai'].includes(num))openAttempt(mem.attempts[num]);

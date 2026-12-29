@@ -1,4 +1,4 @@
-function paperUrl(m){return m.opts.review?'#phieu/'+m.opts.c+'/tong-ket':m.opts.set?'#phieu/bo/'+m.key:m.path.replace('#luyen','#phieu');}
+function paperUrl(m){return m.opts.review?'#phieu/'+m.opts.c+'/tong-ket':m.opts.set?'#phieu/bo/'+m.key:m.opts.quiz?'#phieu/quiz/'+m.opts.quiz:m.path.replace('#luyen','#phieu');}
 // Print and answer sheets must agree even if opened in different browser sessions.
 function paperRows(m){let seed=47;
  for(const c of m.key)seed=(seed*31+c.charCodeAt(0))>>>0;

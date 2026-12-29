@@ -43,6 +43,14 @@
           "Cùng quan sát một xưởng dệt, bạn có thể đặt hai câu hỏi. “Giá trị thặng dư từ đâu mà có?” là câu hỏi của kinh tế chính trị. “Vì sao những người thợ lại tập hợp thành một lực lượng chính trị?” là câu hỏi của CNXHKH."
         ],
         [
+          "heading",
+          "CNXHKH, CNXH và cách mạng xã hội chủ nghĩa"
+        ],
+        [
+          "p",
+          "**CNXHKH** là học thuyết mà bạn đang tìm hiểu. **CNXH** có thể chỉ chế độ xã hội hướng tới. **Cách mạng xã hội chủ nghĩa** là quá trình chuyển biến để xây dựng xã hội mới. Còn **XHCN** là cách viết tắt của “xã hội chủ nghĩa”, thường dùng để bổ nghĩa trong những cụm như “nhà nước XHCN”. Đừng xem các chữ viết tắt này là những tên gọi hoàn toàn thay thế cho nhau."
+        ],
+        [
           "!",
           "Khi CNXHKH được đặt **bên cạnh** triết học và kinh tế chính trị, hãy hiểu theo nghĩa hẹp. Khi tên gọi ấy **bao gồm cả ba bộ phận**, hãy hiểu theo nghĩa rộng."
         ]
@@ -88,8 +96,20 @@
             "Lịch sử phong trào công nhân"
           ],
           "Kinh tế chính trị Mác – Lênin là một bộ phận cấu thành. Kinh tế chính trị cổ điển Anh là một nguồn lý luận mà Mác kế thừa."
+        ],
+        [
+          "Trong cụm “nhà nước XHCN”, chữ XHCN có vai trò gì?",
+          [
+            "Bổ nghĩa “xã hội chủ nghĩa” cho danh từ nhà nước",
+            "Là tên một trong ba phát kiến của Mác",
+            "Đồng nghĩa với toàn bộ môn CNXHKH trong mọi trường hợp",
+            "Chỉ riêng một phong trào đấu tranh cụ thể"
+          ],
+          "XHCN là cách viết tắt của “xã hội chủ nghĩa”. CNXHKH lại chỉ học thuyết, còn cách mạng xã hội chủ nghĩa nói đến quá trình chuyển biến xã hội."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "13–18"
     },
     {
       "title": "Đại công nghiệp và phong trào công nhân",
@@ -191,7 +211,9 @@
           ],
           "Các cuộc đấu tranh cho thấy cần hiểu mục tiêu, lực lượng và cách tổ chức phong trào. Đó là nhu cầu thực tiễn thúc đẩy sự hình thành học thuyết mới."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "19–22"
     },
     {
       "title": "Ba thành tựu khoa học và ba nguồn lý luận",
@@ -308,7 +330,9 @@
           ],
           "Thuyết tiến hóa giải thích sự biến đổi của các loài, góp phần củng cố quan điểm phát triển. Hai thành tựu khoa học tự nhiên khác ở đây nói về tế bào và năng lượng."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "23–29, 35–38"
     },
     {
       "title": "Chủ nghĩa xã hội không tưởng – phê phán",
@@ -360,6 +384,27 @@
         [
           ">",
           "Một chủ xưởng tự nguyện giảm giờ làm. Người thợ trong xưởng được lợi ngay, nhưng điều gì khiến các chủ xưởng khác làm theo? Ai sẽ đứng ra thúc đẩy sự thay đổi nếu họ không đồng ý? Đó là khoảng cách giữa cải cách ở một nơi và thay đổi trên quy mô xã hội."
+        ],
+        [
+          "table",
+          [
+            "Đại biểu",
+            "Ý được nhấn mạnh thêm trong PowerPoint"
+          ],
+          [
+            [
+              "Xanh Xi-mông",
+              "Phân tích giai cấp và xung đột giai cấp."
+            ],
+            [
+              "Phu-ri-ê",
+              "Phân kỳ lịch sử và hình dung một xã hội hài hòa."
+            ],
+            [
+              "Ô-oen",
+              "Đề xuất cải cách công xưởng theo hướng nhân đạo và phê phán chế độ tư hữu là nguồn gốc của bất công."
+            ]
+          ]
         ],
         [
           "!",
@@ -417,8 +462,20 @@
             "Xanh Xi-mông"
           ],
           "Mo-rơ được trình bày ở thế kỷ XVI. Ba đại biểu còn lại là nhóm tiêu biểu ở Anh và Pháp đầu thế kỷ XIX."
+        ],
+        [
+          "Theo slide 31 chương 1, tư tưởng về giai cấp và xung đột giai cấp được gắn với đại biểu nào?",
+          [
+            "Xanh Xi-mông",
+            "Phu-ri-ê",
+            "Ô-oen",
+            "Đác-uyn"
+          ],
+          "Slide 31 gắn Xanh Xi-mông với lý thuyết giai cấp và xung đột giai cấp; slide 32 nhấn mạnh phân kỳ lịch sử và xã hội hài hòa của Phu-ri-ê."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "30–33"
     },
     {
       "title": "Mác và Ăngghen cùng ba phát kiến lớn",
@@ -540,7 +597,9 @@
           ],
           "Hạt nhân hợp lý ở Hêghen là phép biện chứng. Ở Phoiơbắc, hai ông kế thừa quan điểm duy vật và khắc phục tính siêu hình."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "34, 40–44"
     },
     {
       "title": "Tuyên ngôn và mốc ra đời năm 1848",
@@ -632,7 +691,9 @@
           ],
           "Theo lập luận của Tuyên ngôn, để giải phóng mình một cách triệt để, công nhân phải góp phần xóa bỏ những quan hệ áp bức giai cấp trong xã hội."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "45–46"
     },
     {
       "title": "Từ năm 1848 đến sau Công xã Paris",
@@ -696,6 +757,10 @@
           "Muốn biết Công xã Paris đã tổ chức chính quyền như thế nào, bạn có thể tìm đọc **Nội chiến ở Pháp**. Muốn biết Mác phân biệt giai đoạn thấp và giai đoạn cao của xã hội cộng sản chủ nghĩa ra sao, hãy đọc **Phê phán Cương lĩnh Gô-ta**."
         ],
         [
+          "p",
+          "PowerPoint còn nêu **tư tưởng cách mạng không ngừng** và tác phẩm **Chiến tranh nông dân ở Đức** (1850) ở thời kỳ trước Công xã. Khi đọc phần sau Công xã, hãy hiểu việc cải biến nhà nước cũ tập trung vào bộ máy quan liêu, đàn áp. Không nên hiểu thành xóa bỏ mọi công việc quản lý xã hội rồi bắt đầu lại từ con số không."
+        ],
+        [
           "!",
           "Năm 1871 chia hai thời kỳ của Mác và Ăngghen. Năm 1917 mới là mốc chia hai thời kỳ hoạt động của Lênin trong bài học."
         ]
@@ -741,8 +806,20 @@
             "Phê phán Cương lĩnh Gô-ta"
           ],
           "Trong các phương án, Chống Đuy-rinh là công trình của Ăngghen gắn với vấn đề này. Hai tác phẩm về Pháp và Gô-ta là của Mác, Nhà nước và cách mạng của Lênin."
+        ],
+        [
+          "Tác phẩm nào được slide 49 chương 1 xếp vào thời kỳ từ 1848 đến trước Công xã Paris?",
+          [
+            "Chiến tranh nông dân ở Đức (1850)",
+            "Nội chiến ở Pháp (1871)",
+            "Phê phán Cương lĩnh Gô-ta (1875)",
+            "Những nhiệm vụ trước mắt của chính quyền Xô viết (1918)"
+          ],
+          "Chiến tranh nông dân ở Đức xuất bản năm 1850, thuộc thời kỳ 1848–1871 trong bảng của PowerPoint. Hai tác phẩm tiếp theo nằm ở giai đoạn sau Công xã."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "47–50"
     },
     {
       "title": "Lênin trước và sau Cách mạng Tháng Mười",
@@ -796,6 +873,23 @@
           "Bàn xem một đảng cách mạng cần được tổ chức thế nào để tập hợp lực lượng là vấn đề nổi bật trước năm 1917. Còn tìm cách đưa điện về nông thôn, giúp nông dân hợp tác trong sản xuất là những việc đặt ra sau khi đã có chính quyền."
         ],
         [
+          "table",
+          [
+            "Thời kỳ",
+            "Tác phẩm được bổ sung trong PowerPoint"
+          ],
+          [
+            [
+              "Trước Cách mạng Tháng Mười",
+              "Những người bạn dân là thế nào… (1894)."
+            ],
+            [
+              "Sau Cách mạng Tháng Mười",
+              "Những nhiệm vụ trước mắt của chính quyền Xô viết (1918), Cách mạng vô sản và tên phản bội Cau-xky (1918), Bàn về nhà nước (1919)."
+            ]
+          ]
+        ],
+        [
           "!",
           "Lênin bàn về **chuyên chính vô sản** ở cả hai thời kỳ. Cần xem đề nói đến chuẩn bị giành chính quyền hay tổ chức và quản lý xã hội khi đã có chính quyền."
         ]
@@ -841,8 +935,20 @@
             "Phê phán Cương lĩnh Gô-ta và Tư bản"
           ],
           "Làm gì? gắn với năm 1902, Một bước tiến, hai bước lùi với năm 1904. Ba cặp còn lại đều có ít nhất một tác phẩm của Mác hoặc Ăngghen."
+        ],
+        [
+          "Theo slide 53 chương 1, nhóm tác phẩm nào đều thuộc thời kỳ sau Cách mạng Tháng Mười?",
+          [
+            "Những nhiệm vụ trước mắt của chính quyền Xô viết; Bàn về nhà nước",
+            "Làm gì?; Một bước tiến, hai bước lùi",
+            "Những người bạn dân là thế nào…; Làm gì?",
+            "Nhà nước và cách mạng; Một bước tiến, hai bước lùi"
+          ],
+          "Slide 53 liệt kê Những nhiệm vụ trước mắt của chính quyền Xô viết (1918) và Bàn về nhà nước (1919). Những tác phẩm ở các phương án khác được slide 52 xếp trước năm 1917."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "51–53"
     },
     {
       "title": "Vận dụng sau năm 1924 và công cuộc Đổi mới",
@@ -942,7 +1048,9 @@
           ],
           "Năng suất cho biết một mặt của kết quả kinh tế, còn tiếp cận đào tạo phản ánh cơ hội phát triển của người lao động. Các cặp còn lại đều thiên về sản xuất hoặc thương mại."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "54"
     },
     {
       "title": "Đối tượng, phương pháp và ý nghĩa nghiên cứu",
@@ -984,6 +1092,10 @@
             [
               "Liên ngành",
               "Phối hợp công cụ của nhiều ngành như kinh tế học, xã hội học và chính trị học."
+            ],
+            [
+              "Tổng kết thực tiễn",
+              "Nhìn lại kết quả của những việc đã làm, phân tích điều gì hiệu quả, điều gì chưa đạt để rút ra kinh nghiệm và điều chỉnh cách làm."
             ]
           ]
         ],
@@ -998,6 +1110,10 @@
         [
           "p",
           "Về **lý luận**, môn học trang bị kiến thức và cách phân tích các hiện tượng chính trị – xã hội, giúp đánh giá các nhận định có căn cứ. Về **thực tiễn**, nó góp phần rèn bản lĩnh chính trị và niềm tin khoa học, định hướng hành động của sinh viên khi tham gia xây dựng và bảo vệ đất nước."
+        ],
+        [
+          ">",
+          "Ba địa phương đã thử những cách khác nhau để công nhân góp ý về ca làm. Nhóm nghiên cứu xem cách nào được người lao động sử dụng, cách nào không hiệu quả và vì sao, rồi đề xuất quy trình phù hợp hơn. Đó là **tổng kết thực tiễn**. So sánh số người tham gia chỉ là một bước trong quá trình ấy."
         ],
         [
           "!",
@@ -1055,8 +1171,20 @@
             "Nhận diện các quy luật chính trị – xã hội"
           ],
           "Rèn bản lĩnh và định hướng hành động là tác dụng thực tiễn. Các phương án còn lại chủ yếu mô tả tri thức hoặc phương pháp nhận thức."
+        ],
+        [
+          "Sau một năm thử cơ chế góp ý, nhóm nghiên cứu phân tích kết quả và hạn chế ở các nhà máy để rút kinh nghiệm cho lần sau. Phương pháp nào nổi bật nhất?",
+          [
+            "Tổng kết thực tiễn",
+            "Chỉ sắp xếp các mốc thời gian",
+            "Suy ra kết quả từ một khẩu hiệu",
+            "Chỉ đếm số nhà máy tham gia"
+          ],
+          "Nhóm nghiên cứu dùng kết quả hoạt động thực tế để rút ra bài học và cải tiến cách làm. Đó là tổng kết thực tiễn, được PowerPoint chương 1 nêu ở slide 56."
         ]
-      ]
+      ],
+      "pptSource": 27,
+      "pptSlides": "55–58"
     }
   ],
   "review": [
